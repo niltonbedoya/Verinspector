@@ -1,0 +1,74 @@
+HERRAMIENTAS Y CONFIGURACION A TENER EN CUENTA
+===============================================
+
+1. ARDBOX / CODIGO ARDUINO
+
+Software principal
+- Arduino IDE 1.8.19 recomendado por el manual de Ardbox Family.
+  El manual admite Arduino IDE 1.8.15 o superior. Mantener una copia del instalador
+  utilizado cuando se vaya a realizar una puesta en marcha.
+- Paquete de placas Industrial Shields para Arduino IDE.
+  En Archivo > Preferencias > URLs adicionales del gestor de tarjetas, añadir:
+  http://apps.industrialshields.com/main/arduino/boards/package_industrialshields_index.json
+  Despues, en Herramientas > Placa > Gestor de tarjetas, buscar e instalar
+  "industrialshields".
+
+Configuracion en Arduino IDE
+- Placa: Industrial Shields > Ardbox Family.
+- Variante: elegir el Ardbox Relay HF+ con la opcion de RS-232 o RS-485 que corresponda
+  al hardware y a los jumpers/interruptores reales. Confirmarlo visualmente antes de
+  cargar: el enlace de 22X actual usa el bloque TTL externo, no el puerto RS-232 fisico
+  del Ardbox.
+- Puerto: seleccionar el puerto que aparezca al conectar el micro-USB del Ardbox al PC.
+- Carga: usar cable micro-USB de datos, no solo de alimentacion.
+- Bibliotecas: el codigo actual usa `SoftwareSerial`; no se requiere instalar una
+  biblioteca adicional para esa comunicacion.
+
+Herramientas de diagnostico opcionales
+- Monitor Serie de Arduino IDE o una utilidad de terminal (PuTTY, CoolTerm u otra) para
+  registrar TTL/serie durante pruebas. No conectar dos programas al mismo puerto a la
+  vez ni capturar trafico en produccion sin un plan de prueba.
+- Multimetro y, si esta disponible, analizador logico/USB-TTL para verificar los mensajes
+  CR, niveles TTL de 5 V y tierra comun.
+
+Notas de conexion relevantes
+- Convertidor Waveshare seleccionado siempre a TTL 5 V.
+- TXD del convertidor -> MISO/pin 14 del Ardbox (RX software).
+- RXD del convertidor -> SCK/pin 15 del Ardbox (TX software).
+- GND comun. VCC sin conectar.
+- 22X: 19200 baudios, 8 datos, sin paridad, 1 stop, sin control de flujo; comandos y
+  respuestas terminados en CR segun los documentos adjuntos.
+
+2. PLC PANASONIC DEL CONVEYOR
+
+Software principal
+- Panasonic FPWIN GR7, ya indicado para visualizar, editar y descargar los proyectos
+  del PLC Panasonic FP0R-C16T.
+- Mantener accesibles los proyectos `CONVEYOR\Original.fp` y
+  `CONVEYOR\VerVerisnpector.fp`, y exportar una copia fechada antes de cualquier
+  modificacion o descarga.
+
+Conexion y comprobaciones previas
+- Cable de programacion compatible con el puerto de comunicacion instalado en el
+  FP0R-C16T y reconocido por FPWIN GR7. Identificar el cable y el puerto concretos antes
+  de intentar comunicarse: no se ha confirmado en esta carpeta el modelo exacto.
+- Verificar en FPWIN GR7 el tipo de CPU, direccion/comunicacion configurada y que el
+  proyecto abierto coincide con el PLC antes de leer, comparar o escribir.
+- Descargar solo con el conveyor en condicion segura y con un procedimiento de retorno
+  acordado.
+
+3. VERISPECTOR / MEK 22X
+
+- Software MEK/Marantz VeriSpector 22X instalado en el Mac: necesario para cargar el
+  programa de inspeccion, iniciar manualmente el ciclo y validar resultados.
+- Adaptador USB a RS232/485/TTL Waveshare, usado en modo TTL 5 V para enlazar el Mac con
+  el Ardbox.
+- Conservar junto al equipo los manuales `VeriSpector_GPIO_ENv20250410.pdf` y
+  `22X_GPIO_IOtiming_diagram_ENv20251030.pdf`: son la referencia del protocolo y de la
+  temporizacion, no el comportamiento supuesto por el codigo antiguo.
+
+4. REGLA DE USO
+
+Instalar o configurar estas herramientas no autoriza a cambiar programas de produccion.
+Antes de editar, cargar o descargar Arduino/PLC, revisar AGENTS.md, hacer copia del
+estado actual y pedir confirmacion explicita.
