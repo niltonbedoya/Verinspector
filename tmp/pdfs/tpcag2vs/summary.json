@@ -1,0 +1,1160 @@
+{
+  "pages": 64,
+  "total_words": 13360,
+  "pages_with_no_text": [
+    6,
+    8,
+    14,
+    19,
+    25,
+    26,
+    32,
+    44,
+    50,
+    58,
+    62,
+    64
+  ],
+  "per_page": [
+    {
+      "page": 1,
+      "words": 15,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+ProximaNovaCond-Regular|13.00",
+          94
+        ],
+        [
+          "EQEWOK+GnuolaneRg-Bold|21.00",
+          18
+        ],
+        [
+          "EQEWOK+GnuolaneRg-Bold|44.00",
+          14
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "words": 50,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+MyriadPro-Regular|9.00",
+          214
+        ],
+        [
+          "EQEWOK+MyriadPro-BoldCond|21.00",
+          57
+        ],
+        [
+          "EQEWOK+MyriadPro-CondIt|11.20",
+          54
+        ],
+        [
+          "EQEWOK+MyriadPro-Regular|10.00",
+          21
+        ],
+        [
+          "EQEWOK+MyriadPro-CondIt|14.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "words": 9,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|9.00",
+          68
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "words": 288,
+      "images": 2,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|10.00",
+          1820
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          91
+        ],
+        [
+          "EQEWOK+ProximaNovaCond-Semibold|15.00",
+          71
+        ],
+        [
+          "EQEWOK+ProximaNovaCond-Medium|12.00",
+          20
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|25.00",
+          14
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "words": 288,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|10.00",
+          1862
+        ],
+        [
+          "EQEWOK+ProximaNovaCond-Medium|12.00",
+          37
+        ],
+        [
+          "EQEWOK+ProximaNovaCond-Semibold|15.00",
+          27
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|25.00",
+          15
+        ],
+        [
+          "EQEWOK+MyriadPro-Cond|12.00",
+          1
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "words": 0,
+      "images": 0,
+      "fonts": []
+    },
+    {
+      "page": 7,
+      "words": 112,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+ProximaNovaCond-Medium|14.00",
+          571
+        ],
+        [
+          "EQEWOK+OpenSans-Semibold|11.00",
+          83
+        ],
+        [
+          "EQEWOK+OpenSans-Bold|15.00",
+          18
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|25.00",
+          8
+        ],
+        [
+          "EQEWOK+OpenSans-CondensedBold|14.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "words": 0,
+      "images": 1,
+      "fonts": []
+    },
+    {
+      "page": 9,
+      "words": 336,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1897
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|25.00",
+          73
+        ],
+        [
+          "EQEWOK+OpenSans-Semibold|10.00",
+          9
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          1
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "words": 375,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2246
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          46
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          1
+        ]
+      ]
+    },
+    {
+      "page": 11,
+      "words": 357,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2071
+        ],
+        [
+          "EQEWOK+MyriadPro-BoldCond|32.24",
+          50
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          18
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          1
+        ]
+      ]
+    },
+    {
+      "page": 12,
+      "words": 183,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1107
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          43
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          27
+        ]
+      ]
+    },
+    {
+      "page": 13,
+      "words": 131,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          795
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          1
+        ]
+      ]
+    },
+    {
+      "page": 14,
+      "words": 0,
+      "images": 1,
+      "fonts": []
+    },
+    {
+      "page": 15,
+      "words": 280,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1593
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|25.00",
+          62
+        ],
+        [
+          "EQEWOK+OpenSans-Semibold|10.00",
+          9
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          1
+        ]
+      ]
+    },
+    {
+      "page": 16,
+      "words": 262,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1451
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          80
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          31
+        ]
+      ]
+    },
+    {
+      "page": 17,
+      "words": 356,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2231
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          47
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          1
+        ]
+      ]
+    },
+    {
+      "page": 18,
+      "words": 383,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2191
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          23
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 19,
+      "words": 0,
+      "images": 0,
+      "fonts": []
+    },
+    {
+      "page": 20,
+      "words": 8,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          53
+        ]
+      ]
+    },
+    {
+      "page": 21,
+      "words": 292,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1574
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|11.00",
+          75
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|25.00",
+          69
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          31
+        ],
+        [
+          "EQEWOK+OpenSans-Semibold|10.00",
+          9
+        ]
+      ]
+    },
+    {
+      "page": 22,
+      "words": 321,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1943
+        ],
+        [
+          "EQEWOK+MyriadPro-BoldCond|26.04",
+          102
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 23,
+      "words": 377,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2278
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          30
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|11.00",
+          14
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 24,
+      "words": 302,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1797
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          20
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 25,
+      "words": 0,
+      "images": 0,
+      "fonts": []
+    },
+    {
+      "page": 26,
+      "words": 0,
+      "images": 1,
+      "fonts": []
+    },
+    {
+      "page": 27,
+      "words": 292,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1637
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|25.00",
+          60
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|11.00",
+          47
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          38
+        ],
+        [
+          "EQEWOK+OpenSans-Semibold|10.00",
+          9
+        ]
+      ]
+    },
+    {
+      "page": 28,
+      "words": 288,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1341
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          393
+        ]
+      ]
+    },
+    {
+      "page": 29,
+      "words": 381,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2249
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          69
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 30,
+      "words": 367,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2250
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          12
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ],
+        [
+          "CPGKMO+OpenSans|11.00",
+          1
+        ]
+      ]
+    },
+    {
+      "page": 31,
+      "words": 91,
+      "images": 2,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          421
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          149
+        ]
+      ]
+    },
+    {
+      "page": 32,
+      "words": 0,
+      "images": 1,
+      "fonts": []
+    },
+    {
+      "page": 33,
+      "words": 322,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1699
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|25.00",
+          75
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          42
+        ],
+        [
+          "EQEWOK+OpenSans-Semibold|10.00",
+          9
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|11.00",
+          3
+        ]
+      ]
+    },
+    {
+      "page": 34,
+      "words": 232,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1330
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          54
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          45
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|11.00",
+          19
+        ]
+      ]
+    },
+    {
+      "page": 35,
+      "words": 369,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2278
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          55
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 36,
+      "words": 171,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          978
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          60
+        ]
+      ]
+    },
+    {
+      "page": 37,
+      "words": 293,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1694
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          85
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          42
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|5.00",
+          1
+        ]
+      ]
+    },
+    {
+      "page": 38,
+      "words": 25,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          169
+        ]
+      ]
+    },
+    {
+      "page": 39,
+      "words": 283,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1593
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|25.00",
+          52
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          29
+        ],
+        [
+          "EQEWOK+OpenSans-Semibold|10.00",
+          9
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 40,
+      "words": 376,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2329
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 41,
+      "words": 173,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          950
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          74
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          30
+        ]
+      ]
+    },
+    {
+      "page": 42,
+      "words": 387,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2365
+        ],
+        [
+          "EQEWOK+OpenSans-BoldItalic|11.00",
+          96
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 43,
+      "words": 363,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2136
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          43
+        ],
+        [
+          "EQEWOK+OpenSans-BoldItalic|11.00",
+          33
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 44,
+      "words": 0,
+      "images": 1,
+      "fonts": []
+    },
+    {
+      "page": 45,
+      "words": 313,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1713
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|25.00",
+          43
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          38
+        ],
+        [
+          "EQEWOK+OpenSans-Semibold|10.00",
+          9
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 46,
+      "words": 391,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2234
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|11.00",
+          57
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          50
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 47,
+      "words": 223,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1207
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          69
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          38
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|11.00",
+          12
+        ]
+      ]
+    },
+    {
+      "page": 48,
+      "words": 366,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2211
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          54
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|11.00",
+          8
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 49,
+      "words": 275,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1665
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 50,
+      "words": 0,
+      "images": 1,
+      "fonts": []
+    },
+    {
+      "page": 51,
+      "words": 287,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1508
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|11.00",
+          150
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|25.00",
+          56
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          50
+        ],
+        [
+          "EQEWOK+OpenSans-Semibold|10.00",
+          9
+        ]
+      ]
+    },
+    {
+      "page": 52,
+      "words": 121,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          671
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          98
+        ]
+      ]
+    },
+    {
+      "page": 53,
+      "words": 300,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1723
+        ],
+        [
+          "EQEWOK+MyriadPro-BoldCond|32.24",
+          134
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          39
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 54,
+      "words": 179,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1010
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          39
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          27
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|5.00",
+          1
+        ]
+      ]
+    },
+    {
+      "page": 55,
+      "words": 374,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2233
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          30
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|11.00",
+          19
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 56,
+      "words": 236,
+      "images": 1,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1184
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          73
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          38
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|11.00",
+          3
+        ]
+      ]
+    },
+    {
+      "page": 57,
+      "words": 1,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 58,
+      "words": 0,
+      "images": 1,
+      "fonts": []
+    },
+    {
+      "page": 59,
+      "words": 309,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1905
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|25.00",
+          43
+        ],
+        [
+          "EQEWOK+OpenSans-Semibold|10.00",
+          10
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 60,
+      "words": 378,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          2195
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|15.00",
+          47
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 61,
+      "words": 282,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1655
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 62,
+      "words": 0,
+      "images": 1,
+      "fonts": []
+    },
+    {
+      "page": 63,
+      "words": 187,
+      "images": 0,
+      "fonts": [
+        [
+          "EQEWOK+OpenSans|11.00",
+          1388
+        ],
+        [
+          "EQEWOK+ProximaNova-Bold|25.00",
+          43
+        ],
+        [
+          "EQEWOK+OpenSans-Italic|9.00",
+          2
+        ]
+      ]
+    },
+    {
+      "page": 64,
+      "words": 0,
+      "images": 1,
+      "fonts": []
+    }
+  ]
+}

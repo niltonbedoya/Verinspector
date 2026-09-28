@@ -1,0 +1,1524 @@
+===== PAGE 01 =====
+Via Structures
+Reflow Process Survivability, Reliability, and Robustness
+Robert (Bob) Neves
+Reliability Assessment Solutions Inc.
+
+===== PAGE 02 =====
+The Printed Circuit Assembler’s Guide to...™
+Via Structures
+Reflow Process Survivability, Reliability, and Robustness
+by Robert (Bob) Neves
+Reliability Assessment Solutions Inc.
+© 2026 IPC Publishing Group Inc.
+All rights reserved.
+IPC Publishing Group, Inc.
+dba: I-Connect007
+3000 Lakeside Drive, Suite 105N
+Bannockburn, IL 60015
+U.S.A.
+ISBN: 978-1-959894-29-2
+
+===== PAGE 03 =====
+Visit I-007eBooks.com for more books in this series.
+I-Connect007.com
+
+===== PAGE 04 =====
+Peer Reviewers
+This book has been reviewed for technical accuracy by the following subject matter experts.
+Dennis Fritz, Consultant
+Fritz Consulting
+Dennis Fritz is a veteran electronics industry
+professional with more than 50 years of expe-
+rience in printed circuit boards, semiconductor
+materials, and defense electronics manufac-
+turing. He’s currently engaged in part-time
+consulting work that focuses on enabling the
+reliable manufacture of defense electronics
+using modern lead-free solder technologies.
+Fritz retired from MacDermid and Science Applications International Corpo-
+ration (SAIC), where he worked extensively on assessing the impact of lead-
+free initiatives on defense electronics. He also served as an independent
+technology consultant, specializing in market research, technology fore-
+casting, and industry roadmapping, including editing the Organic Board
+Fabrication sections of multiple Global Electronics Association (formerly IPC)
+Technology Roadmaps.
+Still an active contributor to the Global Electronics Association, Fritz serves
+on the Association’s Hall of Fame Council. He began his career in 1972
+with DuPont’s Riston™ Division and later held leadership roles in sales and
+marketing at MacDermid.
+He earned a BS in chemical engineering from Rose-Hulman Institute of Tech-
+nology and an MBA in marketing from the University of Delaware.
+Todd MacFadden, Principal
+Development Engineer
+BOSE
+Todd MacFadden is a principal development
+engineer at Bose, where he has worked for 21
+years. He supports the evaluation and adoption
+of new microelectronic technologies for wear-
+able products, and he leads technical evalua-
+tions of competitors’ products. Prior to Bose,
+MacFadden worked for 10 years with nonprofit environmental organizations
+to promote sustainability. He has a master’s in chemical engineering from
+UMass Lowell and bachelor’s degrees in political science and music from the
+University of Colorado Boulder. Away from his laptop, he loves photography,
+classical music, bicycling, and running.
+
+===== PAGE 05 =====
+Meet the Author
+Robert (Bob) Neves, Founder
+Reliability Assessment Solutions Inc.
+Bob Neves is chair and CTO of Reli-
+ability Assessment Solutions Inc.,
+manufacturer of the HATS², a via
+structure and solder joint reliability
+and robustness tester. He is also the
+founder of Microtek Laboratories, an
+independent test facility with opera-
+tions in Jiangsu, China, and California,
+USA. Previously, he served as presi-
+dent of IRTS, manufacturer of the
+original HATS tester.
+A recognized leader in the electronics industry, Neves has served as chair of
+the Global Electronics Association (formerly IPC) Board of Directors. He was
+inducted into the Association’s Hall of Fame, its highest lifetime honor, and
+has received both the Global Electronics Association’s President's Award and
+the Dieter Bergman Fellowship Award in recognition of his long-term contri-
+butions to the industry.
+Throughout his career, Neves has held numerous leadership positions
+within the Global Electronics Association, including chairing the Tech-
+nology Advancement Executive Committee (TAEC), the Rigid Board General
+Committee, the HDI General Committee, the Rigid Board Test Methods Task
+Group, and the Laboratory Qualifications (IPC-QL-653) Committee. He has
+participated in more than 50 Association technical committees.
+Internationally, he served as chair of IEC TC91 Working Group 10, Printed
+Wiring Test Methods, and was a member of IEC TC91 working groups for
+printed circuit boards and copper-clad laminates. He also served as chair of
+the California Circuits Association.
+Neves has authored dozens of technical papers and articles on reliability,
+testing, test methods, and failure analysis. He is the author of the PCB
+Acceptability section in the sixth edition of Coombs' Printed Circuits Hand-
+book. In addition, he has taught numerous industry courses and provided
+consulting services focused on the testing, reliability, and failure analysis of
+electronic systems.
+
+===== PAGE 06 =====
+
+
+===== PAGE 07 =====
+CONTENTS
+C hapter 1
+1 The Three R’s: Reflow Process Survivability, Reliability,
+and Robustness
+Chapter 2
+7 What High Reliability Means When It Comes to Via
+Structures
+Chapter 3
+13 Robustness Testing: Faster Than Real Life,
+and Sometimes Misleading
+Chapter 4
+19 Reflow Process Survivability:
+The Test That Has to Come First
+Chapter 5
+25 The Microsection: Still Useful, No Longer the Reliability
+Tool It Once Was
+Chapter 6
+31 Performance-Based Assessment: The HATS2 Test System
+Chapter 7
+37 Daisy Chains: What They See, What They Miss
+Chapter 8
+43 Single Via Structure Testing: Watching the Failure Begin
+Conclusion
+51 Solutions: A Short Challenge to the Reader
+55 About Reliability Assessment Solutions Inc.
+
+===== PAGE 08 =====
+
+
+===== PAGE 09 =====
+Chapter 1
+The Three R's:
+Reflow Process Survivability,
+Reliability, and Robustness
+You can't throw a rock these days in the electronics industry without
+hitting a discussion about reliability of vias. It's at the top of every
+conference agenda, on the cover of every trade magazine, and tattooed
+on the supplier scorecards of every OEM I work with. The word is so
+popular that I named my company after it (Reliability Assessment Solu-
+tions, in case the rest of this book doesn't give it away). When that
+wasn't enough, the industry started bolting modifiers onto the front:
+High Reliability. Extremely High Reliability. Mission-Critical Reliability.
+I'm waiting for some sort of Super High Ultimate Galactic Reliability to
+make a showing—probably at the next conference.
+Here's the trouble. The word "reliability" is doing the work of three
+different jobs in our industry, and the three jobs require three different
+tests, three different test protocols, and three different ways of reading
+the data. When someone calls me and asks for a "reliability test," there's
+a fifty-fifty chance that what they actually want is one of the other two.
+They don't know it yet, and if I don't catch it during the conversation,
+they're going to spend a budget on the wrong piece of test work.
+This entire book hinges on those three jobs being different from each
+other. If you keep them straight, the rest of the chapters will read like a
+logical progression. If you don't, you will end up like a fellow I once met
+in an IPC committee meeting, who was very proud of how many cycles
+his vias had survived in a robustness test and very surprised when the
+same vias started returning from the field at 18 months. So let me set
+things straight before we go any further. One more piece of vocabulary
+before the three R's: when this book refers to "via structure," it means
+any conductive structure that interconnects layers in a multilayer
+board. Through-hole, microvia, blind, buried, stacked, staggered and
+1
+
+===== PAGE 10 =====
+the circuitry putting these together—all of it is in scope of the via struc-
+ture. Because a via structure is a combination of features, the weakest
+point isn't fixed—it shifts with design and materials.
+Reflow Process Survivability
+The first job is the simplest one to describe and the easiest one to skip,
+which is why I lead with it. Reflow process survivability asks one ques-
+tion: Can the via structures survive the thermal excursions associated
+with soldering? Not the operating life of the product. Not the 20-year
+mission. Just the soldering process in all of its potential incarnations:
+Components attached to side one. Components attached to side two.
+Through-hole soldering. Removal of a bad component. Replace with a
+good component. Removal and replacement of a second bad compo-
+nent. Each one of those operations is a thermal excursion that runs the
+substrate above its glass transition temperature (Tg), and each one of
+them adds cumulative stress to the via structure.
+The industry standard simulation is six cycles of convection reflow per
+IPC-TM-650 Method 2.6.27—three profiles to choose from depending
+on your solder system: 230°C for tin-lead, 245°C for the in-between
+alloys, and 260°C for lead-free. This reflects a realistic scenario. Six
+thermal excursion cycles is what assemblers actually do to a printed
+circuit board on a bad day. If the via structure can't survive six cycles,
+you don't have a reliability problem; you have a "your boards are dead
+before the customer plugs them in" problem. Survivability comes first
+because nothing downstream is meaningful until you've cleared this
+hurdle. Bare PCBs cannot be tested for reliability. That's a bold claim
+that I'll defend in Chapter 4.
+Reliability Testing
+The second job is what most people think they're asking for when they
+request reliability testing. Reliability testing creates an environment
+that accelerates the actual aging factors a board will experience in
+service—and only those factors. The acceleration must be defensible:
+Every factor in the test must map back to a factor in the field. If the field
+doesn't see -55°C, the test has no business going to -55°C, unless you
+can show that the cold side is just a ΔT accelerator, not a new failure
+mechanism. If the field doesn't see temperatures above the substrate's
+2
+
+===== PAGE 11 =====
+glass transition temperature, the test has no business going above Tg-X
+(X being the 10–15°C of headroom you give yourself because high Tg
+resin systems are blends, and you're already above the Tg of one of the
+constituents before the composite Tg shows up on the data sheet).
+Reliability testing produces failures, Reliability testing
+on purpose. That sounds backward
+to anyone who hasn't lived in this produces failures,
+world, but the math demands it.
+Weibull and the other life-prediction on purpose.
+models that turn cycle data into a
+field-life prediction need failure data
+to fit a curve to. A test that produces zero failures in 1,000 cycles is
+a test that tells you nothing about actual life expectancy. The current
+standard reference is IPC-TM-650 Method 2.6.7.2, originally published
+in the early '90s and revised 3 times since then. It superseded MIL-STD-
+202, Method 107, which had been the industry standard since dual-
+chamber air-shock systems began shuttling cages of test coupons back
+and forth in the 1950s.
+The defining feature of reliability testing is restraint. You can always
+turn the heat up further, the cycle faster, the ΔT higher. Restraint is
+what separates reliability data from the third job.
+Robustness Testing
+Robustness testing is reliability testing's impatient cousin. Same equip-
+ment, in many cases, same coupons, often the same operators—but
+the rules go out the window. You cycle above Tg. Rinse and repeat until
+the via structure dies (I have called this "Reflow Solder Them to Death"
+in print before, and I stand by it). You run a ΔT that no real product will
+ever see in any environment short of a re-entry vehicle. You do all of
+this because the test runs faster, and "faster" is sometimes the most
+valuable thing a test can give you. The extreme temperature exposures
+used in robustness testing do not necessarily represent the potential
+extremes and failure acceleration factors a PCB will see in normal use,
+but unlike with reliability testing, they do not need to.
+Robustness has its place. It is the right tool when the question is
+comparative rather than predictive. For example: Which of these three
+3
+
+===== PAGE 12 =====
+drill recipes produces the best via structure? Which laminate vendor's
+material survives more reflow exposures? Which supplier's process is
+more forgiving? Robustness will rank them faster than reliability ever
+could, and the ranking is usually right.
+What robustness will not tell you is how long the winning option will
+last in the field. The acceleration factors that produced the ranking—
+temperatures above Tg, repeated peak excursions, current-induced
+stresses—don't exist in the customer's product. The "more robust"
+board is not necessarily the more reliable board. It is also, almost
+always, the more expensive board. Treating robustness data as reli-
+ability data is the single most common mistake I see, and it is a recur-
+ring source of expensive surprises.
+Figure 1.1. The Three R's.
+Three Jobs, Three Tests, Three Vocabularies
+The three R's—Reflow Process Survivability, Reliability, and Robust-
+ness—each ask a different question. Reflow Process Survivability asks:
+Will the via structure live through assembly? Reliability asks: How long
+will the via structure live in the field? Robustness asks: Which option
+lives longer than the others, and how do I find out before lunch?
+4
+
+===== PAGE 13 =====
+The rest of this book, in one way or another, is about how to ask the
+right one of those three questions, pick the right test to answer it, and
+read the result without lying to yourself. While proper reliability testing
+is grounded in well-established physics-of-failure science, much of the
+industry’s practice is still driven by belief, convention, anecdote, and
+what the other guy did rather than scientific evidence.
+Reliability and robustness testing are a bit like religion in this industry—
+you have faith and believe in something. I’d like to help you believe in
+the right things, and, more importantly, understand the science behind
+the faith.
+Let's start with what "high reliability" actually means today, because
+that phrase has done some traveling since I first started in this
+business.
+5
+
+===== PAGE 14 =====
+
+
+===== PAGE 15 =====
+Chapter 2
+What ‘High Reliability’ Means
+When It Comes to
+Via Structures
+When I started in this industry in the 1980s, "high reliability" was a club
+with a bouncer at the door. The bouncer had a clipboard, and on the
+clipboard there were exactly four names: military, aerospace, deep
+space, and life support. If you were not on the list, you did not get in.
+Your application got the standard commercial qualification, the stan-
+dard commercial test regimen, and the standard commercial expecta-
+tion that the product would last about as long as the warranty card said
+it would.
+Sometime during the last fifteen years, the bouncer fell asleep. When
+he woke up, the rope line was gone, the door was off its hinges, and
+everyone was wearing the T-shirt. Automotive electronics walked in
+first, with reasonable credentials—a car needs to start in an Alaskan
+winter and survive a Saharan summer for ten years, which is a fairly
+serious set of demands. Then medical devices came in, and you can't
+really argue with the case for an implanted cardiac monitor needing
+to be reliable. Then data center infrastructure showed up, because
+a hyperscale operator running tens of thousands of servers cannot
+tolerate the failure rates that were perfectly acceptable for a desktop
+PC. Then satellites—once a club of a few dozen national assets, now
+a constellation business with thousands of birds in low Earth orbit, all
+of which were built fast, cheap, and disposable, but which still cannot
+afford to fail in formation. Industrial control. Autonomous vehicles.
+Networking gear in places nobody is going to send a service technician.
+The membership grew, and the bouncer is not coming back.
+7
+
+===== PAGE 16 =====
+A New Club, an Old Test Regimen
+Here is the trouble with that. Most of the test methods we use to qualify
+a "high reliability" PCB were written for the original four members of
+the club, and the via structure requirements reflected the via structures
+those members used. In 1990, the critical interconnect in a high reli-
+ability PCB was typically a 0.5 mm or 0.6 mm diameter plated through-
+hole in a relatively forgiving 8-layer FR-4 stackup. The barrel was thick.
+The aspect ratio was modest. The substrate had room to expand. The
+thermal shock specification asked the through-via to survive 100+
+cycles between -55°C and +125°C, and if it did, you shipped it (see
+Figure 2.1).
+In 2026, the via structures on PCBs I see every week that are deemed
+“high reliability” are 75 µm to 100 µm diameter stacked or staggered
+microvias, three+ layers deep, in a substrate that may include one or
+more high Tg blends, low-loss resins, and embedded passive or active
+components that change the local thermal environment in ways the
+test method's authors never imagined. The aspect ratio is aggressive.
+The plating is thinner in absolute terms even though the percentage is
+similar. The substrate's Z-axis Coefficient of Thermal Expansion (CTE)
+above Tg is 200 to 400 ppm per °C; copper is about 17. Every reflow
+excursion, every thermal cycle, every minute spent above Tg drives a
+cumulative stress concentration into the plating-to-pad interface that
+the 1990 specification never had to worry about.
+Figure 2.1. Example of Resistance Change vs. Cycles during reliability testing.
+8
+
+===== PAGE 17 =====
+The product attributes used to define "high reliability" in the standards
+documents have certainly evolved with advances in materials, fabrica-
+tion processes, and interconnect technology. Standards now contain
+requirements for via structures that would have been uncommon or
+nonexistent when many of the original qualification methods were
+developed. The problem is not that the fabrication requirements have
+stood still; it is that the qualification methods have changed much more
+slowly than the technologies they are asked to evaluate.
+Over the last two decades, we have rapidly scaled via density, reduced
+feature sizes, adopted new materials, and introduced increasingly
+complex via structures. We have also expanded the language used
+to describe the attributes we believe contribute to higher reliability.
+What has changed far less are the test methods used to validate those
+assumptions. As a result, qualification methods originally developed
+around relatively large plated through-holes are now routinely being
+applied to structures that are fundamentally different in both geom-
+etry and failure mechanisms.
+What Changed, and Why the Via Is the Bottleneck
+Three things changed at the same time, which is usually the recipe
+for an industry surprise. First, the via shrank. A modern HDI stackup
+may have via structures an order of magnitude smaller than what was
+considered aggressive in 1990. Second, the operating environment got
+hotter. Today's components run at junction temperatures that would
+have been considered failure modes a generation ago, and that heat
+has to go somewhere. The PCB sees more of it than the data sheets
+sometimes admit. Third, the assembly process got harsher. Lead-free
+reflow puts the via through a 240°C to 260°C peak instead of 215°C
+to 225°C, and modern double-sided assembly with rework/repair adds
+excursions that did not exist when most of the relevant requirements
+and test methods were written.
+Each of those three changes alone would have been manageable.
+Together, they put the via structure in a place it was not designed to
+be. The plating-to-pad interface, the innerlayer connection, the corner
+where a microvia lands on its target pad—these are now the routine
+first failure points in field returns, and they are first failure points that
+9
+
+===== PAGE 18 =====
+the legacy "high reliability" qualification and testing regime is poorly
+equipped to find.
+This is not a complaint about the standards bodies. I have spent an
+almost unbearable amount of time in those rooms, and I can tell you
+that the standards bodies are not the slow ones. They write what they
+are asked to write. The slow ones are the OEMs, CEMs and the qualifica-
+tion bodies that are still applying a baby boomer qualification regime to
+Gen Alpha or Beta via structures and writing the term "high reliability"
+on the resulting datasheet without irony.
+A Reframe Worth Keeping
+The phrase "high reliability" was used to describe a market segment.
+It described who was buying the board, and the implicit assumption
+was that the buyer's environment was harsher than the commercial
+average. That definition served us well as long as the harshness was
+concentrated in a few segments.
+Today the harshness is everywhere. A consumer-grade automotive
+ECU sees more thermal cycles in its first year than a 1990s avionics
+box saw in its lifetime. A 5G base station sits on a pole and bakes. An
+autonomous-vehicle power conversion module rides a hostile thermal
+environment for a decade. The market segment the buyer occupies is
+no longer a useful proxy for what the via structure is going to have to
+endure.
+I have come to think about "high reliability" as a description of a failure
+mode rather than a market segment. The failure mode is this: a via
+structure that survives qualification, production, ships, and dies in the
+field within the warranty period because the qualification and product
+monitoring regime did not see the failure beginning. That failure mode
+is independent of the buyer. It happens to mil/aero. It happens to auto-
+motive. It happens to medical. It happens, increasingly, to consumer
+electronics whose buyers have decided that "consumer" no longer
+means "disposable."
+The rest of this book is about that failure mode and what the industry
+is starting to do about it. The good news is that we have the tools. The
+harder news is that using them requires letting go of some habits we
+have had since 1990, and that letting go is the slow part.
+Let's start with the test we reach for when we want results before lunch.
+10
+
+===== PAGE 19 =====
+
+
+===== PAGE 20 =====
+Figure 3.1. My favorite robustness test technician.
+12
+
+===== PAGE 21 =====
+Chapter 3
+Robustness Testing:
+Faster Than Real Life,
+and Sometimes Misleading
+When I first started in this industry, there was a television commer-
+cial that ran during football games for American Tourister luggage. The
+commercial put both a hard-shell and soft-sided suitcase in a cage with
+a gorilla, and the gorilla—who was not gentle about his work—beat the
+suitcases up and down the cage for half a minute. At the end of the
+commercial, the hard-shell suitcase looked fine, the soft-sided suitcase
+leaked clothes, the gorilla looked unsatisfied, and the voice-over said
+something to the effect of, "It's not how good it looks. It's how long it looks
+good."
+That commercial is the perfect introduction to robustness testing. It is
+also a useful warning about it. The gorilla is faster than six months of
+real airline travel, and a suitcase that survives the gorilla is probably a
+suitcase that will survive years of business trips. But the gorilla is likely
+not what your suitcase is actually going to encounter, and a suitcase
+that fails the gorilla test is not necessarily a suitcase that would fail in
+the field. The gorilla test is a comparison tool wearing the costume of a
+prediction tool, and the difference matters.
+A great deal of via structure testing in our industry is done with one
+gorilla or another.
+What Robustness Adds, and Why
+I called robustness testing reliability testing's impatient cousin back
+in Chapter 1, and the family resemblance is real: similar equipment,
+similar coupons, often the same operators. What the cousins don't
+share is restraint. What separates robustness from reliability testing
+is the willingness to push beyond what the field will ever see. Cycle at
+temperatures above Tg. Push the upper cycling temperature to 190°C,
+13
+
+===== PAGE 22 =====
+230°C, 245°C, 260°C—temperatures the product will encounter only
+during assembly, not during operation. Rinse and Repeat until the via
+structure dies. Drop a coupon directly from a hot bath into a cold bath,
+the liquid-to-liquid technique which produces thermal transitions no
+real product is ever subjected to outside a re-entry vehicle. Run current
+through the conductors of the coupon to drive resistive heating through
+conduction that pushes traces, materials and via structures through
+cycles in minutes instead of hours.
+All of these tests accelerate failures. None of them accelerate the exact
+same failures that would occur during use in the field. That is the central
+thing to keep straight. A robustness test compresses time at the cost
+of fidelity—that is, it sacrifices some resem-
+Robustness
+blance to real-world service conditions in
+exchange for obtaining results quickly.
+testing is often
+For example, suppose I want to compare via
+less concerned structures from three different manufac-
+turers and determine which one builds the
+with predicting structures most resistant to separation or
+fatigue cracking. I could run a highly accel-
+exactly how long erated thermal robustness test and obtain a
+ranking in hours or days rather than waiting
+a product will weeks or months for a true reliability test
+to provide results. The robustness test may
+survive...
+not reproduce acceleration of the exact
+temperatures, dwell times, heating rates,
+or failure mechanisms seen in actual service, but it can still provide a
+useful answer to the question: Which option is more robust than the
+others?
+That is the tradeoff. The more aggressively we compress time, the
+less confidence we should have that the test perfectly represents field
+behavior. Robustness testing is often less concerned with predicting
+exactly how long a product will survive than with quickly identifying
+which design is likely to survive longer.
+This is the purpose of robustness testing. The technique exists because
+there are perfectly good engineering questions that don't require
+14
+
+===== PAGE 23 =====
+fidelity, only ranking, such as: Which drill parameters produce the
+best via structure? Which laminate material survives the most reflow
+exposures before via structure failure? Which hole-cleaning chemical
+produces the best interface? Which supplier's process is the most
+forgiving when something goes a little sideways on the production line?
+Robustness testing will rank those options faster than reliability testing
+ever could and, as discussed below, the ranking is usually right.
+The trouble starts when the ranking gets read as a life prediction.
+The 8×, 20×, 60×, 100× Problem
+The IPC industry standard for component attachment process surviv-
+ability is six cycles of convection reflow per IPC-TM-650 Method 2.6.27.
+Six is the number that the committee deemed approximates what
+an assembled board actually sees in the worst-case combination of
+double-sided attachment, connector soldering, and a couple rounds
+of rework/repair. Six is the number that asks: "Can the via structure
+survive the assembly process?"
+In the last few years, I have received test requests for 8×, 20×, 60×, and
+100× simulated reflow cycles, all framed as "reliability" testing. None of
+them are reliability testing. They are robustness testing. A board that
+has been through 100 simulated reflow cycles is a board that has been
+through roughly 17 worst-case assembly lines. There is no real-world
+product that experiences that thermal history. The data those tests
+produce is real and useful—for comparison. It is dangerous when read
+as field-life prediction, because none of the boards going to the field
+are going to see a fraction of those extreme excursions.
+The same caution applies to thermal cycling above Tg. Above the
+substrate's glass transition temperature, the Z-axis expansion rate of
+the resin matrix jumps from the 50 to 70 ppm per °C range to 200 to
+400 ppm per °C—a factor of three to eight, depending on the resin
+system. The via structure suddenly has to absorb that expansion, and
+it does so by stressing the barrel and the innerlayer connections more
+aggressively than it ever does below Tg. That stress will rank materials
+and processes against each other beautifully. It will not tell you how
+long any of them will live in a product whose operating temperature
+stays well below Tg, because the dominant failure mechanism in that
+15
+
+===== PAGE 24 =====
+test is a mechanism that never engages during a product’s life cycle.
+When a customer asks for "high cycle count" robustness data and then
+uses the cycles-to-failure number as a life-expectancy input, the predic-
+tion is going to be wrong, and it is going to be wrong in the direction of
+pessimism. The acceleration factors that hurried the test failures along
+do not exist in the field. The product will live longer in the customer's
+hands than predicted by the test data, until it doesn't.
+When to Reach for It
+Robustness has a real and important place in this industry. I run robust-
+ness tests in my facility every week, and I recommend them confidently
+for the questions they are good at answering. Which materials. Which
+suppliers. Which processes. Which design changes. Which chemicals.
+The comparative question.
+What robustness will not tell you is how long the winner will last.
+That requires a reliability test, with restraint applied to the accelera-
+tion factors, run within the bounds of physics the product will actu-
+ally experience. A more robust product is not necessarily a more reli-
+able product. It is, however, almost always a more expensive product.
+Tighter material specifications, more conservative drill parameters,
+and beefier plating chemistries all cost additional money. That money
+is well spent if the product needs the robustness, and badly spent if it
+just needs to ship.
+The discipline of using robustness testing appropriately is mostly a
+discipline of language. Use the word "reliability" when you mean reli-
+ability. Use the word "robustness" when you mean robustness. Refuse
+the temptation to read one as the other just because the data arrived
+faster. The gorilla is a useful collaborator, but he is not the airline
+baggage handler, and the suitcase that survives him still has to survive
+LAX.
+16
+
+===== PAGE 25 =====
+
+
+===== PAGE 26 =====
+
+
+===== PAGE 27 =====
+Chapter 4
+Reflow Process Survivability:
+The Test That Has to Come First
+I made a bold claim at the end of Chapter 1, and I am going to defend it
+here: Bare PCBs cannot be tested for reliability.
+When I say it out loud at conferences, the audience reaction is usually a
+half-second pause followed by a lot of sideways glances. Half the room
+is wondering if I have lost my mind. The other half is thinking about
+all the testing they have specified on bare boards over the years and
+quietly recalculating the value of that data. The claim sounds heretical
+because for most of our industry's history we have tested bare boards
+for reliability. We have done it with the standard solder-float-then-
+microsection ritual, we have done it with thermal-shock chambers full
+of unpopulated coupons, and we have written specifications around
+the results. So, what changed?
+What changed is that the assembly process became the largest single
+thermal stress event a via structure ever experiences, and any robust-
+ness test or reliability prediction that doesn't account for it is predicting
+the wrong thing.
+Life Begins After Component Attachment
+The reliability of an electronic product begins after components are
+attached to the PCB. Before that point, the PCB is a half-built object,
+and a half-built object cannot meaningfully be tested for the life of
+the finished assembly. Every life expectancy you care about—Weibull
+predictions, MTBF estimates, warranty math, the field-failure rate that
+will eventually show up on someone's dashboard—is a property of the
+assembled board, not of the bare PCB that left fabrication.
+That component attachment process, considered honestly, is not
+gentle. A modern double-sided PCBA sees side-one component attach-
+ment at peak reflow temperature, then side-two attachment at peak
+19
+
+===== PAGE 28 =====
+reflow temperature, then connector soldering, then any rework or
+repair the assembler has to do for components that didn't take the first
+time. The IPC industry standard simulation acknowledges this reality
+with six cycles of convection reflow simulation per IPC-TM-650 Method
+2.6.27, run at one of three peak temperatures depending on the solder
+system: 230°C for tin-lead, 245°C for the in-between alloys, and 260°C
+for lead-free. Six cycles is accepted as the worst-case number that an
+assembler will actually subject a board to on a difficult day. It is not a
+hypothetical number. It is what happens.
+Figure 4.1. Example of via structures failing after 5 reflow simulation cycles, already
+degraded to the point of failure before the first cycle of subsequent reliability or
+robustness testing. Without the reflow simulation, this PCB would likely have
+passed reliability or robustness testing—since the degraded via structure
+was hidden behind a passing result until it came back from the field.
+Each of those reflow excursions takes the substrate above its glass
+transition temperature, which means the Z-axis expansion rate of the
+resin matrix shifts into overdrive and the via structure must absorb the
+difference. The via structure was designed to absorb it. The first time.
+Maybe even the third or fourth time. By the sixth time, in a marginal
+structure, things have started to give that did not give before. By the
+time the board is delivered to the assembler's customer, the via struc-
+ture has already used up some portion of its life budget, and the ques-
+tion for the rest of the book is how much.
+Reliability testing on a coupon that has not been through reflow
+process survivability is reliability testing on a board that does not
+20
+
+===== PAGE 29 =====
+exist. The PCBA your customer ships went through multiple compo-
+nent attachment thermal cycles. The bare board on your test bench did
+not. Testing the second one is not testing what your customer ships.
+The Microsection-After-Thermal-Stress Workflow
+The legacy way of doing component-attachment-process survivability
+was to dip the coupon in a solder pot for 10 or 20 seconds and then
+microsection it to see if the via plating and substrate materials survived.
+That ritual goes back to wave-solder days, when "the assembly process"
+really did consist of a single dip in a solder bath. It is a perfectly reason-
+able simulation of a wave-solder process, and a perfectly poor simula-
+tion of a hot-air convection reflow oven.
+A wave-solder bath is a thermal shock—the via structure goes from room
+temperature to peak in seconds and back down in seconds. A modern
+reflow oven is a profile—preheat, soak, reflow peak, cooldown—that
+takes several minutes from start to finish, and the via structure spends
+the entire profile being worked by the substrate's expansion in ways
+the solder dip never simulated. Ten to twenty seconds in a solder pot
+does not produce the same stress on the via structure as four to eight
+minutes in a multi-zone convection oven, because the integrated time
+above Tg is different by an order of magnitude. The solder dip is fine
+for what it is. But it is not what the via structure is going to experience
+in your customer's surface mount assembly facility.
+That is one limitation of the legacy workflow. The other is more serious.
+The Self-healing Failure
+When a microvia structure fails during the high-temperature portion
+of a reflow cycle, the substrate's expansion has created a separation
+within the copper plating or at the interface between the plated copper
+and the pad. As the board cools and the substrate contracts, the same
+expansion that opened the separation pulls the surfaces back into
+contact. The connection becomes mechanical again. The electrical path
+is restored. The structure tests electrically fine at room temperature.
+The board passes functional test, ships, and works in the field—for a
+while. Eventually, the degraded mechanical connection fatigues, the
+surfaces no longer connect up the way they did, and the via structure
+opens during a thermal excursion while in service (Figure 4.1).
+21
+
+===== PAGE 30 =====
+This failure mode is not theoretical. It is one of the most common
+reasons microvias come back from the field after passing every test the
+fabricator and the assembler ran on them. And it is a failure mode that
+is invisible to any test that only measures resistance at room tempera-
+ture, before and after the assembly simulation. By the time the coupon
+cools down, the easily measurable evidence is gone.
+Catching the self-healing failure requires monitoring the via structure's
+resistance during the reflow cycle, in situ, with sensitivity that allows
+capture of these high temperature separations. That capability is the
+reason IPC-TM-650 Method 2.6.27 was written the way it was—to allow
+electrical monitoring during the simulated reflow profile, not just after
+it. A chain-driven convection reflow oven on the production floor cannot
+do that. A solder pot cannot do that. Only a test system designed for
+in situ measurement during reflow simulation can do that, and not all
+of them are equally good at it.
+The Sequence
+The order of operations in via structure testing is not negotiable, and
+it is the same regardless of whether the goal is reliability or robust-
+ness. Reflow process survivability comes first. Six cycles of simulated
+reflow at the appropriate peak temperature, with electrical monitoring
+during the profile, with the coupon's via structures evaluated for both
+immediate failure and the resistance behavior that signals self-healing
+in progress. Then, and only then, the coupon is qualified to enter the
+rest of the test regime—thermal shock cycling for reliability, or which-
+ever extended robustness protocol the customer has specified.
+The current 6+100 protocol—six cycles of simulated reflow followed by
+100 cycles of thermal shock at temperatures comfortably below Tg—
+captures both halves of the question in a single test sequence: Will the
+via structure survive the assembly process, and how much life does it
+have left after assembly? The HATS² test system can run that protocol
+in less than 24 hours. Two decades ago, the same protocol would have
+taken a week across multiple chambers. The convergence of the two
+tests into one sequence is one of the things that has made perfor-
+mance-based reliability assessment finally practical for high-volume
+work.
+22
+
+===== PAGE 31 =====
+Figure 4.2. 6x cycles of simulated reflow followed by 100x reliability cycles.
+If you only do one thing differently after reading this book, do the
+assembly process survivability test (simulated reflow) before reliability
+or robustness testing, and run it with electrical monitoring during simu-
+lated reflow. Everything else in the next four chapters is detail.
+Figure 4.3. Reflow simulation before reliability or robustness testing.
+In the next chapter, I’ll talk about the tool we previously used for all of
+this—the microsection—and what it can and cannot still do for us.
+23
+
+===== PAGE 32 =====
+
+
+===== PAGE 33 =====
+Chapter 5
+The Microsection: Still Useful,
+No Longer the Reliability Tool
+It Once Was
+I do not want to get rid of the microsection. I have spent 40+ years
+staring into them for clues to the mystery of life. There was a micro-
+scope (with NIC optics) in my lab that I was irrationally fond of, and
+there is institutional memory in the way our technicians prepare and
+read those microsections that took decades to build. Anyone who reads
+this chapter as a call to put the microscopes in a closet has misread it.
+The microsection earns its keep every day on the work it is good at.
+Asking the microsection to assess the reliability of today's via struc-
+tures, however, is like asking a Polaroid camera to take a picture of the
+moon. The optics are wonderful for the job they were designed for. The
+job in question is not that job.
+What Microsections Are Still Excellent For
+Construction verification is the first thing on the list, and it is non-nego-
+tiable. When you need to know what the layer thicknesses are, whether
+the resin filled the way it was supposed to, whether the glass-cloth
+weave is delaminated, whether the registration is on target, or whether
+the copper plating meets the spec called for, the microsection answers
+all of those questions cleanly and at lower cost than any alternative. It
+is the right tool for laminate evaluation, plating quality assessment, and
+the dozens of routine measurements that go into qualifying a stackup
+or auditing a manufacturing process.
+Failure analysis is the second non-negotiable application. When a board
+has come back from the field with a known failure and you need to find
+the why, a properly prepared microsection of the failed location is still
+one of the most valuable diagnostic tools we have. You see the crack.
+You see the separation. You see the void. You see the delamination.
+25
+
+===== PAGE 34 =====
+The microsection answers the post-mortem question better than any
+in situ method, because at post-mortem, the failure is already there
+and the microsection is allowed to focus all its precision on capturing it.
+Both of these applications are forensic in character. They look at struc-
+tures that have already declared themselves, either by design (you know
+what you want to verify) or by failure (you know what went wrong). The
+microsection's strengths line up with that kind of work.
+Where Microsection Falls Short on Reliability
+The reliability question is different. Reliability asks how long a popula-
+tion of via structures will live, given a population of assembled boards
+exposed to a population of operating conditions. It is a statistical ques-
+tion, not a forensic one. And the microsection is profoundly terrible at
+statistics.
+Figure 5.1. The truth of what the microsection sees.
+The arithmetic is unforgiving. A standard microsection cuts through a
+circular barrel—one copper slice on each side. That gives you two points
+around a 360° structure to evaluate. Most reliability microsection work-
+flows examine three barrels per coupon. So, a typical microsection-
+based "reliability" assessment is being asked to characterize a popu-
+lation that may include 20,000 or more via structures on a single PCB
+panel by examining six slices distributed across three via structures.
+That is not a sample size. That is a rounding error. Upping sampling to
+26
+
+===== PAGE 35 =====
+6 microsections per production panel? Still a rounding error.
+The "pretty versus ugly" framework does not rescue this. We have spec-
+ifications that distinguish between pretty plating and ugly plating, and
+we toss boards whose microsections show the wrong attributes. There
+is inherent allowance for a little ugly plating as the copper volume in
+the via structure is several times that of the circuits connecting to it, but
+if we see any ugly plating in the small microsection sample, we need
+to assume it affects reliability where it may not. There is some correla-
+tion between pretty plating and reliable plating: pretty does tend to last
+longer than ugly, on average, in the conditions under which the speci-
+fications were written. But the correlation is weak, because the things
+that determine reliability—substrate-to-copper expansion mismatch,
+peak temperature exposure, reflow profile shape, number of thermal
+excursions—are not visible in the microsection at room temperature.
+The microsection sees the result of those forces if the result has fully
+expressed itself by the time it is made. It does not see the behavior of
+the forces themselves as the real-time resistance monitoring during
+simulated reflow does.
+This is becoming a more serious problem every year, because the
+structures the microsection is being asked to evaluate are getting
+harder to evaluate: stacked/staggered microvias, three deep, on offset
+target pads, in substrates with embedded components. The technician
+trying to grind and polish down to the centerline of all of those struc-
+tures simultaneously is being asked to perform a feat that approaches
+artistry or in some cases wizardry. Sometimes the centerline of one
+structure is in a different plane than the centerline of the next, and a
+single section cannot capture both. As substrate via structures shrink
+toward the dimensions that semiconductor packaging uses, the micro-
+section is increasingly an artifact of the technician's skill more than of
+the structure's truth.
+The Expansion-Rate Mismatch the Microsection
+Cannot See
+The dominant failure mechanism in via structures is mechanical, and it
+is driven by the difference in coefficient of thermal expansion between
+the copper barrel and the substrate around it. Copper expands at about
+17 ppm per °C in all directions. The substrate's Z-axis CTE depends
+27
+
+===== PAGE 36 =====
+on temperature. Below the glass transition temperature, the Z-axis
+expansion of a typical FR-4 is in the 50–70 ppm per °C range, already
+significantly higher than copper, but manageable. Above Tg, the same
+substrate's Z-axis expansion can be anywhere from 200–400 ppm per
+°C, and the higher Tg resin blends are not always better. The via struc-
+tures are being asked to withstand the forces these differences create
+(Figure 5.2).
+Figure 5.2. Coefficient of thermal expansion mismatch rates.
+Every reflow cycle exposes the substrate to temperatures well above
+Tg. Every moment spent within 10–15°C of Tg degrades the resin's
+mechanical properties for the next excursion. The result is a working
+stress on the via structure that accumulates with thermal history, stays
+invisible at room temperature, and reveals itself only in the microsec-
+tion, at the end of the story.
+This is why I describe the microsection as a forensic tool and not a reli-
+ability tool. The forensic tool evaluates the corpse. The reliability tool
+needs to watch the patient.
+28
+
+===== PAGE 37 =====
+The Bridge to Performance-Based Assessment
+Performance-based assessment of via structures is the response to the
+microsection's limits. It does not ask, "What does the structure look
+like at room temperature after the test?" It asks, "What does the struc-
+ture's electrical resistance do during the test?" That shift in question
+is more profound than it sounds. It moves the assessment from the
+post-mortem domain to the in situ domain, and it allows the test to
+detect failures current techniques cannot detect, including the self-
+healing failures we covered in Chapter 4, which mechanically recon-
+nect on cooldown and give the appearance of acceptable via structure
+integrity. It also ignores the pretty vs. ugly issue of the microsection as
+performance not attributes rule here.
+Performance-based assessment also takes the statistical-sample
+problem head-on. Where the microsection examines six slices across
+three structures, an in situ system can monitor hundreds of complete
+via structures in parallel through a thermal shock/cycling or simu-
+lated reflow profile. The HATS² test system, for instance, can resolve
+144 individual daisy chain nets across 72 IPC "D" style coupons in a
+single chamber load. That is not a rounding error any longer. That is a
+measurable sampling.
+Figure 5.3. IPC-2221B Appendix A “D” coupon with connectors ready for HATS2 testing.
+The microsection is not going away. It will remain like a well-worn
+wrench in the toolbox, and we will continue to use it for the construc-
+tion-verification and forensic work it does superbly. But the era in which
+the microsection was the primary tool for assessing the reliability of via
+structures is ending, and the industry has been overdue for the change
+to a performance-based evaluation for at least 20 years.
+The next chapter is about what's replacing it.
+29
+
+===== PAGE 38 =====
+GEN3 CEO Andy Naisbitt poses with Bob and the HATS² Reflow, Reliability, and Robustness
+test system after installation at GEN3's Technical Centre in Hampshire, England.
+
+===== PAGE 39 =====
+Chapter 6
+Performance-Based
+Assessment:
+The HATS² Test System
+When I sat down to design the HATS² test system, I was not trying to
+build a better gorilla. I was trying to build the complete via structure
+test system I had wanted in my own lab for 40 years.
+I had spent a long career running an independent testing laboratory,
+with 14 large dual-chamber systems and an assortment of every other
+reliability-test technology the industry had produced. I had watched
+what worked and what didn't. I had watched the same problems show
+up year after year: the slow cycle times, the limited measurement preci-
+sion, the inability to do reflow simulation and thermal shock cycling
+without two pieces of equipment in two corners of the lab, the impos-
+sibility of seeing failures during reflow rather than after them. I had
+also watched a steady drift toward higher Tg materials, smaller via
+structures, substrates, lead-free temperatures, and complex microvia
+structures, none of which the legacy equipment had been designed for.
+The HATS² test system is the equipment I would have ordered in 1995
+if it had existed.
+What the System Actually Does
+At the level of physics, the HATS² test system uses high-velocity convec-
+tion air as its heat-transfer mechanism. This is not an exotic choice.
+It is the same physical mechanism used by every multi-zone convec-
+tion reflow oven on every assembly line in the world, and the same
+physical mechanism used by the dual-chamber thermal shock systems
+that have been the industry's reliability workhorse since the 1960s. The
+HATS² test system is faster than the dual chamber—six to ten cycles per
+hour rather than one or two—because it moves air aggressively past
+31
+
+===== PAGE 40 =====
+the test coupons rather than relying on a stainless-steel cage to slowly
+come up to temperature along with the samples. The air volume in
+the HATS² chamber turns over multiple times per second. The thermal
+mass that must change temperature is only the coupon itself, not the
+cage carrying it. Heat transfer becomes limited only by the coupon's
+mass and thermal conductivity, which is the physical limit of how fast
+you can move heat into and out of a sample in air without changing the
+failure physics.
+The operating range of the HATS² test system is -65°C to +265°C. That
+range covers the simulated reflow work of IPC-TM-650 Method 2.6.27
+(peak temperatures of 230°C, 245°C, or 260°C depending on solder
+system), the thermal shock cycling work of IPC-TM-650 Method 2.6.7.2
+(cold side as low as -55°C or -65°C against an upper temperature kept
+comfortably below the substrate's Tg), and the robustness testing
+protocols that push above Tg or extend reflow exposures well beyond
+the 6x standard repeated simulated reflow to failure at 245°C or 260°C,
+thermal cycling with the upper temperature deliberately set above Tg,
+or extended cycle counts beyond the standard 100X. One chamber. One
+coupon load. All three methods. The 6+100 cycle protocol—six cycles
+of simulated reflow followed by one hundred cycles of thermal shock—
+runs to completion in less than 24 hours, and a robustness sequence
+pushing the same coupons through dozens of simulated reflow cycles
+at 260°C runs in a similar window without rewiring or repackaging the
+coupons (see Figure 4.2, page 23). The same coverage on legacy equip-
+ment took weeks across multiple chambers.
+Resistance is monitored in situ during the entire profile, including during
+reflow peak. This is the capability that catches the self-healing failures
+of Chapter 4. The HATS² test system uses a 4-wire Kelvin measure-
+ment on every test net, with the meter and switching electronics
+climate-controlled to suppress drift, and with mechanical wetted-relay
+switching that allows enough current through the measurement loop
+to extract sub-100 µΩ precision from a sub-milliohm via structure. Drift
+correction is built into the coupon design itself, with reference circuits
+whose values are known and whose changes can be removed from the
+via structure measurement. The result is a measurement system that
+32
+
+===== PAGE 41 =====
+HATS² Test Chamber with 5x Surface Temperature Monitoring Thermocouples.
+can resolve the resistance change from a 10% separation in a 1mΩ via
+structure in real time, while the substrate is still above Tg and the via
+structure is still being mechanically worked.
+Capacity matches the precision. A single HATS² chamber load can run
+72 IPC-2221B Appendix A "D" coupons (2 nets each) for 144 nets, 36
+traditional HATS coupons (4 nets each) for 144 nets, or 36 HATS² single
+via coupons (7 nets each) for 252 nets. Run any of those configurations
+through 1,000 cycles, and you finish in under a week. The same 1,000
+cycles on a dual chamber takes 42 days, and the dual chamber typi-
+cally has significantly fewer measurement channels and holds fewer
+coupons.
+Comparison to the Alternatives
+While this book highlights HATS² technology, it is also a technical book,
+so let me discuss the alternatives. There are several other technologies
+in the market for via-structure reliability and survivability testing, and
+each has strengths and weaknesses worth understanding.
+33
+
+===== PAGE 42 =====
+Dual-chamber thermal shock systems have been the reliability work-
+horse since the 1960s. They use convection air, just like the HATS² test
+system. They have decades of historical data, broad industry accep-
+tance, and excellent compliance with the standard methods. Their
+limitations are speed (one to two cycles per hour, because the heavy
+sample-transport cage has to come to temperature with the samples)
+and the lack of integrated electrical monitoring (a separate measure-
+ment system has to be wired through a moving port on the chamber,
+which constrains both the number of test nets and the precision achiev-
+able). Dual chamber is still a good choice for facilities that already own
+the equipment and are running long, methodical reliability programs.
+It is not a good choice for fast-turn work or for facilities that need to do
+simulate reflow in addition to thermal shock.
+Current-induced thermal cycling, marketed under names like IST and
+CITC, uses resistive heating of conductors built into the test coupon.
+The coupon heats itself from the inside out through conduction by
+passing current through copper traces and via structures that are part
+of the coupon's design. This is fast—the coupon reaches temperature
+quickly—and there is a large installed base. The trade-offs are real and
+worth flagging. The technique relies on the coupon's own copper as
+both the heating element and the temperature sensor, which means
+the temperature reading depends on assumptions about copper purity
+and uniformity that are not always accurate at the scale of microvia
+structures. The "cold side" of the cycle is convection-based using room
+temperature air, which gives a lower ΔT than systems with sub-room-
+temperature cooling and thus a different acceleration profile. Current-
+induced systems are well suited for process survivability and robust-
+ness testing. Using them for reliability testing and field-life prediction
+demands a thorough understanding of both the end product's end-use
+environment and how the test protocol relates to it—so that accelera-
+tion factors incurred during test are correctly accounted for.
+Liquid-to-liquid thermal shock cycles coupons between a hot oil bath
+and a cold oil bath using a mechanical arm. The thermal transfer rate of
+liquid and associated rate of temperature rise is extreme, much more
+aggressive than anything the field will produce, which adds accelera-
+tion factors that may not correspond to real-life operating physics. The
+34
+
+===== PAGE 43 =====
+technique is fast. That extreme transition makes it a strong robustness
+and screening tool. Using it to predict field life is a different matter—
+the aggressive transition and associated extended hot dwell add accel-
+eration factors that have to be tied back to the product's real end-use
+environment before any field-life claim holds up.
+Oil-bath and sand-bath techniques are other heat-transfer media that
+some laboratories use. They produce higher transition rates than air,
+which means the test results do not correlate cleanly with the field
+environment a real product encounters in a real assembly line or oper-
+ating environment. They have their applications for robustness and
+survivability work. Reliability prediction is the harder case—the transi-
+tion rates differ enough from air that the results have to be carefully
+mapped to the product's actual operating environment before any
+field-life claim holds up, regardless of how the test is labeled.
+The point of this comparison is not to argue that one technology is
+universally superior. It is that the heat-transfer mechanism, the
+electrical-monitoring capability, and the temperature range of the
+test directly determine what the test data actually means. Different
+mechanisms produce different results on the same coupon. Carefully
+matching the test method to the failure physics of the field environ-
+ment is the difference between a reliability number you can trust and
+a number you cannot.
+The Right Test for the Question Being Asked
+The HATS² test system is, in the end, an answer to a specific design ques-
+tion: Is it possible to build one piece of equipment that performs every
+via structure test the industry needs, with the precision the modern
+via structure deserves, in a time frame that lets it be used as a routine
+production tool rather than a research instrument? After four years
+of putting prototypes into independent test laboratories and another
+year of iteration on software and operator interface, the answer turned
+out to be yes.
+The next two chapters dig into the coupon side of the question, because
+the choice of coupon design has at least as much bearing on what the
+test reveals as the choice of test system. We start with the daisy chain.
+35
+
+===== PAGE 44 =====
+
+
+===== PAGE 45 =====
+Chapter 7
+Daisy Chains: What They See,
+What They Miss
+The daisy chain is the workhorse of via reliability testing. It has been
+the workhorse for as long as via reliability testing has been a discipline,
+and it will continue to be the workhorse for years to come, because
+the installed base of coupons, fixtures, test methods, historical data-
+bases, and committee/customer based specifications all assume the
+daisy chain at the center of the test net. There are very good reasons
+for that, and I am not here to argue with any of them.
+The daisy chain is also one of the most common reasons via failures
+are missed in qualification and surface only when the field complaint
+arrives. Both of those statements are true at the same time, and the
+second one is the one most engineers in our industry have not yet
+absorbed.
+This chapter is about why.
+Why the Daisy Chain Became the Default
+The IPC-2221B Appendix A "D" coupon is the most common via struc-
+ture reliability test coupon in our industry, and most modern PCB
+design tools can generate it automatically as part of a panel layout.
+The "D" coupon is, at its core, two daisy chains of via structures, with
+the connecting traces routed to plug into the test system’s resistance-
+monitoring system. It is easy to design, easy to manufacture, easy to
+test, and produces a single resistance number per chain that is straight-
+forward to interpret. This default exists because it is practical and easy
+to implement.
+A daisy chain works on a simple premise. Significant resistance changes
+in the via structures in the chain will produce a measurable change in
+the chain's overall resistance. Cycle the coupon thermally, watch the
+resistance, and when the resistance change rises above some threshold
+(5 or 10% above the starting value are common ones), declare a failure.
+37
+
+===== PAGE 46 =====
+The number of vias in the chain provides a kind of statistical sample: the
+more vias, the more opportunities to catch a significant failure some-
+where in the population. That premise is correct in its broad outlines
+and dangerously misleading in its details.
+The Math of Why a Chain Hides Early-Stage Failures
+Here is the calculation that is worth carrying around in your head when-
+ever you read daisy chain results.
+The resistance of a typical plated via structure at room temperature
+is typically less than 0.001Ω. Call it 0.0008Ω for the sake of round
+numbers. The resistance of a typical daisy chain on a test coupon at
+room temperature is between 0.2Ω to 0.5Ω. The via structures them-
+selves contribute somewhere between 20% and 40% of the chain's total
+resistance. The remaining 60–80% comes from the connecting traces
+between the vias, the copper routing on the surface and innerlayers
+that ties the chain together.
+A 10% resistance change in the chain—a standard failure threshold—
+therefore requires a much larger fractional change in the via structure
+population. If you assume, optimistically, that 40% of the chain's resis-
+tance is via structures and 60% is connecting traces, then a 10% chain
+change requires the via structure portion to change by 25% on average.
+At the more pessimistic end of the range—20% via structure contribu-
+tion—the same 10% chain change requires 50% degradation across all
+via structures. That is not a 10% degradation in the average via struc-
+ture. It is a 25–50% degradation in all the via structures uniformly. And,
+"average" is doing a lot of work in those numbers, because reality is
+that via structures don't fail uniformly; one or two structures degrade
+faster than the rest while the rest stay nearly intact.
+A worked example makes this concrete. Take a chain whose resistance
+starts at 0.200Ω. A single via structure in that chain experiences a 50%
+separation—call it a 0.0005Ω increase in that via structure's resistance.
+The chain's resistance becomes 0.2005Ω. The fractional change is
+0.25%. It will not trigger a 10% failure threshold. It will not trigger a 5%
+threshold. It will not even trigger a 1% threshold. It will look like normal
+noise, because it is below the detection sensitivity of the measurement
+system, and because chamber temperature variation alone produces a
+similar fluctuation.
+38
+
+===== PAGE 47 =====
+Figure 7.1. A representation of daisy chain resistance composition.
+That last point is worth emphasizing. The temperature coefficient of
+resistance for pure copper is approximately 0.4% per °C. A typical thermal
+shock or reflow simulation chamber holds its setpoint to ±1.5 °C. So,
+the measurement is being challenged to detect a sub-percent change
+in chain resistance against a baseline that is itself moving by ±0.6%
+as the chamber temperature wanders within its rated tolerance. The
+signal is in the noise before the metrology even has a chance to fail.
+The honest version of the math is closer to this: a 10% rise in chain
+resistance, in a chain of 30 to 100 via structures, typically corresponds
+to one or two via structures that have separated by 95% or more, with
+the rest of the population still essentially intact. Even simultaneous
+20% degradation across most or all of the via structures in the chain
+stays within the measurement noise floor.
+What the Chain Is Actually Telling You
+Stripped of the ceremony, this is what a daisy chain resistance measure-
+ment reliably tells you: at least one via in the chain has experienced
+near-total separation, or several vias have experienced substantial
+separation simultaneously. The chain is good at finding the end of a via
+structure's failure. It is poor at finding the beginning.
+39
+
+===== PAGE 48 =====
+For some applications, the end is what you want. Compliance to legacy
+specifications often requires daisy chain results because that is what
+the spec was written around. Regression against historical databases
+requires daisy chain results because that is what the historical data
+is. Detection of fully failed via structures during long-term reliability
+cycling requires daisy chain results because that is the failure mode the
+customer cares about by that stage.
+For other applications, the end is far too late. If you are trying to char-
+acterize a new material, evaluate new drill parameters, or understand
+the mechanism by which microvias are failing in your customer's field
+returns, the daisy chain's blindness to early-stage failure is a serious
+problem. By the time the chain has registered a failure, the structure
+that failed has been disintegrating for multiple cycles, and any informa-
+tion about when and how the failure began has been averaged out of
+the data. You learn that the via structure failed. You don't learn what to
+change to keep the next one alive.
+The Fallacy of ‘More Via Structures = More Statistics’
+Engineers are sometimes told that adding more via structures to the
+daisy chain improves the statistical sampling of the test, and that a
+longer chain therefore produces better data. This is true in the limit
+case where all via structures fail at exactly the same rate, and false in
+essentially every real-world case.
+The numbers are worth carrying around. For a "similarly manufactured"
+population of 1,200 via structures, say, 1,200 vias drilled by a single drill
+bit on a single setup, getting 95% confidence with a 5% margin of error
+requires a sample of about 125 via structures. That is a manageable
+chain length in principle. The trouble is that the population on a real
+PCB panel is almost never 1,200 similarly manufactured via structures.
+It is several smaller populations stacked together: multiple drill groups,
+multiple plating cycles, multiple innerlayer registrations, multiple
+aspect ratios. Each subpopulation needs its own confidence math, and
+the chain that was statistically meaningful for a single attribute turns
+out to be statistically meaningless for any of the subpopulations that
+actually drove the failure mode you care about.
+40
+
+===== PAGE 49 =====
+Adding via structures to a chain raises the chain's total resistance
+proportionally. To keep the measurement in a sensible range, the test
+measurement current usually has to be reduced. Lower current means
+less measurement sensitivity. Less sensitivity means more noise. More
+noise means the threshold at which a real change becomes detectable
+rises. Past about 30 via structures in a chain, the practical detection
+threshold starts to climb faster than the statistical benefit of the addi-
+tional sample. With a daisy chain larger than 30 via structures, there are
+more opportunities for failures, but you are detecting fewer of them.
+The structures-in-a-chain question, properly framed, is not "How do I
+get better statistical confidence in my results?" Rather, it is "What is the
+smallest change I need to detect, and how many via structures can I
+include in the chain before that change becomes invisible?"
+For finished failures and legacy compliance, daisy chains continue to
+do their job. To detect the beginning of a via structure’s failure rather
+than the end of it, you need to measure one via structure at a time.
+Similarly, daisy chains are ineffective as a process control tool; corre-
+lating the mechanisms of a via structure failure to an aberrant process
+condition requires understanding when and how a via structure starts
+to fail. A single via test circuit, where changes in resistivity due to crack
+initiation and propagation or capture pad separation for example, can
+be more precisely and accurately measured with a single via structure
+than with a daisy chain. The next chapter is about how, and why it took
+the industry so long to make that practical.
+41
+
+===== PAGE 50 =====
+
+
+===== PAGE 51 =====
+Chapter 8
+Single Via Structure Testing:
+Watching the Failure Begin
+If you want to observe a via structure fail from initiation, you must test one
+via. Everything else averages the failure process towards invisibility.
+That sentence is a one-line summary of Chapter 7, and it is also the
+design premise for what comes next. The daisy chain shows you the
+end of the story. The single via structure shows you the beginning. And
+until quite recently, the beginning was not a story most laboratories
+were equipped to read, because the metrology required was just too
+hard.
+Why Single Via Testing Was Impractical for So Long
+Measuring the resistance of a single via structure during a thermal cycle
+is one of the more unforgiving measurements in PCB testing. The target
+resistance is typically 0.0005Ω to 0.001Ω. The change you are trying to
+detect—say, a 10% separation in a single via structure—is on the order
+of 0.0001Ω. To resolve that with confidence requires sub-100µΩ preci-
+sion in a measurement environment where the test cabling is meters
+long, the chamber temperature is changing across a 200°C range, and
+every connector and switch contact in the path is contributing its own
+variable resistance to the total.
+Four-wire Kelvin techniques are the starting point. A Kelvin measure-
+ment isolates the test-lead resistance from the via resistance by using
+separate current-injection and voltage-sense paths. The HATS² test
+system takes the Kelvin technique a step further by measuring the test
+leads in both directions, which catches and compensates for asym-
+metric lead degradation that would otherwise show up in the data as
+drift.
+Drift itself is the next problem. Measurement accuracy of meters and
+switching electronics drifts with temperature. Cable resistivity drifts with
+43
+
+===== PAGE 52 =====
+temperature. The whole measurement chain is sensitive to changes in
+ambient conditions in ways that are inconsequential at the daisy chain
+scale and disastrous at the single via scale. The HATS² test system make
+all of this routine across a multi-day test using a climate-controlled area
+for meter, switching and relays.
+The HATS² single via coupon includes reference circuits built into its
+surface—that are measured continuously alongside the via structure
+nets. Any drift that sneaks through to the reference circuits is, by defi-
+nition, drift in the test and measurement system, and can be removed
+from the via structure measurement. The result is a single via reading
+Figure 8.1. An Eye Chart describing the difference between
+single and bidirectional compensation.
+44
+
+===== PAGE 53 =====
+that is corrected for the system's This high current
+own behavior in real time.
+is only engaged
+High test current is the third piece.
+To extract the precision required,
+for milliseconds
+the measurement system has
+to push significant current—on
+the order of 1A—through the via to avoid resistive
+structure under test. That requires
+switching electronics that can heating of the
+handle the current without contact
+resistance dominating the path, test circuit while
+which in turn requires mechanically
+wetted relays rather than the solid-
+providing accurate
+state switches that are typically
+used in systems that test at 10mA
+readings.
+current. This high current is only
+engaged for milliseconds to avoid
+resistive heating of the test circuit while providing accurate readings.
+All of which adds up, as the engineering lead on the project once put
+it to me, to "extremely difficult." It is not impossible, but it requires a
+coordinated set of design choices in the coupon, the cabling, the relays,
+the meter, and the climate control. Until those pieces converged, single
+via testing was a research-bench curiosity, not a production capability.
+The Committee Work That Opened the Door
+Before any of the equipment described above existed, a working group
+within the German automotive industry—the ZVEI group, published
+a methodology for testing single via structures during dual-chamber
+thermal cycling. The automotive industry had a problem with via fail-
+ures showing up in the field that their existing daisy chain qualifica-
+tion testing was not catching, and they needed a way to see the fail-
+ures begin rather than just detecting them at the end. The ZVEI work
+was eventually codified at the European standards level as CENELEC
+EN 61189-3-719, "Monitoring of single plated-through hole (PTH) resis-
+tance change during temperature cycling."
+That European standard is the philosophical anchor of single via
+45
+
+===== PAGE 54 =====
+testing in our industry. It established that the technique was real, that
+the math was sound, and that the failures it caught were failures the
+industry needed to be catching. What it did not establish was a way to
+do this work at production volumes; the original ZVEI implementation
+was understandably slow, low-throughput, and required dedicated
+dual-chamber equipment with custom wiring. But it was the proof of
+concept; the production tool came later.
+The HATS² Single Via Coupon
+The patented HATS² single via coupon is a 7-net design. Each of those
+seven nets can be configured as a single via test net or as a daisy chain
+of via structures, at the designer's discretion. That choice is more
+important than it sounds. It allows a single coupon to carry both single
+via structure measurements (for seeing the beginning of failure) and
+short daisy chain measurements (for bridging to historical data and for
+compliance with legacy specifications) on the same physical sample,
+exposed to the same thermal history, in the same chamber load.
+Figure 8.2. HATS2 single/daisy coupon.
+46
+
+===== PAGE 55 =====
+A common configuration is one or two daisy chain nets paired with five
+or six single via structure nets. The daisy chains satisfy the customer
+who wants results in the historical format. The single via structures
+provide the new information, the early-failure data that the daisy chain
+misses. Both types of information come out of the same test, with no
+additional equipment, no additional run time, and no additional coupon
+real estate beyond what the standard "D" coupon already occupies on
+a production panel. Each test net can be an entire via structure or part
+of one. This makes differentiation of failure mechanism much more
+granular allowing you to electrically determine failures down to the
+layer to layer level.
+Statistical sampling, finally, becomes meaningful. A HATS² test system
+can run 36 single via coupons in a single chamber load, for a total of 252
+nets. If those 252 nets are configured as 252 single via structures, you
+have a population sample reasonable enough to support meaningful
+statistical inference about the via structure population on the boards
+the coupons represent. A 1,000-cycle test on that population finishes in
+under a week. A comparable population sampled through daisy chains
+alone, even if the chains were sensitive enough to detect the same
+failures, would take significantly longer to run on legacy equipment
+that has longer test cycles or tests fewer coupons per chamber load,
+requiring multiple consecutive tests.
+The Math Worth Carrying Around
+A 50% separation in a single via structure produces a roughly 0.0005Ω
+change in a 0.001Ω single via structure test net. On a single via struc-
+ture measurement with sub-100µΩ precision, that is a clearly visible
+50% step in the data—the kind of change that triggers an investigation.
+The same 50% separation in single via structure of a 36-via daisy chain
+whose total resistance is around 0.1Ω (via structures and intercon-
+necting circuits) produces a 0.0005Ω change in a 0.1Ω measurement, a
+0.5% change that disappears into the noise floor of the chamber's own
+temperature variation.
+That is not a difference in test rigor. It is a difference in what is physically
+possible to detect with the two net designs. The single via structure
+measurement makes the failure's initiation visible. The daisy chain
+47
+
+===== PAGE 56 =====
+measurement does not. Both nets are looking at the same single via
+structure failure on the same coupon at the same time but only one of
+them can detect it.
+Figure 8.3. How a 50% separation in 1 via structure looks electrically.
+It Doesn't Need to Be One or the Other
+The choice the industry has been asked to make was framed as testing
+single vias versus daisy chains. With the HATS² single via coupon's 7-net
+architecture, the choice changes character. It is no longer single via
+structure or daisy chain. It is single via structure and daisy chain, on
+the same coupon, at the designer's discretion, with the design decision
+made net-by-net based on what each net is supposed to tell you.
+That is the conceptual frame I would like every PCB engineer reading
+this book to leave with. Pick what each net should tell you, then design
+the net to actually tell you that. Use the daisy chain when you need fully
+failed via detection or compliance to a historical specification. Use the
+single via structure net when you need to know when a via structure
+started to fail, what part of the via structure failed, what triggered it, the
+shape of the failure curve and how long it took the structure to die. Use
+both when you need both, which is most of the time.
+The closing chapter pulls the threads together.
+48
+
+===== PAGE 57 =====
+49
+
+===== PAGE 58 =====
+
+
+===== PAGE 59 =====
+Conclusion
+Solutions: A Short Challenge
+to the Reader
+We have covered a fair amount of territory in eight chapters, and most
+of it amounts to one observation made several different ways: The
+methods used to assess the reliability of via structures have remained
+largely unchanged for 50 years, but the via structures themselves have
+changed significantly in those 50 years. The technology moved. The test
+methods didn't. We are, finally, watching the test methods catch up.
+The threads tie together about like this. The three R's—Reflow Process
+Survivability, Reliability, and Robustness—are different tests answering
+different questions and confusing them costs time and money. Surviv-
+ability has to come first, because the assembly process is the largest
+single thermal stress event a via structure ever sees, and any reliability
+or robustness data on a board that hasn't been through the assembly
+simulation is data on a board that does not exist. The microsection
+earned its keep on construction and forensics and will continue to
+earn it there, but it is no longer the right tool for assessing the reli-
+ability or robustness of structures it can barely resolve. Performance-
+based assessment, with electrical monitoring during the actual stress
+events, catches failures the room-temperature-microsection workflow
+cannot—including the self-healing failures that keep showing up in
+field returns. Daisy chains tell you the end of the failure story. Single via
+structures tell you the beginning. The test you specify should match the
+failure mechanism you fear.
+None of that is news to the people who have been working on it for the
+last decade. What is news is that the equipment, the coupon designs,
+the test methods, and the industry documentation—ZVEI's codified
+standard, industry adoption of the technique, and a growing body of
+IPC committee work—have matured to the point where performance-
+based via reliability and robustness assessment is a routine production
+51
+
+===== PAGE 60 =====
+capability rather than a research project. That took a long time. What
+we have now is a genuine toolkit: multiple approaches, multiple coupon
+formats, and validated methodologies—and the ability to match the
+right one to the question being asked.
+Why the Change Is Slow
+Industry change in our world is slow for a specific reason: most of us
+learned how to do this work before the failure modes that drive today's
+via structures even existed. The microsection-and-thermal-stress work-
+flow was correct for the structures it was developed against. The daisy
+chain coupon was correct for the questions it was asked. The dual-
+chamber thermal shock methodology was state of the art for 50 years.
+None of that history is wrong. It is just no longer sufficient.
+When you have done something the same way for half a career,
+changing the way you do it requires a reason—and the reasons usually
+arrive in the form of a customer requirement, a field-return investiga-
+tion that points back to a missed failure mode, or a specification update
+from an OEM/CEM whose patience has run out. That is how change has
+happened in this industry for as long as I have been in it. Standards
+and test methods are almost always written in response to failures that
+have already happened. The forward-looking work is rare.
+What I see now, more often than I used to, is fabricators who have
+decided not to wait for the customer to push. They are putting perfor-
+mance-based assessment equipment in their own facilities because
+they have done the math on field-return cost and concluded that
+catching a failure in qualification is dramatically cheaper than catching
+it after assembly, and orders of magnitude cheaper than catching it
+after delivery. Those fabricators are the ones who will set the pace for
+the next decade. The rest of the industry will follow them, eventually,
+because their customers will make them.
+A Challenge to the Reader
+If you are responsible for via structure reliability in your organization,
+you have more leverage than you may think. The tests you specify
+shape the data your supply chain produces, and the data your supply
+chain produces shapes the decisions your design team makes down-
+stream. Specifying performance-based testing where it is appropriate,
+52
+
+===== PAGE 61 =====
+asking for single via data on the structures that need it, requiring elec-
+trical monitoring during reflow simulation rather than only before and
+after—these are not radical demands. They are catching the test meth-
+odology up to the structure being tested.
+If you are involved in standards work, you have more leverage still. The
+methods that govern via structure reliability and robustness testing are
+written and maintained by people, and the people who show up to the
+meetings are the people who get to write the next revision. I have spent
+a long (and sometimes painful) career in those rooms, and I can tell you
+that the rooms benefit from every additional voice that arrives with
+field experience and a willingness to engage. The industry is short on
+those voices, not long on them.
+If you are a fabricator looking at this information for the first time, I
+encourage you to start by running one comparison. Pick a board your
+customers have asked questions about. Test it with the legacy surviv-
+ability-and-reliability workflow you currently use. Test it again with
+performance-based assessment that includes electrical monitoring
+during reflow simulation and at least some single via data. Compare
+what the two tests catch. The conversation that follows that compar-
+ison tends to be a productive one, and it tends to lead in the direction
+the rest of the industry is moving.
+The technology is here. The test methods are here. The standards are
+catching up. What is needed now is the part of the work that is always
+slowest in our industry—adoption—and that part of the work happens
+one engineer, one fabricator, one OEM/CEM at a time.
+You can make a difference.
+53
+
+===== PAGE 62 =====
+
+
+===== PAGE 63 =====
+About Reliability Assessment
+Solutions Inc.
+Reliability Assessment Solutions (RAS) is a specialized electronics
+reliability company focused on helping manufacturers evaluate
+the robustness and long-term performance of electronic products
+and systems. Founded by industry expert Robert (Bob) Neves, the
+company combines consulting, test equipment manufacturing, and
+intellectual property development to support reliability engineering
+and failure prevention in the electronics industry. RAS is best known
+for its HATS² test system, designed to identify circuit interconnec-
+tion and isolation failures through advanced thermal and electrical
+bias testing methods. The company provides tools and methodolo-
+gies used to assess product durability, reliability, and failure mecha-
+nisms in printed circuit boards and electronic assemblies. Drawing on
+decades of industry leadership and technical expertise, RAS supports
+engineers and manufacturers in improving product quality, reducing
+field failures, and enhancing overall system performance. Its work
+emphasizes practical reliability testing techniques that help compa-
+nies develop more robust and dependable electronic products. For
+more information about Reliability Assessment Solutions Inc. visit
+Reliability-Assessment.com.
+For more on the HATS² test system itself—including coupon designs,
+test profiles, and licensing for the patented HATS² single via coupon—
+visit HATS-Tester.com.
+55
+
+===== PAGE 64 =====

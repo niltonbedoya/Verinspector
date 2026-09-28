@@ -1,0 +1,5250 @@
+[
+  {
+    "id": "p01_b001_r00",
+    "page": 1,
+    "block_id": "p01_b001",
+    "bbox": [
+      226.434,
+      550.045,
+      400.651,
+      589.372
+    ],
+    "style": "bold_roman",
+    "size": 21.0,
+    "color": 2301728,
+    "source": "Robert (Bob) Neves",
+    "translation": ""
+  },
+  {
+    "id": "p01_b001_r01",
+    "page": 1,
+    "block_id": "p01_b001",
+    "bbox": [
+      226.434,
+      550.045,
+      400.651,
+      589.372
+    ],
+    "style": "normal_roman",
+    "size": 13.0,
+    "color": 2301728,
+    "source": "Reliability Assessment Solutions Inc.",
+    "translation": ""
+  },
+  {
+    "id": "p01_b002_r00",
+    "page": 1,
+    "block_id": "p01_b002",
+    "bbox": [
+      82.769,
+      108.478,
+      352.61,
+      170.595
+    ],
+    "style": "bold_roman",
+    "size": 44.0,
+    "color": 2301728,
+    "source": "Via Structures",
+    "translation": ""
+  },
+  {
+    "id": "p01_b002_r01",
+    "page": 1,
+    "block_id": "p01_b002",
+    "bbox": [
+      82.769,
+      108.478,
+      352.61,
+      170.595
+    ],
+    "style": "normal_roman",
+    "size": 13.0,
+    "color": 2301728,
+    "source": "Reflow Process Survivability, Reliability, and Robustness",
+    "translation": ""
+  },
+  {
+    "id": "p02_b000_r00",
+    "page": 2,
+    "block_id": "p02_b000",
+    "bbox": [
+      59.342,
+      116.003,
+      378.298,
+      148.619
+    ],
+    "style": "bold_roman",
+    "size": 21.0,
+    "color": 2301728,
+    "source": "The Printed Circuit Assembler’s Guide to...TM",
+    "translation": ""
+  },
+  {
+    "id": "p02_b001_r00",
+    "page": 2,
+    "block_id": "p02_b001",
+    "bbox": [
+      165.823,
+      145.751,
+      267.524,
+      171.119
+    ],
+    "style": "bold_roman",
+    "size": 21.0,
+    "color": 2301728,
+    "source": "Via Structures",
+    "translation": ""
+  },
+  {
+    "id": "p02_b002_r00",
+    "page": 2,
+    "block_id": "p02_b002",
+    "bbox": [
+      101.086,
+      180.793,
+      332.262,
+      197.369
+    ],
+    "style": "normal_italic",
+    "size": 12.5,
+    "color": 2301728,
+    "source": "Reflow Process Survivability, Reliability, and Robustness",
+    "translation": ""
+  },
+  {
+    "id": "p02_b003_r00",
+    "page": 2,
+    "block_id": "p02_b003",
+    "bbox": [
+      170.335,
+      218.349,
+      263.014,
+      230.369
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "by Robert (Bob) Neves",
+    "translation": ""
+  },
+  {
+    "id": "p02_b004_r00",
+    "page": 2,
+    "block_id": "p02_b004",
+    "bbox": [
+      149.301,
+      242.301,
+      284.047,
+      253.119
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Reliability Assessment Solutions Inc.",
+    "translation": ""
+  },
+  {
+    "id": "p02_b005_r00",
+    "page": 2,
+    "block_id": "p02_b005",
+    "bbox": [
+      155.354,
+      266.301,
+      277.995,
+      277.119
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "© 2026 IPC Publishing Group Inc.",
+    "translation": ""
+  },
+  {
+    "id": "p02_b006_r00",
+    "page": 2,
+    "block_id": "p02_b006",
+    "bbox": [
+      181.993,
+      278.301,
+      251.355,
+      289.119
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "All rights reserved.",
+    "translation": ""
+  },
+  {
+    "id": "p02_b007_r00",
+    "page": 2,
+    "block_id": "p02_b007",
+    "bbox": [
+      168.718,
+      314.301,
+      264.63,
+      325.119
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "IPC Publishing Group, Inc.",
+    "translation": ""
+  },
+  {
+    "id": "p02_b008_r00",
+    "page": 2,
+    "block_id": "p02_b008",
+    "bbox": [
+      157.194,
+      326.301,
+      276.154,
+      361.119
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "dba: I-Connect007 3000 Lakeside Drive, Suite 105N Bannockburn, IL 60015",
+    "translation": ""
+  },
+  {
+    "id": "p02_b009_r00",
+    "page": 2,
+    "block_id": "p02_b009",
+    "bbox": [
+      206.117,
+      362.301,
+      227.231,
+      373.119
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "U.S.A.",
+    "translation": ""
+  },
+  {
+    "id": "p02_b010_r00",
+    "page": 2,
+    "block_id": "p02_b010",
+    "bbox": [
+      170.559,
+      398.301,
+      262.791,
+      421.119
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "ISBN: 978-1-959894-29-2",
+    "translation": ""
+  },
+  {
+    "id": "p03_b000_r00",
+    "page": 3,
+    "block_id": "p03_b000",
+    "bbox": [
+      107.586,
+      253.723,
+      323.641,
+      265.594
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Visit I-007eBooks.com for more books in this series.",
+    "translation": ""
+  },
+  {
+    "id": "p03_b001_r00",
+    "page": 3,
+    "block_id": "p03_b001",
+    "bbox": [
+      177.621,
+      409.043,
+      253.635,
+      420.914
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 1990302,
+    "source": "I-Connect007.com",
+    "translation": ""
+  },
+  {
+    "id": "p04_b000_r00",
+    "page": 4,
+    "block_id": "p04_b000",
+    "bbox": [
+      162.421,
+      83.485,
+      301.348,
+      117.54
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Dennis Fritz, Consultant",
+    "translation": ""
+  },
+  {
+    "id": "p04_b000_r01",
+    "page": 4,
+    "block_id": "p04_b000",
+    "bbox": [
+      162.421,
+      83.485,
+      301.348,
+      117.54
+    ],
+    "style": "normal_roman",
+    "size": 12.0,
+    "color": 2301728,
+    "source": "Fritz Consulting",
+    "translation": ""
+  },
+  {
+    "id": "p04_b001_r00",
+    "page": 4,
+    "block_id": "p04_b001",
+    "bbox": [
+      35.28,
+      122.04,
+      389.609,
+      222.73
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Dennis Fritz is a veteran electronics industry professional with more than 50 years of experience in printed circuit boards, semiconductor materials, and defense electronics manufacturing. He’s currently engaged in part-time consulting work that focuses on enabling the reliable manufacture of defense electronics using modern lead-free solder technologies.",
+    "translation": ""
+  },
+  {
+    "id": "p04_b002_r00",
+    "page": 4,
+    "block_id": "p04_b002",
+    "bbox": [
+      35.28,
+      226.54,
+      389.625,
+      314.73
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Fritz retired from MacDermid and Science Applications International Corporation (SAIC), where he worked extensively on assessing the impact of leadfree initiatives on defense electronics. He also served as an independent technology consultant, specializing in market research, technology forecasting, and industry roadmapping, including editing the Organic Board Fabrication sections of multiple Global Electronics Association (formerly IPC) Technology Roadmaps.",
+    "translation": ""
+  },
+  {
+    "id": "p04_b003_r00",
+    "page": 4,
+    "block_id": "p04_b003",
+    "bbox": [
+      35.28,
+      318.54,
+      389.618,
+      369.23
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Still an active contributor to the Global Electronics Association, Fritz serves on the Association’s Hall of Fame Council. He began his career in 1972 with DuPont’s RistonTM Division and later held leadership roles in sales and marketing at MacDermid.",
+    "translation": ""
+  },
+  {
+    "id": "p04_b004_r00",
+    "page": 4,
+    "block_id": "p04_b004",
+    "bbox": [
+      35.28,
+      373.04,
+      387.002,
+      398.73
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "He earned a BS in chemical engineering from Rose-Hulman Institute of Technology and an MBA in marketing from the University of Delaware.",
+    "translation": ""
+  },
+  {
+    "id": "p04_b005_r00",
+    "page": 4,
+    "block_id": "p04_b005",
+    "bbox": [
+      163.8,
+      415.985,
+      325.167,
+      464.04
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Todd MacFadden, Principal Development Engineer",
+    "translation": ""
+  },
+  {
+    "id": "p04_b005_r01",
+    "page": 4,
+    "block_id": "p04_b005",
+    "bbox": [
+      163.8,
+      415.985,
+      325.167,
+      464.04
+    ],
+    "style": "normal_roman",
+    "size": 12.0,
+    "color": 2301728,
+    "source": "BOSE",
+    "translation": ""
+  },
+  {
+    "id": "p04_b006_r00",
+    "page": 4,
+    "block_id": "p04_b006",
+    "bbox": [
+      35.28,
+      469.54,
+      389.625,
+      612.73
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Todd MacFadden is a principal development engineer at Bose, where he has worked for 21 years. He supports the evaluation and adoption of new microelectronic technologies for wearable products, and he leads technical evaluations of competitors’ products. Prior to Bose, MacFadden worked for 10 years with nonprofit environmental organizations to promote sustainability. He has a master’s in chemical engineering from UMass Lowell and bachelor’s degrees in political science and music from the University of Colorado Boulder. Away from his laptop, he loves photography, classical music, bicycling, and running.",
+    "translation": ""
+  },
+  {
+    "id": "p04_b007_r00",
+    "page": 4,
+    "block_id": "p04_b007",
+    "bbox": [
+      35.28,
+      30.335,
+      209.605,
+      66.51
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Peer Reviewers",
+    "translation": ""
+  },
+  {
+    "id": "p04_b008_r00",
+    "page": 4,
+    "block_id": "p04_b008",
+    "bbox": [
+      35.28,
+      68.554,
+      386.991,
+      80.398
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "This book has been reviewed for technical accuracy by the following subject matter experts.",
+    "translation": ""
+  },
+  {
+    "id": "p05_b000_r00",
+    "page": 5,
+    "block_id": "p05_b000",
+    "bbox": [
+      45.0,
+      83.335,
+      223.65,
+      283.08
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Robert (Bob) Neves, Founder",
+    "translation": ""
+  },
+  {
+    "id": "p05_b000_r01",
+    "page": 5,
+    "block_id": "p05_b000",
+    "bbox": [
+      45.0,
+      83.335,
+      223.65,
+      283.08
+    ],
+    "style": "normal_roman",
+    "size": 12.0,
+    "color": 2301728,
+    "source": "Reliability Assessment Solutions Inc.",
+    "translation": ""
+  },
+  {
+    "id": "p05_b000_r02",
+    "page": 5,
+    "block_id": "p05_b000",
+    "bbox": [
+      45.0,
+      83.335,
+      223.65,
+      283.08
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Bob Neves is chair and CTO of Reliability Assessment Solutions Inc., manufacturer of the HATS2, a via structure and solder joint reliability and robustness tester. He is also the founder of Microtek Laboratories, an independent test facility with operations in Jiangsu, China, and California, USA. Previously, he served as president of IRTS, manufacturer of the original HATS tester.",
+    "translation": ""
+  },
+  {
+    "id": "p05_b001_r00",
+    "page": 5,
+    "block_id": "p05_b001",
+    "bbox": [
+      45.0,
+      288.39,
+      399.334,
+      371.58
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "A recognized leader in the electronics industry, Neves has served as chair of the Global Electronics Association (formerly IPC) Board of Directors. He was inducted into the Association’s Hall of Fame, its highest lifetime honor, and has received both the Global Electronics Association’s President's Award and the Dieter Bergman Fellowship Award in recognition of his long-term contributions to the industry.",
+    "translation": ""
+  },
+  {
+    "id": "p05_b002_r00",
+    "page": 5,
+    "block_id": "p05_b002",
+    "bbox": [
+      45.0,
+      376.89,
+      399.336,
+      460.08
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Throughout his career, Neves has held numerous leadership positions within the Global Electronics Association, including chairing the Technology Advancement Executive Committee (TAEC), the Rigid Board General Committee, the HDI General Committee, the Rigid Board Test Methods Task Group, and the Laboratory Qualifications (IPC-QL-653) Committee. He has participated in more than 50 Association technical committees.",
+    "translation": ""
+  },
+  {
+    "id": "p05_b003_r00",
+    "page": 5,
+    "block_id": "p05_b003",
+    "bbox": [
+      45.0,
+      465.39,
+      399.331,
+      520.58
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Internationally, he served as chair of IEC TC91 Working Group 10, Printed Wiring Test Methods, and was a member of IEC TC91 working groups for printed circuit boards and copper-clad laminates. He also served as chair of the California Circuits Association.",
+    "translation": ""
+  },
+  {
+    "id": "p05_b004_r00",
+    "page": 5,
+    "block_id": "p05_b004",
+    "bbox": [
+      45.0,
+      525.89,
+      399.33,
+      609.08
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Neves has authored dozens of technical papers and articles on reliability, testing, test methods, and failure analysis. He is the author of the PCB Acceptability section in the sixth edition of Coombs' Printed Circuits Handbook. In addition, he has taught numerous industry courses and provided consulting services focused on the testing, reliability, and failure analysis of electronic systems.",
+    "translation": ""
+  },
+  {
+    "id": "p05_b005_r00",
+    "page": 5,
+    "block_id": "p05_b005",
+    "bbox": [
+      45.0,
+      30.335,
+      229.573,
+      66.51
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Meet the Author",
+    "translation": ""
+  },
+  {
+    "id": "p07_b000_r00",
+    "page": 7,
+    "block_id": "p07_b000",
+    "bbox": [
+      86.375,
+      92.057,
+      376.87,
+      145.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 1",
+    "translation": ""
+  },
+  {
+    "id": "p07_b000_r01",
+    "page": 7,
+    "block_id": "p07_b000",
+    "bbox": [
+      86.375,
+      92.057,
+      376.87,
+      145.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "The Three R’s: Reflow Process Survivability, Reliability, and Robustness",
+    "translation": ""
+  },
+  {
+    "id": "p07_b001_r00",
+    "page": 7,
+    "block_id": "p07_b001",
+    "bbox": [
+      86.375,
+      150.803,
+      351.855,
+      205.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 2",
+    "translation": ""
+  },
+  {
+    "id": "p07_b001_r01",
+    "page": 7,
+    "block_id": "p07_b001",
+    "bbox": [
+      86.375,
+      150.803,
+      351.855,
+      205.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "What High Reliability Means When It Comes to Via Structures",
+    "translation": ""
+  },
+  {
+    "id": "p07_b002_r00",
+    "page": 7,
+    "block_id": "p07_b002",
+    "bbox": [
+      86.375,
+      213.057,
+      313.367,
+      265.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 3",
+    "translation": ""
+  },
+  {
+    "id": "p07_b002_r01",
+    "page": 7,
+    "block_id": "p07_b002",
+    "bbox": [
+      86.375,
+      213.057,
+      313.367,
+      265.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "Robustness Testing: Faster Than Real Life, and Sometimes Misleading",
+    "translation": ""
+  },
+  {
+    "id": "p07_b003_r00",
+    "page": 7,
+    "block_id": "p07_b003",
+    "bbox": [
+      86.375,
+      270.803,
+      252.709,
+      325.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 4",
+    "translation": ""
+  },
+  {
+    "id": "p07_b003_r01",
+    "page": 7,
+    "block_id": "p07_b003",
+    "bbox": [
+      86.375,
+      270.803,
+      252.709,
+      325.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "Reflow Process Survivability: The Test That Has to Come First",
+    "translation": ""
+  },
+  {
+    "id": "p07_b004_r00",
+    "page": 7,
+    "block_id": "p07_b004",
+    "bbox": [
+      86.375,
+      337.057,
+      376.493,
+      389.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 5",
+    "translation": ""
+  },
+  {
+    "id": "p07_b004_r01",
+    "page": 7,
+    "block_id": "p07_b004",
+    "bbox": [
+      86.375,
+      337.057,
+      376.493,
+      389.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "The Microsection: Still Useful, No Longer the Reliability Tool It Once Was",
+    "translation": ""
+  },
+  {
+    "id": "p07_b005_r00",
+    "page": 7,
+    "block_id": "p07_b005",
+    "bbox": [
+      86.375,
+      399.057,
+      383.086,
+      431.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 6",
+    "translation": ""
+  },
+  {
+    "id": "p07_b005_r01",
+    "page": 7,
+    "block_id": "p07_b005",
+    "bbox": [
+      86.375,
+      399.057,
+      383.086,
+      431.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "Performance-Based Assessment: The HATS2 Test System",
+    "translation": ""
+  },
+  {
+    "id": "p07_b006_r00",
+    "page": 7,
+    "block_id": "p07_b006",
+    "bbox": [
+      86.375,
+      440.057,
+      327.186,
+      472.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 7",
+    "translation": ""
+  },
+  {
+    "id": "p07_b006_r01",
+    "page": 7,
+    "block_id": "p07_b006",
+    "bbox": [
+      86.375,
+      440.057,
+      327.186,
+      472.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "Daisy Chains: What They See, What They Miss",
+    "translation": ""
+  },
+  {
+    "id": "p07_b007_r00",
+    "page": 7,
+    "block_id": "p07_b007",
+    "bbox": [
+      86.375,
+      481.057,
+      378.146,
+      513.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 8",
+    "translation": ""
+  },
+  {
+    "id": "p07_b007_r01",
+    "page": 7,
+    "block_id": "p07_b007",
+    "bbox": [
+      86.375,
+      481.057,
+      378.146,
+      513.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "Single Via Structure Testing: Watching the Failure Begin",
+    "translation": ""
+  },
+  {
+    "id": "p07_b008_r00",
+    "page": 7,
+    "block_id": "p07_b008",
+    "bbox": [
+      86.375,
+      523.057,
+      310.119,
+      557.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Conclusion",
+    "translation": ""
+  },
+  {
+    "id": "p07_b008_r01",
+    "page": 7,
+    "block_id": "p07_b008",
+    "bbox": [
+      86.375,
+      523.057,
+      310.119,
+      557.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "Solutions: A Short Challenge to the Reader",
+    "translation": ""
+  },
+  {
+    "id": "p07_b009_r00",
+    "page": 7,
+    "block_id": "p07_b009",
+    "bbox": [
+      86.375,
+      571.63,
+      311.439,
+      591.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "About Reliability Assessment Solutions Inc.",
+    "translation": ""
+  },
+  {
+    "id": "p07_b010_r00",
+    "page": 7,
+    "block_id": "p07_b010",
+    "bbox": [
+      82.8,
+      38.195,
+      214.048,
+      74.37
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "CONTENTS",
+    "translation": ""
+  },
+  {
+    "id": "p07_b011_r00",
+    "page": 7,
+    "block_id": "p07_b011",
+    "bbox": [
+      64.139,
+      106.682,
+      72.704,
+      127.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "1",
+    "translation": ""
+  },
+  {
+    "id": "p07_b012_r00",
+    "page": 7,
+    "block_id": "p07_b012",
+    "bbox": [
+      64.139,
+      166.682,
+      72.704,
+      187.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "7",
+    "translation": ""
+  },
+  {
+    "id": "p07_b013_r00",
+    "page": 7,
+    "block_id": "p07_b013",
+    "bbox": [
+      59.783,
+      226.682,
+      77.063,
+      247.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "13",
+    "translation": ""
+  },
+  {
+    "id": "p07_b014_r00",
+    "page": 7,
+    "block_id": "p07_b014",
+    "bbox": [
+      59.783,
+      286.682,
+      77.063,
+      307.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "19",
+    "translation": ""
+  },
+  {
+    "id": "p07_b015_r00",
+    "page": 7,
+    "block_id": "p07_b015",
+    "bbox": [
+      59.783,
+      350.682,
+      77.063,
+      371.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "25",
+    "translation": ""
+  },
+  {
+    "id": "p07_b016_r00",
+    "page": 7,
+    "block_id": "p07_b016",
+    "bbox": [
+      59.783,
+      410.682,
+      77.063,
+      431.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "31",
+    "translation": ""
+  },
+  {
+    "id": "p07_b017_r00",
+    "page": 7,
+    "block_id": "p07_b017",
+    "bbox": [
+      59.783,
+      451.682,
+      77.063,
+      472.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "37",
+    "translation": ""
+  },
+  {
+    "id": "p07_b018_r00",
+    "page": 7,
+    "block_id": "p07_b018",
+    "bbox": [
+      59.783,
+      492.682,
+      77.063,
+      513.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "43",
+    "translation": ""
+  },
+  {
+    "id": "p07_b019_r00",
+    "page": 7,
+    "block_id": "p07_b019",
+    "bbox": [
+      59.783,
+      536.682,
+      77.063,
+      557.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "51",
+    "translation": ""
+  },
+  {
+    "id": "p07_b020_r00",
+    "page": 7,
+    "block_id": "p07_b020",
+    "bbox": [
+      59.783,
+      570.682,
+      77.063,
+      591.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "55",
+    "translation": ""
+  },
+  {
+    "id": "p09_b001_r00",
+    "page": 9,
+    "block_id": "p09_b001",
+    "bbox": [
+      54.453,
+      42.241,
+      390.347,
+      118.411
+    ],
+    "style": "bold_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Chapter 1",
+    "translation": ""
+  },
+  {
+    "id": "p09_b001_r01",
+    "page": 9,
+    "block_id": "p09_b001",
+    "bbox": [
+      54.453,
+      42.241,
+      390.347,
+      118.411
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "The Three R's: Reflow Process Survivability,",
+    "translation": ""
+  },
+  {
+    "id": "p09_b002_r00",
+    "page": 9,
+    "block_id": "p09_b002",
+    "bbox": [
+      64.927,
+      107.236,
+      367.074,
+      143.411
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Reliability, and Robustness",
+    "translation": ""
+  },
+  {
+    "id": "p09_b003_r00",
+    "page": 9,
+    "block_id": "p09_b003",
+    "bbox": [
+      35.96,
+      175.449,
+      398.841,
+      324.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "You can't throw a rock these days in the electronics industry without hitting a discussion about reliability of vias. It's at the top of every conference agenda, on the cover of every trade magazine, and tattooed on the supplier scorecards of every OEM I work with. The word is so popular that I named my company after it (Reliability Assessment Solutions, in case the rest of this book doesn't give it away). When that wasn't enough, the industry started bolting modifiers onto the front: High Reliability. Extremely High Reliability. Mission-Critical Reliability. I'm waiting for some sort of Super High Ultimate Galactic Reliability to make a showing—probably at the next conference.",
+    "translation": ""
+  },
+  {
+    "id": "p09_b004_r00",
+    "page": 9,
+    "block_id": "p09_b004",
+    "bbox": [
+      35.96,
+      331.929,
+      398.834,
+      436.437
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Here's the trouble. The word \"reliability\" is doing the work of three different jobs in our industry, and the three jobs require three different tests, three different test protocols, and three different ways of reading the data. When someone calls me and asks for a \"reliability test,\" there's a fifty-fifty chance that what they actually want is one of the other two. They don't know it yet, and if I don't catch it during the conversation, they're going to spend a budget on the wrong piece of test work.",
+    "translation": ""
+  },
+  {
+    "id": "p09_b005_r00",
+    "page": 9,
+    "block_id": "p09_b005",
+    "bbox": [
+      35.96,
+      443.409,
+      398.837,
+      592.918
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "This entire book hinges on those three jobs being different from each other. If you keep them straight, the rest of the chapters will read like a logical progression. If you don't, you will end up like a fellow I once met in an IPC committee meeting, who was very proud of how many cycles his vias had survived in a robustness test and very surprised when the same vias started returning from the field at 18 months. So let me set things straight before we go any further. One more piece of vocabulary before the three R's: when this book refers to \"via structure,\" it means any conductive structure that interconnects layers in a multilayer board. Through-hole, microvia, blind, buried, stacked, staggered and",
+    "translation": ""
+  },
+  {
+    "id": "p10_b001_r00",
+    "page": 10,
+    "block_id": "p10_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.802,
+      87.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "the circuitry putting these together—all of it is in scope of the via structure. Because a via structure is a combination of features, the weakest point isn't fixed—it shifts with design and materials.",
+    "translation": ""
+  },
+  {
+    "id": "p10_b002_r00",
+    "page": 10,
+    "block_id": "p10_b002",
+    "bbox": [
+      35.96,
+      92.791,
+      398.839,
+      276.957
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Reflow Process Survivability",
+    "translation": ""
+  },
+  {
+    "id": "p10_b002_r01",
+    "page": 10,
+    "block_id": "p10_b002",
+    "bbox": [
+      35.96,
+      92.791,
+      398.839,
+      276.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The first job is the simplest one to describe and the easiest one to skip, which is why I lead with it. Reflow process survivability asks one question: Can the via structures survive the thermal excursions associated with soldering? Not the operating life of the product. Not the 20-year mission. Just the soldering process in all of its potential incarnations: Components attached to side one. Components attached to side two. Through-hole soldering. Removal of a bad component. Replace with a good component. Removal and replacement of a second bad component. Each one of those operations is a thermal excursion that runs the substrate above its glass transition temperature (Tg), and each one of them adds cumulative stress to the via structure.",
+    "translation": ""
+  },
+  {
+    "id": "p10_b003_r00",
+    "page": 10,
+    "block_id": "p10_b003",
+    "bbox": [
+      35.96,
+      283.929,
+      398.848,
+      448.437
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The industry standard simulation is six cycles of convection reflow per IPC-TM-650 Method 2.6.27—three profiles to choose from depending on your solder system: 230°C for tin-lead, 245°C for the in-between alloys, and 260°C for lead-free. This reflects a realistic scenario. Six thermal excursion cycles is what assemblers actually do to a printed circuit board on a bad day. If the via structure can't survive six cycles, you don't have a reliability problem; you have a \"your boards are dead before the customer plugs them in\" problem. Survivability comes first because nothing downstream is meaningful until you've cleared this hurdle. Bare PCBs cannot be tested for reliability. That's a bold claim that I'll defend in Chapter 4.",
+    "translation": ""
+  },
+  {
+    "id": "p10_b004_r00",
+    "page": 10,
+    "block_id": "p10_b004",
+    "bbox": [
+      35.96,
+      453.751,
+      398.835,
+      594.918
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Reliability Testing",
+    "translation": ""
+  },
+  {
+    "id": "p10_b004_r01",
+    "page": 10,
+    "block_id": "p10_b004",
+    "bbox": [
+      35.96,
+      453.751,
+      398.835,
+      594.918
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The second job is what most people think they're asking for when they request reliability testing. Reliability testing creates an environment that accelerates the actual aging factors a board will experience in service—and only those factors. The acceleration must be defensible: Every factor in the test must map back to a factor in the field. If the field doesn't see -55°C, the test has no business going to -55°C, unless you can show that the cold side is just a ΔT accelerator, not a new failure mechanism. If the field doesn't see temperatures above the substrate's",
+    "translation": ""
+  },
+  {
+    "id": "p11_b001_r00",
+    "page": 11,
+    "block_id": "p11_b001",
+    "bbox": [
+      38.88,
+      42.969,
+      401.755,
+      102.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "glass transition temperature, the test has no business going above Tg-X (X being the 10–15°C of headroom you give yourself because high Tg resin systems are blends, and you're already above the Tg of one of the constituents before the composite Tg shows up on the data sheet).",
+    "translation": ""
+  },
+  {
+    "id": "p11_b002_r00",
+    "page": 11,
+    "block_id": "p11_b002",
+    "bbox": [
+      38.88,
+      109.448,
+      401.765,
+      318.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Reliability testing produces failures, on purpose. That sounds backward to anyone who hasn't lived in this world, but the math demands it. Weibull and the other life-prediction models that turn cycle data into a field-life prediction need failure data to fit a curve to. A test that produces zero failures in 1,000 cycles is a test that tells you nothing about actual life expectancy. The current standard reference is IPC-TM-650 Method 2.6.7.2, originally published in the early '90s and revised 3 times since then. It superseded MIL-STD- 202, Method 107, which had been the industry standard since dualchamber air-shock systems began shuttling cages of test coupons back and forth in the 1950s.",
+    "translation": ""
+  },
+  {
+    "id": "p11_b003_r00",
+    "page": 11,
+    "block_id": "p11_b003",
+    "bbox": [
+      38.88,
+      325.929,
+      401.74,
+      370.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The defining feature of reliability testing is restraint. You can always turn the heat up further, the cycle faster, the ΔT higher. Restraint is what separates reliability data from the third job.",
+    "translation": ""
+  },
+  {
+    "id": "p11_b004_r00",
+    "page": 11,
+    "block_id": "p11_b004",
+    "bbox": [
+      38.88,
+      375.751,
+      401.77,
+      559.918
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Robustness Testing",
+    "translation": ""
+  },
+  {
+    "id": "p11_b004_r01",
+    "page": 11,
+    "block_id": "p11_b004",
+    "bbox": [
+      38.88,
+      375.751,
+      401.77,
+      559.918
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Robustness testing is reliability testing's impatient cousin. Same equipment, in many cases, same coupons, often the same operators—but the rules go out the window. You cycle above Tg. Rinse and repeat until the via structure dies (I have called this \"Reflow Solder Them to Death\" in print before, and I stand by it). You run a ΔT that no real product will ever see in any environment short of a re-entry vehicle. You do all of this because the test runs faster, and \"faster\" is sometimes the most valuable thing a test can give you. The extreme temperature exposures used in robustness testing do not necessarily represent the potential extremes and failure acceleration factors a PCB will see in normal use, but unlike with reliability testing, they do not need to.",
+    "translation": ""
+  },
+  {
+    "id": "p11_b005_r00",
+    "page": 11,
+    "block_id": "p11_b005",
+    "bbox": [
+      38.88,
+      566.888,
+      401.74,
+      596.397
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Robustness has its place. It is the right tool when the question is comparative rather than predictive. For example: Which of these three",
+    "translation": ""
+  },
+  {
+    "id": "p11_b006_r00",
+    "page": 11,
+    "block_id": "p11_b006",
+    "bbox": [
+      237.6,
+      107.214,
+      403.01,
+      206.16
+    ],
+    "style": "bold_roman",
+    "size": 29.0,
+    "color": 1202257,
+    "source": "Reliability testing produces failures, on purpose.",
+    "translation": ""
+  },
+  {
+    "id": "p12_b001_r00",
+    "page": 12,
+    "block_id": "p12_b001",
+    "bbox": [
+      167.214,
+      453.854,
+      264.711,
+      465.698
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Figure 1.1. The Three R's.",
+    "translation": ""
+  },
+  {
+    "id": "p12_b002_r00",
+    "page": 12,
+    "block_id": "p12_b002",
+    "bbox": [
+      36.0,
+      42.969,
+      398.872,
+      102.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "drill recipes produces the best via structure? Which laminate vendor's material survives more reflow exposures? Which supplier's process is more forgiving? Robustness will rank them faster than reliability ever could, and the ranking is usually right.",
+    "translation": ""
+  },
+  {
+    "id": "p12_b003_r00",
+    "page": 12,
+    "block_id": "p12_b003",
+    "bbox": [
+      36.0,
+      110.448,
+      398.879,
+      236.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "What robustness will not tell you is how long the winning option will last in the field. The acceleration factors that produced the ranking— temperatures above Tg, repeated peak excursions, current-induced stresses—don't exist in the customer's product. The \"more robust\" board is not necessarily the more reliable board. It is also, almost always, the more expensive board. Treating robustness data as reliability data is the single most common mistake I see, and it is a recurring source of expensive surprises.",
+    "translation": ""
+  },
+  {
+    "id": "p12_b005_r00",
+    "page": 12,
+    "block_id": "p12_b005",
+    "bbox": [
+      35.96,
+      478.145,
+      398.784,
+      577.311
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Three Jobs, Three Tests, Three Vocabularies",
+    "translation": ""
+  },
+  {
+    "id": "p12_b005_r01",
+    "page": 12,
+    "block_id": "p12_b005",
+    "bbox": [
+      35.96,
+      478.145,
+      398.784,
+      577.311
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The three R's—Reflow Process Survivability, Reliability, and Robustness—each ask a different question. Reflow Process Survivability asks: Will the via structure live through assembly? Reliability asks: How long will the via structure live in the field? Robustness asks: Which option lives longer than the others, and how do I find out before lunch?",
+    "translation": ""
+  },
+  {
+    "id": "p13_b001_r00",
+    "page": 13,
+    "block_id": "p13_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.835,
+      137.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The rest of this book, in one way or another, is about how to ask the right one of those three questions, pick the right test to answer it, and read the result without lying to yourself. While proper reliability testing is grounded in well-established physics-of-failure science, much of the industry’s practice is still driven by belief, convention, anecdote, and what the other guy did rather than scientific evidence.",
+    "translation": ""
+  },
+  {
+    "id": "p13_b002_r00",
+    "page": 13,
+    "block_id": "p13_b002",
+    "bbox": [
+      35.96,
+      145.449,
+      398.851,
+      207.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Reliability and robustness testing are a bit like religion in this industry— you have faith and believe in something. I’d like to help you believe in the right things, and, more importantly, understand the science behind the faith.",
+    "translation": ""
+  },
+  {
+    "id": "p13_b003_r00",
+    "page": 13,
+    "block_id": "p13_b003",
+    "bbox": [
+      35.96,
+      215.929,
+      398.827,
+      262.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Let's start with what \"high reliability\" actually means today, because that phrase has done some traveling since I first started in this business.",
+    "translation": ""
+  },
+  {
+    "id": "p15_b001_r00",
+    "page": 15,
+    "block_id": "p15_b001",
+    "bbox": [
+      50.702,
+      57.62,
+      387.7,
+      108.79
+    ],
+    "style": "bold_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Chapter 2",
+    "translation": ""
+  },
+  {
+    "id": "p15_b001_r01",
+    "page": 15,
+    "block_id": "p15_b001",
+    "bbox": [
+      50.702,
+      57.62,
+      387.7,
+      108.79
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "What ‘High Reliability’ Means",
+    "translation": ""
+  },
+  {
+    "id": "p15_b002_r00",
+    "page": 15,
+    "block_id": "p15_b002",
+    "bbox": [
+      115.189,
+      97.615,
+      329.611,
+      133.79
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "When It Comes to",
+    "translation": ""
+  },
+  {
+    "id": "p15_b003_r00",
+    "page": 15,
+    "block_id": "p15_b003",
+    "bbox": [
+      135.901,
+      122.615,
+      296.101,
+      158.79
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Via Structures",
+    "translation": ""
+  },
+  {
+    "id": "p15_b004_r00",
+    "page": 15,
+    "block_id": "p15_b004",
+    "bbox": [
+      35.96,
+      203.889,
+      398.847,
+      323.397
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "When I started in this industry in the 1980s, \"high reliability\" was a club with a bouncer at the door. The bouncer had a clipboard, and on the clipboard there were exactly four names: military, aerospace, deep space, and life support. If you were not on the list, you did not get in. Your application got the standard commercial qualification, the standard commercial test regimen, and the standard commercial expectation that the product would last about as long as the warranty card said it would.",
+    "translation": ""
+  },
+  {
+    "id": "p15_b005_r00",
+    "page": 15,
+    "block_id": "p15_b005",
+    "bbox": [
+      35.96,
+      330.369,
+      398.839,
+      554.878
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Sometime during the last fifteen years, the bouncer fell asleep. When he woke up, the rope line was gone, the door was off its hinges, and everyone was wearing the T-shirt. Automotive electronics walked in first, with reasonable credentials—a car needs to start in an Alaskan winter and survive a Saharan summer for ten years, which is a fairly serious set of demands. Then medical devices came in, and you can't really argue with the case for an implanted cardiac monitor needing to be reliable. Then data center infrastructure showed up, because a hyperscale operator running tens of thousands of servers cannot tolerate the failure rates that were perfectly acceptable for a desktop PC. Then satellites—once a club of a few dozen national assets, now a constellation business with thousands of birds in low Earth orbit, all of which were built fast, cheap, and disposable, but which still cannot afford to fail in formation. Industrial control. Autonomous vehicles. Networking gear in places nobody is going to send a service technician.",
+    "translation": ""
+  },
+  {
+    "id": "p15_b006_r00",
+    "page": 15,
+    "block_id": "p15_b006",
+    "bbox": [
+      35.96,
+      561.849,
+      343.201,
+      576.358
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The membership grew, and the bouncer is not coming back.",
+    "translation": ""
+  },
+  {
+    "id": "p16_b001_r00",
+    "page": 16,
+    "block_id": "p16_b001",
+    "bbox": [
+      35.96,
+      41.745,
+      398.837,
+      210.947
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "A New Club, an Old Test Regimen",
+    "translation": ""
+  },
+  {
+    "id": "p16_b001_r01",
+    "page": 16,
+    "block_id": "p16_b001",
+    "bbox": [
+      35.96,
+      41.745,
+      398.837,
+      210.947
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Here is the trouble with that. Most of the test methods we use to qualify a \"high reliability\" PCB were written for the original four members of the club, and the via structure requirements reflected the via structures those members used. In 1990, the critical interconnect in a high reliability PCB was typically a 0.5 mm or 0.6 mm diameter plated throughhole in a relatively forgiving 8-layer FR-4 stackup. The barrel was thick. The aspect ratio was modest. The substrate had room to expand. The thermal shock specification asked the through-via to survive 100+ cycles between -55°C and +125°C, and if it did, you shipped it (see Figure 2.1).",
+    "translation": ""
+  },
+  {
+    "id": "p16_b002_r00",
+    "page": 16,
+    "block_id": "p16_b002",
+    "bbox": [
+      35.96,
+      217.921,
+      398.837,
+      397.474
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "In 2026, the via structures on PCBs I see every week that are deemed “high reliability” are 75 μm to 100 μm diameter stacked or staggered microvias, three+ layers deep, in a substrate that may include one or more high Tg blends, low-loss resins, and embedded passive or active components that change the local thermal environment in ways the test method's authors never imagined. The aspect ratio is aggressive. The plating is thinner in absolute terms even though the percentage is similar. The substrate's Z-axis Coefficient of Thermal Expansion (CTE) above Tg is 200 to 400 ppm per °C; copper is about 17. Every reflow excursion, every thermal cycle, every minute spent above Tg drives a cumulative stress concentration into the plating-to-pad interface that the 1990 specification never had to worry about.",
+    "translation": ""
+  },
+  {
+    "id": "p16_b003_r00",
+    "page": 16,
+    "block_id": "p16_b003",
+    "bbox": [
+      65.918,
+      585.614,
+      365.995,
+      597.458
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Figure 2.1. Example of Resistance Change vs. Cycles during reliability testing.",
+    "translation": ""
+  },
+  {
+    "id": "p17_b001_r00",
+    "page": 17,
+    "block_id": "p17_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.83,
+      162.477
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The product attributes used to define \"high reliability\" in the standards documents have certainly evolved with advances in materials, fabrication processes, and interconnect technology. Standards now contain requirements for via structures that would have been uncommon or nonexistent when many of the original qualification methods were developed. The problem is not that the fabrication requirements have stood still; it is that the qualification methods have changed much more slowly than the technologies they are asked to evaluate.",
+    "translation": ""
+  },
+  {
+    "id": "p17_b002_r00",
+    "page": 17,
+    "block_id": "p17_b002",
+    "bbox": [
+      35.96,
+      169.448,
+      398.84,
+      303.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Over the last two decades, we have rapidly scaled via density, reduced feature sizes, adopted new materials, and introduced increasingly complex via structures. We have also expanded the language used to describe the attributes we believe contribute to higher reliability. What has changed far less are the test methods used to validate those assumptions. As a result, qualification methods originally developed around relatively large plated through-holes are now routinely being applied to structures that are fundamentally different in both geometry and failure mechanisms.",
+    "translation": ""
+  },
+  {
+    "id": "p17_b003_r00",
+    "page": 17,
+    "block_id": "p17_b003",
+    "bbox": [
+      35.96,
+      309.272,
+      398.838,
+      514.438
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "What Changed, and Why the Via Is the Bottleneck",
+    "translation": ""
+  },
+  {
+    "id": "p17_b003_r01",
+    "page": 17,
+    "block_id": "p17_b003",
+    "bbox": [
+      35.96,
+      309.272,
+      398.838,
+      514.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Three things changed at the same time, which is usually the recipe for an industry surprise. First, the via shrank. A modern HDI stackup may have via structures an order of magnitude smaller than what was considered aggressive in 1990. Second, the operating environment got hotter. Today's components run at junction temperatures that would have been considered failure modes a generation ago, and that heat has to go somewhere. The PCB sees more of it than the data sheets sometimes admit. Third, the assembly process got harsher. Lead-free reflow puts the via through a 240°C to 260°C peak instead of 215°C to 225°C, and modern double-sided assembly with rework/repair adds excursions that did not exist when most of the relevant requirements and test methods were written.",
+    "translation": ""
+  },
+  {
+    "id": "p17_b004_r00",
+    "page": 17,
+    "block_id": "p17_b004",
+    "bbox": [
+      35.96,
+      521.909,
+      398.829,
+      598.418
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Each of those three changes alone would have been manageable. Together, they put the via structure in a place it was not designed to be. The plating-to-pad interface, the innerlayer connection, the corner where a microvia lands on its target pad—these are now the routine first failure points in field returns, and they are first failure points that",
+    "translation": ""
+  },
+  {
+    "id": "p18_b001_r00",
+    "page": 18,
+    "block_id": "p18_b001",
+    "bbox": [
+      35.64,
+      42.969,
+      398.507,
+      71.978
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "the legacy \"high reliability\" qualification and testing regime is poorly equipped to find.",
+    "translation": ""
+  },
+  {
+    "id": "p18_b002_r00",
+    "page": 18,
+    "block_id": "p18_b002",
+    "bbox": [
+      35.64,
+      78.449,
+      398.524,
+      180.458
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "This is not a complaint about the standards bodies. I have spent an almost unbearable amount of time in those rooms, and I can tell you that the standards bodies are not the slow ones. They write what they are asked to write. The slow ones are the OEMs, CEMs and the qualification bodies that are still applying a baby boomer qualification regime to Gen Alpha or Beta via structures and writing the term \"high reliability\" on the resulting datasheet without irony.",
+    "translation": ""
+  },
+  {
+    "id": "p18_b003_r00",
+    "page": 18,
+    "block_id": "p18_b003",
+    "bbox": [
+      35.64,
+      185.772,
+      398.519,
+      277.438
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "A Reframe Worth Keeping",
+    "translation": ""
+  },
+  {
+    "id": "p18_b003_r01",
+    "page": 18,
+    "block_id": "p18_b003",
+    "bbox": [
+      35.64,
+      185.772,
+      398.519,
+      277.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The phrase \"high reliability\" was used to describe a market segment. It described who was buying the board, and the implicit assumption was that the buyer's environment was harsher than the commercial average. That definition served us well as long as the harshness was concentrated in a few segments.",
+    "translation": ""
+  },
+  {
+    "id": "p18_b004_r00",
+    "page": 18,
+    "block_id": "p18_b004",
+    "bbox": [
+      35.64,
+      283.909,
+      398.511,
+      385.417
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Today the harshness is everywhere. A consumer-grade automotive ECU sees more thermal cycles in its first year than a 1990s avionics box saw in its lifetime. A 5G base station sits on a pole and bakes. An autonomous-vehicle power conversion module rides a hostile thermal environment for a decade. The market segment the buyer occupies is no longer a useful proxy for what the via structure is going to have to endure.",
+    "translation": ""
+  },
+  {
+    "id": "p18_b005_r00",
+    "page": 18,
+    "block_id": "p18_b005",
+    "bbox": [
+      35.64,
+      391.888,
+      398.518,
+      522.398
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "I have come to think about \"high reliability\" as a description of a failure mode rather than a market segment. The failure mode is this: a via structure that survives qualification, production, ships, and dies in the field within the warranty period because the qualification and product monitoring regime did not see the failure beginning. That failure mode is independent of the buyer. It happens to mil/aero. It happens to automotive. It happens to medical. It happens, increasingly, to consumer electronics whose buyers have decided that \"consumer\" no longer means \"disposable.\"",
+    "translation": ""
+  },
+  {
+    "id": "p18_b006_r00",
+    "page": 18,
+    "block_id": "p18_b006",
+    "bbox": [
+      35.64,
+      528.868,
+      398.53,
+      586.878
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The rest of this book is about that failure mode and what the industry is starting to do about it. The good news is that we have the tools. The harder news is that using them requires letting go of some habits we have had since 1990, and that letting go is the slow part.",
+    "translation": ""
+  },
+  {
+    "id": "p18_b007_r00",
+    "page": 18,
+    "block_id": "p18_b007",
+    "bbox": [
+      35.64,
+      593.849,
+      395.634,
+      608.358
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Let's start with the test we reach for when we want results before lunch.",
+    "translation": ""
+  },
+  {
+    "id": "p20_b001_r00",
+    "page": 20,
+    "block_id": "p20_b001",
+    "bbox": [
+      118.523,
+      488.494,
+      313.463,
+      500.338
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 16777215,
+    "source": "Figure 3.1. My favorite robustness test technician.",
+    "translation": ""
+  },
+  {
+    "id": "p21_b001_r00",
+    "page": 21,
+    "block_id": "p21_b001",
+    "bbox": [
+      35.96,
+      192.088,
+      398.841,
+      326.564
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "When I first started in this industry, there was a television commercial that ran during football games for American Tourister luggage. The commercial put both a hard-shell and soft-sided suitcase in a cage with a gorilla, and the gorilla—who was not gentle about his work—beat the suitcases up and down the cage for half a minute. At the end of the commercial, the hard-shell suitcase looked fine, the soft-sided suitcase leaked clothes, the gorilla looked unsatisfied, and the voice-over said",
+    "translation": ""
+  },
+  {
+    "id": "p21_b001_r01",
+    "page": 21,
+    "block_id": "p21_b001",
+    "bbox": [
+      35.96,
+      192.088,
+      398.841,
+      326.564
+    ],
+    "style": "normal_italic",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "something to the effect of, \"It's not how good it looks. It's how long it looks good.\"",
+    "translation": ""
+  },
+  {
+    "id": "p21_b002_r00",
+    "page": 21,
+    "block_id": "p21_b002",
+    "bbox": [
+      35.96,
+      333.568,
+      398.847,
+      453.077
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "That commercial is the perfect introduction to robustness testing. It is also a useful warning about it. The gorilla is faster than six months of real airline travel, and a suitcase that survives the gorilla is probably a suitcase that will survive years of business trips. But the gorilla is likely not what your suitcase is actually going to encounter, and a suitcase that fails the gorilla test is not necessarily a suitcase that would fail in the field. The gorilla test is a comparison tool wearing the costume of a prediction tool, and the difference matters.",
+    "translation": ""
+  },
+  {
+    "id": "p21_b003_r00",
+    "page": 21,
+    "block_id": "p21_b003",
+    "bbox": [
+      35.96,
+      460.049,
+      398.832,
+      489.557
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "A great deal of via structure testing in our industry is done with one gorilla or another.",
+    "translation": ""
+  },
+  {
+    "id": "p21_b004_r00",
+    "page": 21,
+    "block_id": "p21_b004",
+    "bbox": [
+      35.96,
+      494.872,
+      398.831,
+      604.038
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "What Robustness Adds, and Why",
+    "translation": ""
+  },
+  {
+    "id": "p21_b004_r01",
+    "page": 21,
+    "block_id": "p21_b004",
+    "bbox": [
+      35.96,
+      494.872,
+      398.831,
+      604.038
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "I called robustness testing reliability testing's impatient cousin back in Chapter 1, and the family resemblance is real: similar equipment, similar coupons, often the same operators. What the cousins don't share is restraint. What separates robustness from reliability testing is the willingness to push beyond what the field will ever see. Cycle at temperatures above Tg. Push the upper cycling temperature to 190°C,",
+    "translation": ""
+  },
+  {
+    "id": "p21_b005_r00",
+    "page": 21,
+    "block_id": "p21_b005",
+    "bbox": [
+      63.389,
+      61.961,
+      368.614,
+      163.131
+    ],
+    "style": "bold_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Chapter 3",
+    "translation": ""
+  },
+  {
+    "id": "p21_b005_r01",
+    "page": 21,
+    "block_id": "p21_b005",
+    "bbox": [
+      63.389,
+      61.961,
+      368.614,
+      163.131
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Robustness Testing: Faster Than Real Life, and Sometimes Misleading",
+    "translation": ""
+  },
+  {
+    "id": "p22_b001_r00",
+    "page": 22,
+    "block_id": "p22_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.834,
+      164.227
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "230°C, 245°C, 260°C—temperatures the product will encounter only during assembly, not during operation. Rinse and Repeat until the via structure dies. Drop a coupon directly from a hot bath into a cold bath, the liquid-to-liquid technique which produces thermal transitions no real product is ever subjected to outside a re-entry vehicle. Run current through the conductors of the coupon to drive resistive heating through conduction that pushes traces, materials and via structures through cycles in minutes instead of hours.",
+    "translation": ""
+  },
+  {
+    "id": "p22_b002_r00",
+    "page": 22,
+    "block_id": "p22_b002",
+    "bbox": [
+      35.96,
+      171.198,
+      398.82,
+      215.707
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "All of these tests accelerate failures. None of them accelerate the exact same failures that would occur during use in the field. That is the central thing to keep straight. A robustness test compresses time at the cost",
+    "translation": ""
+  },
+  {
+    "id": "p22_b003_r00",
+    "page": 22,
+    "block_id": "p22_b003",
+    "bbox": [
+      174.0,
+      216.198,
+      398.828,
+      260.707
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "of fidelity—that is, it sacrifices some resemblance to real-world service conditions in exchange for obtaining results quickly.",
+    "translation": ""
+  },
+  {
+    "id": "p22_b004_r00",
+    "page": 22,
+    "block_id": "p22_b004",
+    "bbox": [
+      35.96,
+      267.679,
+      398.837,
+      477.187
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "For example, suppose I want to compare via structures from three different manufacturers and determine which one builds the structures most resistant to separation or fatigue cracking. I could run a highly accelerated thermal robustness test and obtain a ranking in hours or days rather than waiting weeks or months for a true reliability test to provide results. The robustness test may not reproduce acceleration of the exact temperatures, dwell times, heating rates, or failure mechanisms seen in actual service, but it can still provide a useful answer to the question: Which option is more robust than the others?",
+    "translation": ""
+  },
+  {
+    "id": "p22_b005_r00",
+    "page": 22,
+    "block_id": "p22_b005",
+    "bbox": [
+      35.96,
+      484.159,
+      398.84,
+      558.668
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "That is the tradeoff. The more aggressively we compress time, the less confidence we should have that the test perfectly represents field behavior. Robustness testing is often less concerned with predicting exactly how long a product will survive than with quickly identifying which design is likely to survive longer.",
+    "translation": ""
+  },
+  {
+    "id": "p22_b006_r00",
+    "page": 22,
+    "block_id": "p22_b006",
+    "bbox": [
+      35.96,
+      565.638,
+      398.825,
+      595.147
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "This is the purpose of robustness testing. The technique exists because there are perfectly good engineering questions that don't require",
+    "translation": ""
+  },
+  {
+    "id": "p22_b007_r00",
+    "page": 22,
+    "block_id": "p22_b007",
+    "bbox": [
+      50.127,
+      223.024,
+      163.841,
+      283.48
+    ],
+    "style": "bold_roman",
+    "size": 23.4,
+    "color": 1137234,
+    "source": "Robustness testing is often",
+    "translation": ""
+  },
+  {
+    "id": "p22_b008_r00",
+    "page": 22,
+    "block_id": "p22_b008",
+    "bbox": [
+      37.127,
+      281.024,
+      163.841,
+      370.48
+    ],
+    "style": "bold_roman",
+    "size": 23.4,
+    "color": 1137234,
+    "source": "less concerned with predicting exactly how long",
+    "translation": ""
+  },
+  {
+    "id": "p22_b009_r00",
+    "page": 22,
+    "block_id": "p22_b009",
+    "bbox": [
+      60.773,
+      368.024,
+      163.841,
+      399.48
+    ],
+    "style": "bold_roman",
+    "size": 23.4,
+    "color": 1137234,
+    "source": "a product will",
+    "translation": ""
+  },
+  {
+    "id": "p22_b010_r00",
+    "page": 22,
+    "block_id": "p22_b010",
+    "bbox": [
+      93.323,
+      397.024,
+      160.5,
+      428.48
+    ],
+    "style": "bold_roman",
+    "size": 23.4,
+    "color": 1137234,
+    "source": "survive...",
+    "translation": ""
+  },
+  {
+    "id": "p23_b001_r00",
+    "page": 23,
+    "block_id": "p23_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.83,
+      147.477
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "fidelity, only ranking, such as: Which drill parameters produce the best via structure? Which laminate material survives the most reflow exposures before via structure failure? Which hole-cleaning chemical produces the best interface? Which supplier's process is the most forgiving when something goes a little sideways on the production line? Robustness testing will rank those options faster than reliability testing ever could and, as discussed below, the ranking is usually right.",
+    "translation": ""
+  },
+  {
+    "id": "p23_b002_r00",
+    "page": 23,
+    "block_id": "p23_b002",
+    "bbox": [
+      35.96,
+      154.449,
+      369.447,
+      168.958
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The trouble starts when the ranking gets read as a life prediction.",
+    "translation": ""
+  },
+  {
+    "id": "p23_b003_r00",
+    "page": 23,
+    "block_id": "p23_b003",
+    "bbox": [
+      35.96,
+      174.272,
+      398.839,
+      298.438
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "The 8×, 20×, 60×, 100× Problem",
+    "translation": ""
+  },
+  {
+    "id": "p23_b003_r01",
+    "page": 23,
+    "block_id": "p23_b003",
+    "bbox": [
+      35.96,
+      174.272,
+      398.839,
+      298.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The IPC industry standard for component attachment process survivability is six cycles of convection reflow per IPC-TM-650 Method 2.6.27. Six is the number that the committee deemed approximates what an assembled board actually sees in the worst-case combination of double-sided attachment, connector soldering, and a couple rounds of rework/repair. Six is the number that asks: \"Can the via structure survive the assembly process?\"",
+    "translation": ""
+  },
+  {
+    "id": "p23_b004_r00",
+    "page": 23,
+    "block_id": "p23_b004",
+    "bbox": [
+      35.96,
+      305.409,
+      398.833,
+      439.917
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "In the last few years, I have received test requests for 8×, 20×, 60×, and 100× simulated reflow cycles, all framed as \"reliability\" testing. None of them are reliability testing. They are robustness testing. A board that has been through 100 simulated reflow cycles is a board that has been through roughly 17 worst-case assembly lines. There is no real-world product that experiences that thermal history. The data those tests produce is real and useful—for comparison. It is dangerous when read as field-life prediction, because none of the boards going to the field are going to see a fraction of those extreme excursions.",
+    "translation": ""
+  },
+  {
+    "id": "p23_b005_r00",
+    "page": 23,
+    "block_id": "p23_b005",
+    "bbox": [
+      35.96,
+      446.888,
+      398.833,
+      596.398
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The same caution applies to thermal cycling above Tg. Above the substrate's glass transition temperature, the Z-axis expansion rate of the resin matrix jumps from the 50 to 70 ppm per °C range to 200 to 400 ppm per °C—a factor of three to eight, depending on the resin system. The via structure suddenly has to absorb that expansion, and it does so by stressing the barrel and the innerlayer connections more aggressively than it ever does below Tg. That stress will rank materials and processes against each other beautifully. It will not tell you how long any of them will live in a product whose operating temperature stays well below Tg, because the dominant failure mechanism in that",
+    "translation": ""
+  },
+  {
+    "id": "p24_b001_r00",
+    "page": 24,
+    "block_id": "p24_b001",
+    "bbox": [
+      36.0,
+      42.889,
+      383.193,
+      57.398
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "test is a mechanism that never engages during a product’s life cycle.",
+    "translation": ""
+  },
+  {
+    "id": "p24_b002_r00",
+    "page": 24,
+    "block_id": "p24_b002",
+    "bbox": [
+      36.0,
+      64.368,
+      398.862,
+      153.878
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "When a customer asks for \"high cycle count\" robustness data and then uses the cycles-to-failure number as a life-expectancy input, the prediction is going to be wrong, and it is going to be wrong in the direction of pessimism. The acceleration factors that hurried the test failures along do not exist in the field. The product will live longer in the customer's hands than predicted by the test data, until it doesn't.",
+    "translation": ""
+  },
+  {
+    "id": "p24_b003_r00",
+    "page": 24,
+    "block_id": "p24_b003",
+    "bbox": [
+      36.0,
+      159.191,
+      398.87,
+      253.357
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "When to Reach for It",
+    "translation": ""
+  },
+  {
+    "id": "p24_b003_r01",
+    "page": 24,
+    "block_id": "p24_b003",
+    "bbox": [
+      36.0,
+      159.191,
+      398.87,
+      253.357
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Robustness has a real and important place in this industry. I run robustness tests in my facility every week, and I recommend them confidently for the questions they are good at answering. Which materials. Which suppliers. Which processes. Which design changes. Which chemicals. The comparative question.",
+    "translation": ""
+  },
+  {
+    "id": "p24_b004_r00",
+    "page": 24,
+    "block_id": "p24_b004",
+    "bbox": [
+      36.0,
+      260.328,
+      398.882,
+      394.837
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "What robustness will not tell you is how long the winner will last. That requires a reliability test, with restraint applied to the acceleration factors, run within the bounds of physics the product will actually experience. A more robust product is not necessarily a more reliable product. It is, however, almost always a more expensive product. Tighter material specifications, more conservative drill parameters, and beefier plating chemistries all cost additional money. That money is well spent if the product needs the robustness, and badly spent if it just needs to ship.",
+    "translation": ""
+  },
+  {
+    "id": "p24_b005_r00",
+    "page": 24,
+    "block_id": "p24_b005",
+    "bbox": [
+      36.0,
+      401.808,
+      398.89,
+      506.317
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The discipline of using robustness testing appropriately is mostly a discipline of language. Use the word \"reliability\" when you mean reliability. Use the word \"robustness\" when you mean robustness. Refuse the temptation to read one as the other just because the data arrived faster. The gorilla is a useful collaborator, but he is not the airline baggage handler, and the suitcase that survives him still has to survive LAX.",
+    "translation": ""
+  },
+  {
+    "id": "p27_b001_r00",
+    "page": 27,
+    "block_id": "p27_b001",
+    "bbox": [
+      35.493,
+      61.961,
+      393.593,
+      138.131
+    ],
+    "style": "bold_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Chapter 4",
+    "translation": ""
+  },
+  {
+    "id": "p27_b001_r01",
+    "page": 27,
+    "block_id": "p27_b001",
+    "bbox": [
+      35.493,
+      61.961,
+      393.593,
+      138.131
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Reflow Process Survivability: The Test That Has to Come First",
+    "translation": ""
+  },
+  {
+    "id": "p27_b002_r00",
+    "page": 27,
+    "block_id": "p27_b002",
+    "bbox": [
+      36.0,
+      174.035,
+      398.868,
+      203.544
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "I made a bold claim at the end of Chapter 1, and I am going to defend it",
+    "translation": ""
+  },
+  {
+    "id": "p27_b002_r01",
+    "page": 27,
+    "block_id": "p27_b002",
+    "bbox": [
+      36.0,
+      174.035,
+      398.868,
+      203.544
+    ],
+    "style": "normal_italic",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "here: Bare PCBs cannot be tested for reliability.",
+    "translation": ""
+  },
+  {
+    "id": "p27_b003_r00",
+    "page": 27,
+    "block_id": "p27_b003",
+    "bbox": [
+      36.0,
+      210.515,
+      398.902,
+      360.024
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "When I say it out loud at conferences, the audience reaction is usually a half-second pause followed by a lot of sideways glances. Half the room is wondering if I have lost my mind. The other half is thinking about all the testing they have specified on bare boards over the years and quietly recalculating the value of that data. The claim sounds heretical because for most of our industry's history we have tested bare boards for reliability. We have done it with the standard solder-float-thenmicrosection ritual, we have done it with thermal-shock chambers full of unpopulated coupons, and we have written specifications around the results. So, what changed?",
+    "translation": ""
+  },
+  {
+    "id": "p27_b004_r00",
+    "page": 27,
+    "block_id": "p27_b004",
+    "bbox": [
+      36.0,
+      366.995,
+      398.879,
+      426.504
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "What changed is that the assembly process became the largest single thermal stress event a via structure ever experiences, and any robustness test or reliability prediction that doesn't account for it is predicting the wrong thing.",
+    "translation": ""
+  },
+  {
+    "id": "p27_b005_r00",
+    "page": 27,
+    "block_id": "p27_b005",
+    "bbox": [
+      36.0,
+      431.818,
+      398.88,
+      555.984
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Life Begins After Component Attachment",
+    "translation": ""
+  },
+  {
+    "id": "p27_b005_r01",
+    "page": 27,
+    "block_id": "p27_b005",
+    "bbox": [
+      36.0,
+      431.818,
+      398.88,
+      555.984
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The reliability of an electronic product begins after components are attached to the PCB. Before that point, the PCB is a half-built object, and a half-built object cannot meaningfully be tested for the life of the finished assembly. Every life expectancy you care about—Weibull predictions, MTBF estimates, warranty math, the field-failure rate that will eventually show up on someone's dashboard—is a property of the assembled board, not of the bare PCB that left fabrication.",
+    "translation": ""
+  },
+  {
+    "id": "p27_b006_r00",
+    "page": 27,
+    "block_id": "p27_b006",
+    "bbox": [
+      36.0,
+      562.955,
+      398.873,
+      607.464
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "That component attachment process, considered honestly, is not gentle. A modern double-sided PCBA sees side-one component attachment at peak reflow temperature, then side-two attachment at peak",
+    "translation": ""
+  },
+  {
+    "id": "p28_b001_r00",
+    "page": 28,
+    "block_id": "p28_b001",
+    "bbox": [
+      51.436,
+      366.814,
+      382.906,
+      378.658
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Figure 4.1. Example of via structures failing after 5 reflow simulation cycles, already",
+    "translation": ""
+  },
+  {
+    "id": "p28_b002_r00",
+    "page": 28,
+    "block_id": "p28_b002",
+    "bbox": [
+      59.034,
+      377.814,
+      375.285,
+      389.658
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "degraded to the point of failure before the first cycle of subsequent reliability or",
+    "translation": ""
+  },
+  {
+    "id": "p28_b003_r00",
+    "page": 28,
+    "block_id": "p28_b003",
+    "bbox": [
+      65.835,
+      388.814,
+      370.843,
+      400.658
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "robustness testing. Without the reflow simulation, this PCB would likely have",
+    "translation": ""
+  },
+  {
+    "id": "p28_b004_r00",
+    "page": 28,
+    "block_id": "p28_b004",
+    "bbox": [
+      72.598,
+      399.814,
+      361.705,
+      411.658
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "passed reliability or robustness testing—since the degraded via structure",
+    "translation": ""
+  },
+  {
+    "id": "p28_b005_r00",
+    "page": 28,
+    "block_id": "p28_b005",
+    "bbox": [
+      80.936,
+      410.814,
+      351.053,
+      422.658
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "was hidden behind a passing result until it came back from the field.",
+    "translation": ""
+  },
+  {
+    "id": "p28_b006_r00",
+    "page": 28,
+    "block_id": "p28_b006",
+    "bbox": [
+      36.0,
+      42.969,
+      398.867,
+      177.477
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "reflow temperature, then connector soldering, then any rework or repair the assembler has to do for components that didn't take the first time. The IPC industry standard simulation acknowledges this reality with six cycles of convection reflow simulation per IPC-TM-650 Method 2.6.27, run at one of three peak temperatures depending on the solder system: 230°C for tin-lead, 245°C for the in-between alloys, and 260°C for lead-free. Six cycles is accepted as the worst-case number that an assembler will actually subject a board to on a difficult day. It is not a hypothetical number. It is what happens.",
+    "translation": ""
+  },
+  {
+    "id": "p28_b008_r00",
+    "page": 28,
+    "block_id": "p28_b008",
+    "bbox": [
+      36.0,
+      434.768,
+      398.877,
+      569.278
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Each of those reflow excursions takes the substrate above its glass transition temperature, which means the Z-axis expansion rate of the resin matrix shifts into overdrive and the via structure must absorb the difference. The via structure was designed to absorb it. The first time. Maybe even the third or fourth time. By the sixth time, in a marginal structure, things have started to give that did not give before. By the time the board is delivered to the assembler's customer, the via structure has already used up some portion of its life budget, and the question for the rest of the book is how much.",
+    "translation": ""
+  },
+  {
+    "id": "p28_b009_r00",
+    "page": 28,
+    "block_id": "p28_b009",
+    "bbox": [
+      36.0,
+      576.248,
+      398.868,
+      605.758
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Reliability testing on a coupon that has not been through reflow process survivability is reliability testing on a board that does not",
+    "translation": ""
+  },
+  {
+    "id": "p29_b001_r00",
+    "page": 29,
+    "block_id": "p29_b001",
+    "bbox": [
+      34.56,
+      42.969,
+      397.426,
+      87.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "exist. The PCBA your customer ships went through multiple component attachment thermal cycles. The bare board on your test bench did not. Testing the second one is not testing what your customer ships.",
+    "translation": ""
+  },
+  {
+    "id": "p29_b002_r00",
+    "page": 29,
+    "block_id": "p29_b002",
+    "bbox": [
+      34.56,
+      98.791,
+      397.461,
+      222.957
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "The Microsection-After-Thermal-Stress Workflow",
+    "translation": ""
+  },
+  {
+    "id": "p29_b002_r01",
+    "page": 29,
+    "block_id": "p29_b002",
+    "bbox": [
+      34.56,
+      98.791,
+      397.461,
+      222.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The legacy way of doing component-attachment-process survivability was to dip the coupon in a solder pot for 10 or 20 seconds and then microsection it to see if the via plating and substrate materials survived. That ritual goes back to wave-solder days, when \"the assembly process\" really did consist of a single dip in a solder bath. It is a perfectly reasonable simulation of a wave-solder process, and a perfectly poor simulation of a hot-air convection reflow oven.",
+    "translation": ""
+  },
+  {
+    "id": "p29_b003_r00",
+    "page": 29,
+    "block_id": "p29_b003",
+    "bbox": [
+      34.56,
+      229.929,
+      397.461,
+      394.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "A wave-solder bath is a thermal shock—the via structure goes from room temperature to peak in seconds and back down in seconds. A modern reflow oven is a profile—preheat, soak, reflow peak, cooldown—that takes several minutes from start to finish, and the via structure spends the entire profile being worked by the substrate's expansion in ways the solder dip never simulated. Ten to twenty seconds in a solder pot does not produce the same stress on the via structure as four to eight minutes in a multi-zone convection oven, because the integrated time above Tg is different by an order of magnitude. The solder dip is fine for what it is. But it is not what the via structure is going to experience in your customer's surface mount assembly facility.",
+    "translation": ""
+  },
+  {
+    "id": "p29_b004_r00",
+    "page": 29,
+    "block_id": "p29_b004",
+    "bbox": [
+      34.56,
+      401.409,
+      394.56,
+      415.917
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "That is one limitation of the legacy workflow. The other is more serious.",
+    "translation": ""
+  },
+  {
+    "id": "p29_b005_r00",
+    "page": 29,
+    "block_id": "p29_b005",
+    "bbox": [
+      34.56,
+      421.232,
+      397.444,
+      605.397
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "The Self-healing Failure",
+    "translation": ""
+  },
+  {
+    "id": "p29_b005_r01",
+    "page": 29,
+    "block_id": "p29_b005",
+    "bbox": [
+      34.56,
+      421.232,
+      397.444,
+      605.397
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "When a microvia structure fails during the high-temperature portion of a reflow cycle, the substrate's expansion has created a separation within the copper plating or at the interface between the plated copper and the pad. As the board cools and the substrate contracts, the same expansion that opened the separation pulls the surfaces back into contact. The connection becomes mechanical again. The electrical path is restored. The structure tests electrically fine at room temperature. The board passes functional test, ships, and works in the field—for a while. Eventually, the degraded mechanical connection fatigues, the surfaces no longer connect up the way they did, and the via structure opens during a thermal excursion while in service (Figure 4.1).",
+    "translation": ""
+  },
+  {
+    "id": "p30_b001_r00",
+    "page": 30,
+    "block_id": "p30_b001",
+    "bbox": [
+      36.0,
+      42.909,
+      398.89,
+      132.418
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "This failure mode is not theoretical. It is one of the most common reasons microvias come back from the field after passing every test the fabricator and the assembler ran on them. And it is a failure mode that is invisible to any test that only measures resistance at room temperature, before and after the assembly simulation. By the time the coupon cools down, the easily measurable evidence is gone.",
+    "translation": ""
+  },
+  {
+    "id": "p30_b002_r00",
+    "page": 30,
+    "block_id": "p30_b002",
+    "bbox": [
+      36.0,
+      139.389,
+      400.849,
+      273.898
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Catching the self-healing failure requires monitoring the via structure's resistance during the reflow cycle, in situ, with sensitivity that allows capture of these high temperature separations. That capability is the reason IPC-TM-650 Method 2.6.27 was written the way it was—to allow electrical monitoring during the simulated reflow profile, not just after it. A chain-driven convection reflow oven on the production floor cannot do that. A solder pot cannot do that. Only a test system designed for in situ measurement during reflow simulation can do that, and not all of them are equally good at it.",
+    "translation": ""
+  },
+  {
+    "id": "p30_b003_r00",
+    "page": 30,
+    "block_id": "p30_b003",
+    "bbox": [
+      36.0,
+      279.272,
+      134.73,
+      300.977
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "The Sequence",
+    "translation": ""
+  },
+  {
+    "id": "p30_b004_r00",
+    "page": 30,
+    "block_id": "p30_b004",
+    "bbox": [
+      36.0,
+      300.666,
+      398.849,
+      435.174
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The order of operations in via structure testing is not negotiable, and it is the same regardless of whether the goal is reliability or robustness. Reflow process survivability comes first. Six cycles of simulated reflow at the appropriate peak temperature, with electrical monitoring during the profile, with the coupon's via structures evaluated for both immediate failure and the resistance behavior that signals self-healing in progress. Then, and only then, the coupon is qualified to enter the rest of the test regime—thermal shock cycling for reliability, or whichever extended robustness protocol the customer has specified.",
+    "translation": ""
+  },
+  {
+    "id": "p30_b005_r00",
+    "page": 30,
+    "block_id": "p30_b005",
+    "bbox": [
+      36.0,
+      442.146,
+      398.86,
+      591.655
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The current 6+100 protocol—six cycles of simulated reflow followed by 100 cycles of thermal shock at temperatures comfortably below Tg— captures both halves of the question in a single test sequence: Will the via structure survive the assembly process, and how much life does it have left after assembly? The HATS2 test system can run that protocol in less than 24 hours. Two decades ago, the same protocol would have taken a week across multiple chambers. The convergence of the two tests into one sequence is one of the things that has made performance-based reliability assessment finally practical for high-volume work.",
+    "translation": ""
+  },
+  {
+    "id": "p31_b002_r00",
+    "page": 31,
+    "block_id": "p31_b002",
+    "bbox": [
+      69.908,
+      265.954,
+      362.03,
+      277.798
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Figure 4.2. 6x cycles of simulated reflow followed by 100x reliability cycles.",
+    "translation": ""
+  },
+  {
+    "id": "p31_b003_r00",
+    "page": 31,
+    "block_id": "p31_b003",
+    "bbox": [
+      36.43,
+      288.489,
+      400.671,
+      347.997
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "If you only do one thing differently after reading this book, do the assembly process survivability test (simulated reflow) before reliability or robustness testing, and run it with electrical monitoring during simulated reflow. Everything else in the next four chapters is detail.",
+    "translation": ""
+  },
+  {
+    "id": "p31_b004_r00",
+    "page": 31,
+    "block_id": "p31_b004",
+    "bbox": [
+      36.43,
+      549.969,
+      400.686,
+      579.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "In the next chapter, I’ll talk about the tool we previously used for all of this—the microsection—and what it can and cannot still do for us.",
+    "translation": ""
+  },
+  {
+    "id": "p31_b005_r00",
+    "page": 31,
+    "block_id": "p31_b005",
+    "bbox": [
+      83.123,
+      532.694,
+      351.107,
+      544.538
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Figure 4.3. Reflow simulation before reliability or robustness testing.",
+    "translation": ""
+  },
+  {
+    "id": "p33_b001_r00",
+    "page": 33,
+    "block_id": "p33_b001",
+    "bbox": [
+      48.415,
+      61.961,
+      389.988,
+      113.131
+    ],
+    "style": "bold_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Chapter 5",
+    "translation": ""
+  },
+  {
+    "id": "p33_b001_r01",
+    "page": 33,
+    "block_id": "p33_b001",
+    "bbox": [
+      48.415,
+      61.961,
+      389.988,
+      113.131
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "The Microsection: Still Useful,",
+    "translation": ""
+  },
+  {
+    "id": "p33_b002_r00",
+    "page": 33,
+    "block_id": "p33_b002",
+    "bbox": [
+      50.29,
+      101.956,
+      394.51,
+      138.131
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "No Longer the Reliability Tool",
+    "translation": ""
+  },
+  {
+    "id": "p33_b003_r00",
+    "page": 33,
+    "block_id": "p33_b003",
+    "bbox": [
+      148.276,
+      126.956,
+      283.726,
+      163.131
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "It Once Was",
+    "translation": ""
+  },
+  {
+    "id": "p33_b004_r00",
+    "page": 33,
+    "block_id": "p33_b004",
+    "bbox": [
+      36.0,
+      192.729,
+      398.887,
+      297.237
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "I do not want to get rid of the microsection. I have spent 40+ years staring into them for clues to the mystery of life. There was a microscope (with NIC optics) in my lab that I was irrationally fond of, and there is institutional memory in the way our technicians prepare and read those microsections that took decades to build. Anyone who reads this chapter as a call to put the microscopes in a closet has misread it. The microsection earns its keep every day on the work it is good at.",
+    "translation": ""
+  },
+  {
+    "id": "p33_b005_r00",
+    "page": 33,
+    "block_id": "p33_b005",
+    "bbox": [
+      36.0,
+      304.208,
+      398.883,
+      363.717
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Asking the microsection to assess the reliability of today's via structures, however, is like asking a Polaroid camera to take a picture of the moon. The optics are wonderful for the job they were designed for. The job in question is not that job.",
+    "translation": ""
+  },
+  {
+    "id": "p33_b006_r00",
+    "page": 33,
+    "block_id": "p33_b006",
+    "bbox": [
+      36.0,
+      369.031,
+      398.877,
+      523.198
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "What Microsections Are Still Excellent For",
+    "translation": ""
+  },
+  {
+    "id": "p33_b006_r01",
+    "page": 33,
+    "block_id": "p33_b006",
+    "bbox": [
+      36.0,
+      369.031,
+      398.877,
+      523.198
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Construction verification is the first thing on the list, and it is non-negotiable. When you need to know what the layer thicknesses are, whether the resin filled the way it was supposed to, whether the glass-cloth weave is delaminated, whether the registration is on target, or whether the copper plating meets the spec called for, the microsection answers all of those questions cleanly and at lower cost than any alternative. It is the right tool for laminate evaluation, plating quality assessment, and the dozens of routine measurements that go into qualifying a stackup or auditing a manufacturing process.",
+    "translation": ""
+  },
+  {
+    "id": "p33_b007_r00",
+    "page": 33,
+    "block_id": "p33_b007",
+    "bbox": [
+      36.0,
+      530.169,
+      398.89,
+      604.677
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Failure analysis is the second non-negotiable application. When a board has come back from the field with a known failure and you need to find the why, a properly prepared microsection of the failed location is still one of the most valuable diagnostic tools we have. You see the crack. You see the separation. You see the void. You see the delamination.",
+    "translation": ""
+  },
+  {
+    "id": "p34_b001_r00",
+    "page": 34,
+    "block_id": "p34_b001",
+    "bbox": [
+      36.0,
+      43.008,
+      398.875,
+      87.518
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The microsection answers the post-mortem question better than any in situ method, because at post-mortem, the failure is already there and the microsection is allowed to focus all its precision on capturing it.",
+    "translation": ""
+  },
+  {
+    "id": "p34_b002_r00",
+    "page": 34,
+    "block_id": "p34_b002",
+    "bbox": [
+      36.0,
+      94.488,
+      398.869,
+      153.998
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Both of these applications are forensic in character. They look at structures that have already declared themselves, either by design (you know what you want to verify) or by failure (you know what went wrong). The microsection's strengths line up with that kind of work.",
+    "translation": ""
+  },
+  {
+    "id": "p34_b003_r00",
+    "page": 34,
+    "block_id": "p34_b003",
+    "bbox": [
+      36.0,
+      159.311,
+      398.882,
+      253.477
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Where Microsection Falls Short on Reliability",
+    "translation": ""
+  },
+  {
+    "id": "p34_b003_r01",
+    "page": 34,
+    "block_id": "p34_b003",
+    "bbox": [
+      36.0,
+      159.311,
+      398.882,
+      253.477
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The reliability question is different. Reliability asks how long a population of via structures will live, given a population of assembled boards exposed to a population of operating conditions. It is a statistical question, not a forensic one. And the microsection is profoundly terrible at statistics.",
+    "translation": ""
+  },
+  {
+    "id": "p34_b005_r00",
+    "page": 34,
+    "block_id": "p34_b005",
+    "bbox": [
+      115.545,
+      463.694,
+      316.362,
+      475.538
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Figure 5.1. The truth of what the microsection sees.",
+    "translation": ""
+  },
+  {
+    "id": "p34_b006_r00",
+    "page": 34,
+    "block_id": "p34_b006",
+    "bbox": [
+      36.0,
+      485.568,
+      398.876,
+      605.078
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The arithmetic is unforgiving. A standard microsection cuts through a circular barrel—one copper slice on each side. That gives you two points around a 360° structure to evaluate. Most reliability microsection workflows examine three barrels per coupon. So, a typical microsectionbased \"reliability\" assessment is being asked to characterize a population that may include 20,000 or more via structures on a single PCB panel by examining six slices distributed across three via structures. That is not a sample size. That is a rounding error. Upping sampling to",
+    "translation": ""
+  },
+  {
+    "id": "p35_b001_r00",
+    "page": 35,
+    "block_id": "p35_b001",
+    "bbox": [
+      35.8,
+      43.008,
+      344.218,
+      57.517
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "6 microsections per production panel? Still a rounding error.",
+    "translation": ""
+  },
+  {
+    "id": "p35_b002_r00",
+    "page": 35,
+    "block_id": "p35_b002",
+    "bbox": [
+      35.8,
+      64.488,
+      398.689,
+      318.997
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The \"pretty versus ugly\" framework does not rescue this. We have specifications that distinguish between pretty plating and ugly plating, and we toss boards whose microsections show the wrong attributes. There is inherent allowance for a little ugly plating as the copper volume in the via structure is several times that of the circuits connecting to it, but if we see any ugly plating in the small microsection sample, we need to assume it affects reliability where it may not. There is some correlation between pretty plating and reliable plating: pretty does tend to last longer than ugly, on average, in the conditions under which the specifications were written. But the correlation is weak, because the things that determine reliability—substrate-to-copper expansion mismatch, peak temperature exposure, reflow profile shape, number of thermal excursions—are not visible in the microsection at room temperature. The microsection sees the result of those forces if the result has fully expressed itself by the time it is made. It does not see the behavior of the forces themselves as the real-time resistance monitoring during simulated reflow does.",
+    "translation": ""
+  },
+  {
+    "id": "p35_b003_r00",
+    "page": 35,
+    "block_id": "p35_b003",
+    "bbox": [
+      35.8,
+      325.968,
+      398.681,
+      505.477
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "This is becoming a more serious problem every year, because the structures the microsection is being asked to evaluate are getting harder to evaluate: stacked/staggered microvias, three deep, on offset target pads, in substrates with embedded components. The technician trying to grind and polish down to the centerline of all of those structures simultaneously is being asked to perform a feat that approaches artistry or in some cases wizardry. Sometimes the centerline of one structure is in a different plane than the centerline of the next, and a single section cannot capture both. As substrate via structures shrink toward the dimensions that semiconductor packaging uses, the microsection is increasingly an artifact of the technician's skill more than of the structure's truth.",
+    "translation": ""
+  },
+  {
+    "id": "p35_b004_r00",
+    "page": 35,
+    "block_id": "p35_b004",
+    "bbox": [
+      35.8,
+      510.791,
+      398.681,
+      607.957
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "The Expansion-Rate Mismatch the Microsection Cannot See",
+    "translation": ""
+  },
+  {
+    "id": "p35_b004_r01",
+    "page": 35,
+    "block_id": "p35_b004",
+    "bbox": [
+      35.8,
+      510.791,
+      398.681,
+      607.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The dominant failure mechanism in via structures is mechanical, and it is driven by the difference in coefficient of thermal expansion between the copper barrel and the substrate around it. Copper expands at about 17 ppm per °C in all directions. The substrate's Z-axis CTE depends",
+    "translation": ""
+  },
+  {
+    "id": "p36_b001_r00",
+    "page": 36,
+    "block_id": "p36_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.824,
+      147.477
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "on temperature. Below the glass transition temperature, the Z-axis expansion of a typical FR-4 is in the 50–70 ppm per °C range, already significantly higher than copper, but manageable. Above Tg, the same substrate's Z-axis expansion can be anywhere from 200–400 ppm per °C, and the higher Tg resin blends are not always better. The via structures are being asked to withstand the forces these differences create (Figure 5.2).",
+    "translation": ""
+  },
+  {
+    "id": "p36_b002_r00",
+    "page": 36,
+    "block_id": "p36_b002",
+    "bbox": [
+      35.96,
+      440.409,
+      398.829,
+      529.918
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Every reflow cycle exposes the substrate to temperatures well above Tg. Every moment spent within 10–15°C of Tg degrades the resin's mechanical properties for the next excursion. The result is a working stress on the via structure that accumulates with thermal history, stays invisible at room temperature, and reveals itself only in the microsection, at the end of the story.",
+    "translation": ""
+  },
+  {
+    "id": "p36_b003_r00",
+    "page": 36,
+    "block_id": "p36_b003",
+    "bbox": [
+      35.96,
+      536.888,
+      398.806,
+      581.398
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "This is why I describe the microsection as a forensic tool and not a reliability tool. The forensic tool evaluates the corpse. The reliability tool needs to watch the patient.",
+    "translation": ""
+  },
+  {
+    "id": "p36_b005_r00",
+    "page": 36,
+    "block_id": "p36_b005",
+    "bbox": [
+      97.148,
+      423.147,
+      334.838,
+      434.991
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Figure 5.2. Coefficient of thermal expansion mismatch rates.",
+    "translation": ""
+  },
+  {
+    "id": "p37_b001_r00",
+    "page": 37,
+    "block_id": "p37_b001",
+    "bbox": [
+      35.96,
+      41.745,
+      398.842,
+      225.911
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "The Bridge to Performance-Based Assessment",
+    "translation": ""
+  },
+  {
+    "id": "p37_b001_r01",
+    "page": 37,
+    "block_id": "p37_b001",
+    "bbox": [
+      35.96,
+      41.745,
+      398.842,
+      225.911
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Performance-based assessment of via structures is the response to the microsection's limits. It does not ask, \"What does the structure look like at room temperature after the test?\" It asks, \"What does the structure's electrical resistance do during the test?\" That shift in question is more profound than it sounds. It moves the assessment from the post-mortem domain to the in situ domain, and it allows the test to detect failures current techniques cannot detect, including the selfhealing failures we covered in Chapter 4, which mechanically reconnect on cooldown and give the appearance of acceptable via structure integrity. It also ignores the pretty vs. ugly issue of the microsection as performance not attributes rule here.",
+    "translation": ""
+  },
+  {
+    "id": "p37_b002_r00",
+    "page": 37,
+    "block_id": "p37_b002",
+    "bbox": [
+      35.96,
+      232.882,
+      398.829,
+      352.391
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Performance-based assessment also takes the statistical-sample problem head-on. Where the microsection examines six slices across three structures, an in situ system can monitor hundreds of complete via structures in parallel through a thermal shock/cycling or simulated reflow profile. The HATS2 test system, for instance, can resolve 144 individual daisy chain nets across 72 IPC \"D\" style coupons in a single chamber load. That is not a rounding error any longer. That is a measurable sampling.",
+    "translation": ""
+  },
+  {
+    "id": "p37_b003_r00",
+    "page": 37,
+    "block_id": "p37_b003",
+    "bbox": [
+      35.96,
+      471.842,
+      398.843,
+      561.351
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The microsection is not going away. It will remain like a well-worn wrench in the toolbox, and we will continue to use it for the construction-verification and forensic work it does superbly. But the era in which the microsection was the primary tool for assessing the reliability of via structures is ending, and the industry has been overdue for the change to a performance-based evaluation for at least 20 years.",
+    "translation": ""
+  },
+  {
+    "id": "p37_b004_r00",
+    "page": 37,
+    "block_id": "p37_b004",
+    "bbox": [
+      35.96,
+      568.322,
+      264.804,
+      582.831
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The next chapter is about what's replacing it.",
+    "translation": ""
+  },
+  {
+    "id": "p37_b005_r00",
+    "page": 37,
+    "block_id": "p37_b005",
+    "bbox": [
+      47.576,
+      450.814,
+      350.857,
+      462.658
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Figure 5.3. IPC-2221B Appendix A “D” coupon with connectors ready for HATS",
+    "translation": ""
+  },
+  {
+    "id": "p37_b006_r00",
+    "page": 37,
+    "block_id": "p37_b006",
+    "bbox": [
+      350.86,
+      450.814,
+      384.34,
+      462.658
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "2 testing.",
+    "translation": ""
+  },
+  {
+    "id": "p38_b001_r00",
+    "page": 38,
+    "block_id": "p38_b001",
+    "bbox": [
+      38.343,
+      566.974,
+      397.255,
+      578.818
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 16777215,
+    "source": "GEN3 CEO Andy Naisbitt poses with Bob and the HATS2 Reflow, Reliability, and Robustness",
+    "translation": ""
+  },
+  {
+    "id": "p38_b002_r00",
+    "page": 38,
+    "block_id": "p38_b002",
+    "bbox": [
+      58.437,
+      577.974,
+      374.796,
+      589.818
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 16777215,
+    "source": "test system after installation at GEN3's Technical Centre in Hampshire, England.",
+    "translation": ""
+  },
+  {
+    "id": "p39_b001_r00",
+    "page": 39,
+    "block_id": "p39_b001",
+    "bbox": [
+      36.0,
+      193.709,
+      398.869,
+      239.218
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "When I sat down to design the HATS2 test system, I was not trying to build a better gorilla. I was trying to build the complete via structure test system I had wanted in my own lab for 40 years.",
+    "translation": ""
+  },
+  {
+    "id": "p39_b002_r00",
+    "page": 39,
+    "block_id": "p39_b002",
+    "bbox": [
+      36.0,
+      246.688,
+      398.89,
+      416.197
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "I had spent a long career running an independent testing laboratory, with 14 large dual-chamber systems and an assortment of every other reliability-test technology the industry had produced. I had watched what worked and what didn't. I had watched the same problems show up year after year: the slow cycle times, the limited measurement precision, the inability to do reflow simulation and thermal shock cycling without two pieces of equipment in two corners of the lab, the impossibility of seeing failures during reflow rather than after them. I had also watched a steady drift toward higher Tg materials, smaller via structures, substrates, lead-free temperatures, and complex microvia structures, none of which the legacy equipment had been designed for.",
+    "translation": ""
+  },
+  {
+    "id": "p39_b003_r00",
+    "page": 39,
+    "block_id": "p39_b003",
+    "bbox": [
+      36.0,
+      423.669,
+      398.87,
+      453.677
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The HATS2 test system is the equipment I would have ordered in 1995 if it had existed.",
+    "translation": ""
+  },
+  {
+    "id": "p39_b004_r00",
+    "page": 39,
+    "block_id": "p39_b004",
+    "bbox": [
+      36.0,
+      458.992,
+      398.872,
+      602.158
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "What the System Actually Does",
+    "translation": ""
+  },
+  {
+    "id": "p39_b004_r01",
+    "page": 39,
+    "block_id": "p39_b004",
+    "bbox": [
+      36.0,
+      458.992,
+      398.872,
+      602.158
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "At the level of physics, the HATS2 test system uses high-velocity convection air as its heat-transfer mechanism. This is not an exotic choice. It is the same physical mechanism used by every multi-zone convection reflow oven on every assembly line in the world, and the same physical mechanism used by the dual-chamber thermal shock systems that have been the industry's reliability workhorse since the 1960s. The HATS2 test system is faster than the dual chamber—six to ten cycles per hour rather than one or two—because it moves air aggressively past",
+    "translation": ""
+  },
+  {
+    "id": "p39_b005_r00",
+    "page": 39,
+    "block_id": "p39_b005",
+    "bbox": [
+      104.389,
+      61.961,
+      334.014,
+      113.131
+    ],
+    "style": "bold_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Chapter 6",
+    "translation": ""
+  },
+  {
+    "id": "p39_b005_r01",
+    "page": 39,
+    "block_id": "p39_b005",
+    "bbox": [
+      104.389,
+      61.961,
+      334.014,
+      113.131
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Performance-Based",
+    "translation": ""
+  },
+  {
+    "id": "p39_b006_r00",
+    "page": 39,
+    "block_id": "p39_b006",
+    "bbox": [
+      83.702,
+      101.956,
+      348.299,
+      163.131
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Assessment: The HATS2 Test System",
+    "translation": ""
+  },
+  {
+    "id": "p40_b001_r00",
+    "page": 40,
+    "block_id": "p40_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.836,
+      165.977
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "the test coupons rather than relying on a stainless-steel cage to slowly come up to temperature along with the samples. The air volume in the HATS2 chamber turns over multiple times per second. The thermal mass that must change temperature is only the coupon itself, not the cage carrying it. Heat transfer becomes limited only by the coupon's mass and thermal conductivity, which is the physical limit of how fast you can move heat into and out of a sample in air without changing the failure physics.",
+    "translation": ""
+  },
+  {
+    "id": "p40_b002_r00",
+    "page": 40,
+    "block_id": "p40_b002",
+    "bbox": [
+      35.96,
+      173.448,
+      398.83,
+      435.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The operating range of the HATS2 test system is -65°C to +265°C. That range covers the simulated reflow work of IPC-TM-650 Method 2.6.27 (peak temperatures of 230°C, 245°C, or 260°C depending on solder system), the thermal shock cycling work of IPC-TM-650 Method 2.6.7.2 (cold side as low as -55°C or -65°C against an upper temperature kept comfortably below the substrate's Tg), and the robustness testing protocols that push above Tg or extend reflow exposures well beyond the 6x standard repeated simulated reflow to failure at 245°C or 260°C, thermal cycling with the upper temperature deliberately set above Tg, or extended cycle counts beyond the standard 100X. One chamber. One coupon load. All three methods. The 6+100 cycle protocol—six cycles of simulated reflow followed by one hundred cycles of thermal shock— runs to completion in less than 24 hours, and a robustness sequence pushing the same coupons through dozens of simulated reflow cycles at 260°C runs in a similar window without rewiring or repackaging the coupons (see Figure 4.2, page 23). The same coverage on legacy equipment took weeks across multiple chambers.",
+    "translation": ""
+  },
+  {
+    "id": "p40_b003_r00",
+    "page": 40,
+    "block_id": "p40_b003",
+    "bbox": [
+      35.96,
+      443.428,
+      398.832,
+      597.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Resistance is monitored in situ during the entire profile, including during reflow peak. This is the capability that catches the self-healing failures of Chapter 4. The HATS2 test system uses a 4-wire Kelvin measurement on every test net, with the meter and switching electronics climate-controlled to suppress drift, and with mechanical wetted-relay switching that allows enough current through the measurement loop to extract sub-100 μΩ precision from a sub-milliohm via structure. Drift correction is built into the coupon design itself, with reference circuits whose values are known and whose changes can be removed from the via structure measurement. The result is a measurement system that",
+    "translation": ""
+  },
+  {
+    "id": "p41_b001_r00",
+    "page": 41,
+    "block_id": "p41_b001",
+    "bbox": [
+      35.96,
+      335.289,
+      398.824,
+      380.797
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "can resolve the resistance change from a 10% separation in a 1mΩ via structure in real time, while the substrate is still above Tg and the via structure is still being mechanically worked.",
+    "translation": ""
+  },
+  {
+    "id": "p41_b002_r00",
+    "page": 41,
+    "block_id": "p41_b002",
+    "bbox": [
+      35.96,
+      388.268,
+      398.828,
+      511.277
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Capacity matches the precision. A single HATS2 chamber load can run 72 IPC-2221B Appendix A \"D\" coupons (2 nets each) for 144 nets, 36 traditional HATS coupons (4 nets each) for 144 nets, or 36 HATS2 single via coupons (7 nets each) for 252 nets. Run any of those configurations through 1,000 cycles, and you finish in under a week. The same 1,000 cycles on a dual chamber takes 42 days, and the dual chamber typically has significantly fewer measurement channels and holds fewer coupons.",
+    "translation": ""
+  },
+  {
+    "id": "p41_b003_r00",
+    "page": 41,
+    "block_id": "p41_b003",
+    "bbox": [
+      35.96,
+      516.591,
+      398.842,
+      597.758
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Comparison to the Alternatives",
+    "translation": ""
+  },
+  {
+    "id": "p41_b003_r01",
+    "page": 41,
+    "block_id": "p41_b003",
+    "bbox": [
+      35.96,
+      516.591,
+      398.842,
+      597.758
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "While this book highlights HATS2 technology, it is also a technical book, so let me discuss the alternatives. There are several other technologies in the market for via-structure reliability and survivability testing, and each has strengths and weaknesses worth understanding.",
+    "translation": ""
+  },
+  {
+    "id": "p41_b005_r00",
+    "page": 41,
+    "block_id": "p41_b005",
+    "bbox": [
+      62.161,
+      312.814,
+      369.817,
+      324.658
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "HATS2 Test Chamber with 5x Surface Temperature Monitoring Thermocouples.",
+    "translation": ""
+  },
+  {
+    "id": "p42_b001_r00",
+    "page": 42,
+    "block_id": "p42_b001",
+    "bbox": [
+      35.96,
+      45.186,
+      398.837,
+      240.425
+    ],
+    "style": "bold_italic",
+    "size": 11.0,
+    "color": 1137234,
+    "source": "Dual-chamber thermal shock systems have been the reliability work",
+    "translation": ""
+  },
+  {
+    "id": "p42_b001_r01",
+    "page": 42,
+    "block_id": "p42_b001",
+    "bbox": [
+      35.96,
+      45.186,
+      398.837,
+      240.425
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "horse since the 1960s. They use convection air, just like the HATS2 test system. They have decades of historical data, broad industry acceptance, and excellent compliance with the standard methods. Their limitations are speed (one to two cycles per hour, because the heavy sample-transport cage has to come to temperature with the samples) and the lack of integrated electrical monitoring (a separate measurement system has to be wired through a moving port on the chamber, which constrains both the number of test nets and the precision achievable). Dual chamber is still a good choice for facilities that already own the equipment and are running long, methodical reliability programs. It is not a good choice for fast-turn work or for facilities that need to do simulate reflow in addition to thermal shock.",
+    "translation": ""
+  },
+  {
+    "id": "p42_b002_r00",
+    "page": 42,
+    "block_id": "p42_b002",
+    "bbox": [
+      35.96,
+      247.665,
+      398.836,
+      517.406
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Current-induced thermal cycling, marketed under names like IST and CITC, uses resistive heating of conductors built into the test coupon. The coupon heats itself from the inside out through conduction by passing current through copper traces and via structures that are part of the coupon's design. This is fast—the coupon reaches temperature quickly—and there is a large installed base. The trade-offs are real and worth flagging. The technique relies on the coupon's own copper as both the heating element and the temperature sensor, which means the temperature reading depends on assumptions about copper purity and uniformity that are not always accurate at the scale of microvia structures. The \"cold side\" of the cycle is convection-based using room temperature air, which gives a lower ΔT than systems with sub-roomtemperature cooling and thus a different acceleration profile. Currentinduced systems are well suited for process survivability and robustness testing. Using them for reliability testing and field-life prediction demands a thorough understanding of both the end product's end-use environment and how the test protocol relates to it—so that acceleration factors incurred during test are correctly accounted for.",
+    "translation": ""
+  },
+  {
+    "id": "p42_b003_r00",
+    "page": 42,
+    "block_id": "p42_b003",
+    "bbox": [
+      35.96,
+      524.645,
+      398.824,
+      601.385
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Liquid-to-liquid thermal shock cycles coupons between a hot oil bath and a cold oil bath using a mechanical arm. The thermal transfer rate of liquid and associated rate of temperature rise is extreme, much more aggressive than anything the field will produce, which adds acceleration factors that may not correspond to real-life operating physics. The",
+    "translation": ""
+  },
+  {
+    "id": "p43_b001_r00",
+    "page": 43,
+    "block_id": "p43_b001",
+    "bbox": [
+      35.96,
+      45.417,
+      398.855,
+      121.926
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "technique is fast. That extreme transition makes it a strong robustness and screening tool. Using it to predict field life is a different matter— the aggressive transition and associated extended hot dwell add acceleration factors that have to be tied back to the product's real end-use environment before any field-life claim holds up.",
+    "translation": ""
+  },
+  {
+    "id": "p43_b002_r00",
+    "page": 43,
+    "block_id": "p43_b002",
+    "bbox": [
+      35.96,
+      129.165,
+      398.839,
+      267.905
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Oil-bath and sand-bath techniques are other heat-transfer media that some laboratories use. They produce higher transition rates than air, which means the test results do not correlate cleanly with the field environment a real product encounters in a real assembly line or operating environment. They have their applications for robustness and survivability work. Reliability prediction is the harder case—the transition rates differ enough from air that the results have to be carefully mapped to the product's actual operating environment before any field-life claim holds up, regardless of how the test is labeled.",
+    "translation": ""
+  },
+  {
+    "id": "p43_b003_r00",
+    "page": 43,
+    "block_id": "p43_b003",
+    "bbox": [
+      35.96,
+      275.377,
+      398.841,
+      398.385
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The point of this comparison is not to argue that one technology is universally superior. It is that the heat-transfer mechanism, the electrical-monitoring capability, and the temperature range of the test directly determine what the test data actually means. Different mechanisms produce different results on the same coupon. Carefully matching the test method to the failure physics of the field environment is the difference between a reliability number you can trust and a number you cannot.",
+    "translation": ""
+  },
+  {
+    "id": "p43_b004_r00",
+    "page": 43,
+    "block_id": "p43_b004",
+    "bbox": [
+      35.96,
+      406.7,
+      398.847,
+      549.866
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "The Right Test for the Question Being Asked",
+    "translation": ""
+  },
+  {
+    "id": "p43_b004_r01",
+    "page": 43,
+    "block_id": "p43_b004",
+    "bbox": [
+      35.96,
+      406.7,
+      398.847,
+      549.866
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The HATS2 test system is, in the end, an answer to a specific design question: Is it possible to build one piece of equipment that performs every via structure test the industry needs, with the precision the modern via structure deserves, in a time frame that lets it be used as a routine production tool rather than a research instrument? After four years of putting prototypes into independent test laboratories and another year of iteration on software and operator interface, the answer turned out to be yes.",
+    "translation": ""
+  },
+  {
+    "id": "p43_b005_r00",
+    "page": 43,
+    "block_id": "p43_b005",
+    "bbox": [
+      35.96,
+      557.336,
+      398.843,
+      602.845
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The next two chapters dig into the coupon side of the question, because the choice of coupon design has at least as much bearing on what the test reveals as the choice of test system. We start with the daisy chain.",
+    "translation": ""
+  },
+  {
+    "id": "p45_b001_r00",
+    "page": 45,
+    "block_id": "p45_b001",
+    "bbox": [
+      36.0,
+      158.889,
+      398.901,
+      263.397
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The daisy chain is the workhorse of via reliability testing. It has been the workhorse for as long as via reliability testing has been a discipline, and it will continue to be the workhorse for years to come, because the installed base of coupons, fixtures, test methods, historical databases, and committee/customer based specifications all assume the daisy chain at the center of the test net. There are very good reasons for that, and I am not here to argue with any of them.",
+    "translation": ""
+  },
+  {
+    "id": "p45_b002_r00",
+    "page": 45,
+    "block_id": "p45_b002",
+    "bbox": [
+      36.0,
+      270.369,
+      398.87,
+      344.878
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The daisy chain is also one of the most common reasons via failures are missed in qualification and surface only when the field complaint arrives. Both of those statements are true at the same time, and the second one is the one most engineers in our industry have not yet absorbed.",
+    "translation": ""
+  },
+  {
+    "id": "p45_b003_r00",
+    "page": 45,
+    "block_id": "p45_b003",
+    "bbox": [
+      36.0,
+      351.849,
+      169.65,
+      366.357
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "This chapter is about why.",
+    "translation": ""
+  },
+  {
+    "id": "p45_b004_r00",
+    "page": 45,
+    "block_id": "p45_b004",
+    "bbox": [
+      36.0,
+      371.672,
+      398.877,
+      525.838
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Why the Daisy Chain Became the Default",
+    "translation": ""
+  },
+  {
+    "id": "p45_b004_r01",
+    "page": 45,
+    "block_id": "p45_b004",
+    "bbox": [
+      36.0,
+      371.672,
+      398.877,
+      525.838
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The IPC-2221B Appendix A \"D\" coupon is the most common via structure reliability test coupon in our industry, and most modern PCB design tools can generate it automatically as part of a panel layout. The \"D\" coupon is, at its core, two daisy chains of via structures, with the connecting traces routed to plug into the test system’s resistancemonitoring system. It is easy to design, easy to manufacture, easy to test, and produces a single resistance number per chain that is straightforward to interpret. This default exists because it is practical and easy to implement.",
+    "translation": ""
+  },
+  {
+    "id": "p45_b005_r00",
+    "page": 45,
+    "block_id": "p45_b005",
+    "bbox": [
+      36.0,
+      532.808,
+      398.876,
+      607.318
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "A daisy chain works on a simple premise. Significant resistance changes in the via structures in the chain will produce a measurable change in the chain's overall resistance. Cycle the coupon thermally, watch the resistance, and when the resistance change rises above some threshold (5 or 10% above the starting value are common ones), declare a failure.",
+    "translation": ""
+  },
+  {
+    "id": "p45_b006_r00",
+    "page": 45,
+    "block_id": "p45_b006",
+    "bbox": [
+      47.715,
+      61.961,
+      390.69,
+      113.131
+    ],
+    "style": "bold_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Chapter 7",
+    "translation": ""
+  },
+  {
+    "id": "p45_b006_r01",
+    "page": 45,
+    "block_id": "p45_b006",
+    "bbox": [
+      47.715,
+      61.961,
+      390.69,
+      113.131
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Daisy Chains: What They See,",
+    "translation": ""
+  },
+  {
+    "id": "p45_b007_r00",
+    "page": 45,
+    "block_id": "p45_b007",
+    "bbox": [
+      126.239,
+      101.956,
+      305.764,
+      138.131
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "What They Miss",
+    "translation": ""
+  },
+  {
+    "id": "p46_b001_r00",
+    "page": 46,
+    "block_id": "p46_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.834,
+      102.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The number of vias in the chain provides a kind of statistical sample: the more vias, the more opportunities to catch a significant failure somewhere in the population. That premise is correct in its broad outlines and dangerously misleading in its details.",
+    "translation": ""
+  },
+  {
+    "id": "p46_b002_r00",
+    "page": 46,
+    "block_id": "p46_b002",
+    "bbox": [
+      35.96,
+      107.791,
+      395.962,
+      155.958
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "The Math of Why a Chain Hides Early-Stage Failures",
+    "translation": ""
+  },
+  {
+    "id": "p46_b002_r01",
+    "page": 46,
+    "block_id": "p46_b002",
+    "bbox": [
+      35.96,
+      107.791,
+      395.962,
+      155.958
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Here is the calculation that is worth carrying around in your head whenever you read daisy chain results.",
+    "translation": ""
+  },
+  {
+    "id": "p46_b003_r00",
+    "page": 46,
+    "block_id": "p46_b003",
+    "bbox": [
+      35.96,
+      162.929,
+      398.83,
+      282.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The resistance of a typical plated via structure at room temperature is typically less than 0.001Ω. Call it 0.0008Ω for the sake of round numbers. The resistance of a typical daisy chain on a test coupon at room temperature is between 0.2Ω to 0.5Ω. The via structures themselves contribute somewhere between 20% and 40% of the chain's total resistance. The remaining 60–80% comes from the connecting traces between the vias, the copper routing on the surface and innerlayers that ties the chain together.",
+    "translation": ""
+  },
+  {
+    "id": "p46_b004_r00",
+    "page": 46,
+    "block_id": "p46_b004",
+    "bbox": [
+      35.96,
+      289.409,
+      398.84,
+      468.917
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "A 10% resistance change in the chain—a standard failure threshold— therefore requires a much larger fractional change in the via structure population. If you assume, optimistically, that 40% of the chain's resistance is via structures and 60% is connecting traces, then a 10% chain change requires the via structure portion to change by 25% on average. At the more pessimistic end of the range—20% via structure contribution—the same 10% chain change requires 50% degradation across all via structures. That is not a 10% degradation in the average via structure. It is a 25–50% degradation in all the via structures uniformly. And, \"average\" is doing a lot of work in those numbers, because reality is that via structures don't fail uniformly; one or two structures degrade faster than the rest while the rest stay nearly intact.",
+    "translation": ""
+  },
+  {
+    "id": "p46_b005_r00",
+    "page": 46,
+    "block_id": "p46_b005",
+    "bbox": [
+      35.96,
+      475.638,
+      398.828,
+      608.397
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "A worked example makes this concrete. Take a chain whose resistance starts at 0.200Ω. A single via structure in that chain experiences a 50% separation—call it a 0.0005Ω increase in that via structure's resistance. The chain's resistance becomes 0.2005Ω. The fractional change is 0.25%. It will not trigger a 10% failure threshold. It will not trigger a 5% threshold. It will not even trigger a 1% threshold. It will look like normal noise, because it is below the detection sensitivity of the measurement system, and because chamber temperature variation alone produces a similar fluctuation.",
+    "translation": ""
+  },
+  {
+    "id": "p47_b001_r00",
+    "page": 47,
+    "block_id": "p47_b001",
+    "bbox": [
+      36.0,
+      308.029,
+      398.873,
+      412.538
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "That last point is worth emphasizing. The temperature coefficient of resistance for pure copper is approximately 0.4% per °C. A typical thermal shock or reflow simulation chamber holds its setpoint to ±1.5 °C. So, the measurement is being challenged to detect a sub-percent change in chain resistance against a baseline that is itself moving by ±0.6% as the chamber temperature wanders within its rated tolerance. The signal is in the noise before the metrology even has a chance to fail.",
+    "translation": ""
+  },
+  {
+    "id": "p47_b002_r00",
+    "page": 47,
+    "block_id": "p47_b002",
+    "bbox": [
+      36.0,
+      419.508,
+      398.894,
+      509.017
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The honest version of the math is closer to this: a 10% rise in chain resistance, in a chain of 30 to 100 via structures, typically corresponds to one or two via structures that have separated by 95% or more, with the rest of the population still essentially intact. Even simultaneous 20% degradation across most or all of the via structures in the chain stays within the measurement noise floor.",
+    "translation": ""
+  },
+  {
+    "id": "p47_b003_r00",
+    "page": 47,
+    "block_id": "p47_b003",
+    "bbox": [
+      36.0,
+      514.331,
+      398.868,
+      608.497
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "What the Chain Is Actually Telling You",
+    "translation": ""
+  },
+  {
+    "id": "p47_b003_r01",
+    "page": 47,
+    "block_id": "p47_b003",
+    "bbox": [
+      36.0,
+      514.331,
+      398.868,
+      608.497
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Stripped of the ceremony, this is what a daisy chain resistance measurement reliably tells you: at least one via in the chain has experienced near-total separation, or several vias have experienced substantial separation simultaneously. The chain is good at finding the end of a via structure's failure. It is poor at finding the beginning.",
+    "translation": ""
+  },
+  {
+    "id": "p47_b004_r00",
+    "page": 47,
+    "block_id": "p47_b004",
+    "bbox": [
+      85.194,
+      279.52,
+      346.707,
+      291.363
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Figure 7.1. A representation of daisy chain resistance composition.",
+    "translation": ""
+  },
+  {
+    "id": "p48_b001_r00",
+    "page": 48,
+    "block_id": "p48_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.838,
+      147.477
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "For some applications, the end is what you want. Compliance to legacy specifications often requires daisy chain results because that is what the spec was written around. Regression against historical databases requires daisy chain results because that is what the historical data is. Detection of fully failed via structures during long-term reliability cycling requires daisy chain results because that is the failure mode the customer cares about by that stage.",
+    "translation": ""
+  },
+  {
+    "id": "p48_b002_r00",
+    "page": 48,
+    "block_id": "p48_b002",
+    "bbox": [
+      35.96,
+      154.449,
+      398.839,
+      288.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "For other applications, the end is far too late. If you are trying to characterize a new material, evaluate new drill parameters, or understand the mechanism by which microvias are failing in your customer's field returns, the daisy chain's blindness to early-stage failure is a serious problem. By the time the chain has registered a failure, the structure that failed has been disintegrating for multiple cycles, and any information about when and how the failure began has been averaged out of the data. You learn that the via structure failed. You don't learn what to change to keep the next one alive.",
+    "translation": ""
+  },
+  {
+    "id": "p48_b003_r00",
+    "page": 48,
+    "block_id": "p48_b003",
+    "bbox": [
+      35.96,
+      294.272,
+      398.836,
+      388.438
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "The Fallacy of ‘More Via Structures = More Statistics’",
+    "translation": ""
+  },
+  {
+    "id": "p48_b003_r01",
+    "page": 48,
+    "block_id": "p48_b003",
+    "bbox": [
+      35.96,
+      294.272,
+      398.836,
+      388.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Engineers are sometimes told that adding more via structures to the daisy chain improves the statistical sampling of the test, and that a longer chain therefore produces better data. This is true in the limit case where all via structures fail at exactly the same rate, and false in essentially every real-world case.",
+    "translation": ""
+  },
+  {
+    "id": "p48_b004_r00",
+    "page": 48,
+    "block_id": "p48_b004",
+    "bbox": [
+      35.96,
+      395.409,
+      398.833,
+      574.918
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The numbers are worth carrying around. For a \"similarly manufactured\" population of 1,200 via structures, say, 1,200 vias drilled by a single drill bit on a single setup, getting 95% confidence with a 5% margin of error requires a sample of about 125 via structures. That is a manageable chain length in principle. The trouble is that the population on a real PCB panel is almost never 1,200 similarly manufactured via structures. It is several smaller populations stacked together: multiple drill groups, multiple plating cycles, multiple innerlayer registrations, multiple aspect ratios. Each subpopulation needs its own confidence math, and the chain that was statistically meaningful for a single attribute turns out to be statistically meaningless for any of the subpopulations that actually drove the failure mode you care about.",
+    "translation": ""
+  },
+  {
+    "id": "p49_b001_r00",
+    "page": 49,
+    "block_id": "p49_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.832,
+      177.477
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Adding via structures to a chain raises the chain's total resistance proportionally. To keep the measurement in a sensible range, the test measurement current usually has to be reduced. Lower current means less measurement sensitivity. Less sensitivity means more noise. More noise means the threshold at which a real change becomes detectable rises. Past about 30 via structures in a chain, the practical detection threshold starts to climb faster than the statistical benefit of the additional sample. With a daisy chain larger than 30 via structures, there are more opportunities for failures, but you are detecting fewer of them.",
+    "translation": ""
+  },
+  {
+    "id": "p49_b002_r00",
+    "page": 49,
+    "block_id": "p49_b002",
+    "bbox": [
+      35.96,
+      184.448,
+      398.822,
+      243.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The structures-in-a-chain question, properly framed, is not \"How do I get better statistical confidence in my results?\" Rather, it is \"What is the smallest change I need to detect, and how many via structures can I include in the chain before that change becomes invisible?\"",
+    "translation": ""
+  },
+  {
+    "id": "p49_b003_r00",
+    "page": 49,
+    "block_id": "p49_b003",
+    "bbox": [
+      35.96,
+      250.929,
+      398.864,
+      415.437
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "For finished failures and legacy compliance, daisy chains continue to do their job. To detect the beginning of a via structure’s failure rather than the end of it, you need to measure one via structure at a time. Similarly, daisy chains are ineffective as a process control tool; correlating the mechanisms of a via structure failure to an aberrant process condition requires understanding when and how a via structure starts to fail. A single via test circuit, where changes in resistivity due to crack initiation and propagation or capture pad separation for example, can be more precisely and accurately measured with a single via structure than with a daisy chain. The next chapter is about how, and why it took the industry so long to make that practical.",
+    "translation": ""
+  },
+  {
+    "id": "p51_b001_r00",
+    "page": 51,
+    "block_id": "p51_b001",
+    "bbox": [
+      56.177,
+      73.481,
+      382.225,
+      124.651
+    ],
+    "style": "bold_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Chapter 8",
+    "translation": ""
+  },
+  {
+    "id": "p51_b001_r01",
+    "page": 51,
+    "block_id": "p51_b001",
+    "bbox": [
+      56.177,
+      73.481,
+      382.225,
+      124.651
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Single Via Structure Testing:",
+    "translation": ""
+  },
+  {
+    "id": "p51_b002_r00",
+    "page": 51,
+    "block_id": "p51_b002",
+    "bbox": [
+      63.014,
+      113.476,
+      368.989,
+      149.651
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Watching the Failure Begin",
+    "translation": ""
+  },
+  {
+    "id": "p51_b003_r00",
+    "page": 51,
+    "block_id": "p51_b003",
+    "bbox": [
+      36.0,
+      165.369,
+      398.857,
+      194.845
+    ],
+    "style": "normal_italic",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "If you want to observe a via structure fail from initiation, you must test one via. Everything else averages the failure process towards invisibility.",
+    "translation": ""
+  },
+  {
+    "id": "p51_b004_r00",
+    "page": 51,
+    "block_id": "p51_b004",
+    "bbox": [
+      36.0,
+      201.848,
+      398.871,
+      291.357
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "That sentence is a one-line summary of Chapter 7, and it is also the design premise for what comes next. The daisy chain shows you the end of the story. The single via structure shows you the beginning. And until quite recently, the beginning was not a story most laboratories were equipped to read, because the metrology required was just too hard.",
+    "translation": ""
+  },
+  {
+    "id": "p51_b005_r00",
+    "page": 51,
+    "block_id": "p51_b005",
+    "bbox": [
+      36.0,
+      296.672,
+      398.883,
+      450.837
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Why Single Via Testing Was Impractical for So Long",
+    "translation": ""
+  },
+  {
+    "id": "p51_b005_r01",
+    "page": 51,
+    "block_id": "p51_b005",
+    "bbox": [
+      36.0,
+      296.672,
+      398.883,
+      450.837
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Measuring the resistance of a single via structure during a thermal cycle is one of the more unforgiving measurements in PCB testing. The target resistance is typically 0.0005Ω to 0.001Ω. The change you are trying to detect—say, a 10% separation in a single via structure—is on the order of 0.0001Ω. To resolve that with confidence requires sub-100μΩ precision in a measurement environment where the test cabling is meters long, the chamber temperature is changing across a 200°C range, and every connector and switch contact in the path is contributing its own variable resistance to the total.",
+    "translation": ""
+  },
+  {
+    "id": "p51_b006_r00",
+    "page": 51,
+    "block_id": "p51_b006",
+    "bbox": [
+      36.0,
+      457.808,
+      398.88,
+      562.318
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Four-wire Kelvin techniques are the starting point. A Kelvin measurement isolates the test-lead resistance from the via resistance by using separate current-injection and voltage-sense paths. The HATS2 test system takes the Kelvin technique a step further by measuring the test leads in both directions, which catches and compensates for asymmetric lead degradation that would otherwise show up in the data as drift.",
+    "translation": ""
+  },
+  {
+    "id": "p51_b007_r00",
+    "page": 51,
+    "block_id": "p51_b007",
+    "bbox": [
+      36.0,
+      569.289,
+      398.869,
+      598.798
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Drift itself is the next problem. Measurement accuracy of meters and switching electronics drifts with temperature. Cable resistivity drifts with",
+    "translation": ""
+  },
+  {
+    "id": "p52_b001_r00",
+    "page": 52,
+    "block_id": "p52_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.829,
+      117.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "temperature. The whole measurement chain is sensitive to changes in ambient conditions in ways that are inconsequential at the daisy chain scale and disastrous at the single via scale. The HATS2 test system make all of this routine across a multi-day test using a climate-controlled area for meter, switching and relays.",
+    "translation": ""
+  },
+  {
+    "id": "p52_b002_r00",
+    "page": 52,
+    "block_id": "p52_b002",
+    "bbox": [
+      35.96,
+      124.448,
+      398.836,
+      198.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The HATS2 single via coupon includes reference circuits built into its surface—that are measured continuously alongside the via structure nets. Any drift that sneaks through to the reference circuits is, by definition, drift in the test and measurement system, and can be removed from the via structure measurement. The result is a single via reading",
+    "translation": ""
+  },
+  {
+    "id": "p52_b004_r00",
+    "page": 52,
+    "block_id": "p52_b004",
+    "bbox": [
+      101.81,
+      574.534,
+      332.435,
+      586.378
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Figure 8.1. An Eye Chart describing the difference between",
+    "translation": ""
+  },
+  {
+    "id": "p52_b005_r00",
+    "page": 52,
+    "block_id": "p52_b005",
+    "bbox": [
+      139.3,
+      585.534,
+      292.606,
+      597.378
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "single and bidirectional compensation.",
+    "translation": ""
+  },
+  {
+    "id": "p53_b001_r00",
+    "page": 53,
+    "block_id": "p53_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      218.856,
+      72.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "that is corrected for the system's own behavior in real time.",
+    "translation": ""
+  },
+  {
+    "id": "p53_b002_r00",
+    "page": 53,
+    "block_id": "p53_b002",
+    "bbox": [
+      35.96,
+      79.448,
+      392.503,
+      318.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "High test current is the third piece. To extract the precision required, the measurement system has to push significant current—on the order of 1A—through the via structure under test. That requires switching electronics that can handle the current without contact resistance dominating the path, which in turn requires mechanically wetted relays rather than the solidstate switches that are typically used in systems that test at 10mA current. This high current is only engaged for milliseconds to avoid resistive heating of the test circuit while providing accurate readings.",
+    "translation": ""
+  },
+  {
+    "id": "p53_b003_r00",
+    "page": 53,
+    "block_id": "p53_b003",
+    "bbox": [
+      35.96,
+      325.929,
+      398.832,
+      400.437
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "All of which adds up, as the engineering lead on the project once put it to me, to \"extremely difficult.\" It is not impossible, but it requires a coordinated set of design choices in the coupon, the cabling, the relays, the meter, and the climate control. Until those pieces converged, single via testing was a research-bench curiosity, not a production capability.",
+    "translation": ""
+  },
+  {
+    "id": "p53_b004_r00",
+    "page": 53,
+    "block_id": "p53_b004",
+    "bbox": [
+      35.96,
+      405.751,
+      398.837,
+      574.918
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "The Committee Work That Opened the Door",
+    "translation": ""
+  },
+  {
+    "id": "p53_b004_r01",
+    "page": 53,
+    "block_id": "p53_b004",
+    "bbox": [
+      35.96,
+      405.751,
+      398.837,
+      574.918
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Before any of the equipment described above existed, a working group within the German automotive industry—the ZVEI group, published a methodology for testing single via structures during dual-chamber thermal cycling. The automotive industry had a problem with via failures showing up in the field that their existing daisy chain qualification testing was not catching, and they needed a way to see the failures begin rather than just detecting them at the end. The ZVEI work was eventually codified at the European standards level as CENELEC EN 61189-3-719, \"Monitoring of single plated-through hole (PTH) resistance change during temperature cycling.\"",
+    "translation": ""
+  },
+  {
+    "id": "p53_b005_r00",
+    "page": 53,
+    "block_id": "p53_b005",
+    "bbox": [
+      35.96,
+      581.888,
+      398.825,
+      596.397
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "That European standard is the philosophical anchor of single via",
+    "translation": ""
+  },
+  {
+    "id": "p53_b006_r00",
+    "page": 53,
+    "block_id": "p53_b006",
+    "bbox": [
+      229.5,
+      38.694,
+      401.851,
+      301.64
+    ],
+    "style": "bold_roman",
+    "size": 29.0,
+    "color": 1202257,
+    "source": "This high current is only engaged for milliseconds to avoid resistive heating of the test circuit while providing accurate readings.",
+    "translation": ""
+  },
+  {
+    "id": "p54_b001_r00",
+    "page": 54,
+    "block_id": "p54_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.84,
+      147.477
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "testing in our industry. It established that the technique was real, that the math was sound, and that the failures it caught were failures the industry needed to be catching. What it did not establish was a way to do this work at production volumes; the original ZVEI implementation was understandably slow, low-throughput, and required dedicated dual-chamber equipment with custom wiring. But it was the proof of concept; the production tool came later.",
+    "translation": ""
+  },
+  {
+    "id": "p54_b002_r00",
+    "page": 54,
+    "block_id": "p54_b002",
+    "bbox": [
+      35.96,
+      152.792,
+      398.839,
+      291.957
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "The HATS2 Single Via Coupon",
+    "translation": ""
+  },
+  {
+    "id": "p54_b002_r01",
+    "page": 54,
+    "block_id": "p54_b002",
+    "bbox": [
+      35.96,
+      152.792,
+      398.839,
+      291.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The patented HATS2 single via coupon is a 7-net design. Each of those seven nets can be configured as a single via test net or as a daisy chain of via structures, at the designer's discretion. That choice is more important than it sounds. It allows a single coupon to carry both single via structure measurements (for seeing the beginning of failure) and short daisy chain measurements (for bridging to historical data and for compliance with legacy specifications) on the same physical sample, exposed to the same thermal history, in the same chamber load.",
+    "translation": ""
+  },
+  {
+    "id": "p54_b004_r00",
+    "page": 54,
+    "block_id": "p54_b004",
+    "bbox": [
+      141.393,
+      589.574,
+      204.879,
+      601.418
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Figure 8.2. HATS",
+    "translation": ""
+  },
+  {
+    "id": "p54_b005_r00",
+    "page": 54,
+    "block_id": "p54_b005",
+    "bbox": [
+      204.876,
+      589.574,
+      290.601,
+      601.418
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "2 single/daisy coupon.",
+    "translation": ""
+  },
+  {
+    "id": "p55_b001_r00",
+    "page": 55,
+    "block_id": "p55_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.85,
+      207.477
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "A common configuration is one or two daisy chain nets paired with five or six single via structure nets. The daisy chains satisfy the customer who wants results in the historical format. The single via structures provide the new information, the early-failure data that the daisy chain misses. Both types of information come out of the same test, with no additional equipment, no additional run time, and no additional coupon real estate beyond what the standard \"D\" coupon already occupies on a production panel. Each test net can be an entire via structure or part of one. This makes differentiation of failure mechanism much more granular allowing you to electrically determine failures down to the layer to layer level.",
+    "translation": ""
+  },
+  {
+    "id": "p55_b002_r00",
+    "page": 55,
+    "block_id": "p55_b002",
+    "bbox": [
+      35.96,
+      214.448,
+      398.842,
+      378.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Statistical sampling, finally, becomes meaningful. A HATS2 test system can run 36 single via coupons in a single chamber load, for a total of 252 nets. If those 252 nets are configured as 252 single via structures, you have a population sample reasonable enough to support meaningful statistical inference about the via structure population on the boards the coupons represent. A 1,000-cycle test on that population finishes in under a week. A comparable population sampled through daisy chains alone, even if the chains were sensitive enough to detect the same failures, would take significantly longer to run on legacy equipment that has longer test cycles or tests fewer coupons per chamber load, requiring multiple consecutive tests.",
+    "translation": ""
+  },
+  {
+    "id": "p55_b003_r00",
+    "page": 55,
+    "block_id": "p55_b003",
+    "bbox": [
+      35.96,
+      384.271,
+      398.833,
+      538.438
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "The Math Worth Carrying Around",
+    "translation": ""
+  },
+  {
+    "id": "p55_b003_r01",
+    "page": 55,
+    "block_id": "p55_b003",
+    "bbox": [
+      35.96,
+      384.271,
+      398.833,
+      538.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "A 50% separation in a single via structure produces a roughly 0.0005Ω change in a 0.001Ω single via structure test net. On a single via structure measurement with sub-100μΩ precision, that is a clearly visible 50% step in the data—the kind of change that triggers an investigation. The same 50% separation in single via structure of a 36-via daisy chain whose total resistance is around 0.1Ω (via structures and interconnecting circuits) produces a 0.0005Ω change in a 0.1Ω measurement, a 0.5% change that disappears into the noise floor of the chamber's own temperature variation.",
+    "translation": ""
+  },
+  {
+    "id": "p55_b004_r00",
+    "page": 55,
+    "block_id": "p55_b004",
+    "bbox": [
+      35.96,
+      545.409,
+      398.825,
+      589.918
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "That is not a difference in test rigor. It is a difference in what is physically possible to detect with the two net designs. The single via structure measurement makes the failure's initiation visible. The daisy chain",
+    "translation": ""
+  },
+  {
+    "id": "p56_b001_r00",
+    "page": 56,
+    "block_id": "p56_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.827,
+      87.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "measurement does not. Both nets are looking at the same single via structure failure on the same coupon at the same time but only one of them can detect it.",
+    "translation": ""
+  },
+  {
+    "id": "p56_b002_r00",
+    "page": 56,
+    "block_id": "p56_b002",
+    "bbox": [
+      35.96,
+      321.905,
+      398.847,
+      431.071
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "It Doesn't Need to Be One or the Other",
+    "translation": ""
+  },
+  {
+    "id": "p56_b002_r01",
+    "page": 56,
+    "block_id": "p56_b002",
+    "bbox": [
+      35.96,
+      321.905,
+      398.847,
+      431.071
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The choice the industry has been asked to make was framed as testing single vias versus daisy chains. With the HATS2 single via coupon's 7-net architecture, the choice changes character. It is no longer single via structure or daisy chain. It is single via structure and daisy chain, on the same coupon, at the designer's discretion, with the design decision made net-by-net based on what each net is supposed to tell you.",
+    "translation": ""
+  },
+  {
+    "id": "p56_b003_r00",
+    "page": 56,
+    "block_id": "p56_b003",
+    "bbox": [
+      35.96,
+      438.042,
+      398.836,
+      557.551
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "That is the conceptual frame I would like every PCB engineer reading this book to leave with. Pick what each net should tell you, then design the net to actually tell you that. Use the daisy chain when you need fully failed via detection or compliance to a historical specification. Use the single via structure net when you need to know when a via structure started to fail, what part of the via structure failed, what triggered it, the shape of the failure curve and how long it took the structure to die. Use both when you need both, which is most of the time.",
+    "translation": ""
+  },
+  {
+    "id": "p56_b004_r00",
+    "page": 56,
+    "block_id": "p56_b004",
+    "bbox": [
+      35.96,
+      564.522,
+      274.462,
+      579.031
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The closing chapter pulls the threads together.",
+    "translation": ""
+  },
+  {
+    "id": "p56_b005_r00",
+    "page": 56,
+    "block_id": "p56_b005",
+    "bbox": [
+      80.34,
+      303.039,
+      351.591,
+      314.883
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Figure 8.3. How a 50% separation in 1 via structure looks electrically.",
+    "translation": ""
+  },
+  {
+    "id": "p59_b001_r00",
+    "page": 59,
+    "block_id": "p59_b001",
+    "bbox": [
+      36.0,
+      173.288,
+      398.873,
+      262.797
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "We have covered a fair amount of territory in eight chapters, and most of it amounts to one observation made several different ways: The methods used to assess the reliability of via structures have remained largely unchanged for 50 years, but the via structures themselves have changed significantly in those 50 years. The technology moved. The test methods didn't. We are, finally, watching the test methods catch up.",
+    "translation": ""
+  },
+  {
+    "id": "p59_b002_r00",
+    "page": 59,
+    "block_id": "p59_b002",
+    "bbox": [
+      36.0,
+      269.768,
+      398.884,
+      509.277
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The threads tie together about like this. The three R's—Reflow Process Survivability, Reliability, and Robustness—are different tests answering different questions and confusing them costs time and money. Survivability has to come first, because the assembly process is the largest single thermal stress event a via structure ever sees, and any reliability or robustness data on a board that hasn't been through the assembly simulation is data on a board that does not exist. The microsection earned its keep on construction and forensics and will continue to earn it there, but it is no longer the right tool for assessing the reliability or robustness of structures it can barely resolve. Performancebased assessment, with electrical monitoring during the actual stress events, catches failures the room-temperature-microsection workflow cannot—including the self-healing failures that keep showing up in field returns. Daisy chains tell you the end of the failure story. Single via structures tell you the beginning. The test you specify should match the failure mechanism you fear.",
+    "translation": ""
+  },
+  {
+    "id": "p59_b003_r00",
+    "page": 59,
+    "block_id": "p59_b003",
+    "bbox": [
+      36.0,
+      516.248,
+      398.871,
+      605.758
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "None of that is news to the people who have been working on it for the last decade. What is news is that the equipment, the coupon designs, the test methods, and the industry documentation—ZVEI's codified standard, industry adoption of the technique, and a growing body of IPC committee work—have matured to the point where performancebased via reliability and robustness assessment is a routine production",
+    "translation": ""
+  },
+  {
+    "id": "p59_b004_r00",
+    "page": 59,
+    "block_id": "p59_b004",
+    "bbox": [
+      53.903,
+      73.481,
+      390.897,
+      124.651
+    ],
+    "style": "bold_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Conclusion",
+    "translation": ""
+  },
+  {
+    "id": "p59_b004_r01",
+    "page": 59,
+    "block_id": "p59_b004",
+    "bbox": [
+      53.903,
+      73.481,
+      390.897,
+      124.651
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Solutions: A Short Challenge",
+    "translation": ""
+  },
+  {
+    "id": "p59_b005_r00",
+    "page": 59,
+    "block_id": "p59_b005",
+    "bbox": [
+      139.714,
+      113.476,
+      292.288,
+      149.651
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "to the Reader",
+    "translation": ""
+  },
+  {
+    "id": "p60_b001_r00",
+    "page": 60,
+    "block_id": "p60_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.832,
+      102.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "capability rather than a research project. That took a long time. What we have now is a genuine toolkit: multiple approaches, multiple coupon formats, and validated methodologies—and the ability to match the right one to the question being asked.",
+    "translation": ""
+  },
+  {
+    "id": "p60_b002_r00",
+    "page": 60,
+    "block_id": "p60_b002",
+    "bbox": [
+      35.96,
+      107.791,
+      398.83,
+      231.957
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Why the Change Is Slow",
+    "translation": ""
+  },
+  {
+    "id": "p60_b002_r01",
+    "page": 60,
+    "block_id": "p60_b002",
+    "bbox": [
+      35.96,
+      107.791,
+      398.83,
+      231.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Industry change in our world is slow for a specific reason: most of us learned how to do this work before the failure modes that drive today's via structures even existed. The microsection-and-thermal-stress workflow was correct for the structures it was developed against. The daisy chain coupon was correct for the questions it was asked. The dualchamber thermal shock methodology was state of the art for 50 years. None of that history is wrong. It is just no longer sufficient.",
+    "translation": ""
+  },
+  {
+    "id": "p60_b003_r00",
+    "page": 60,
+    "block_id": "p60_b003",
+    "bbox": [
+      35.96,
+      238.929,
+      398.828,
+      358.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "When you have done something the same way for half a career, changing the way you do it requires a reason—and the reasons usually arrive in the form of a customer requirement, a field-return investigation that points back to a missed failure mode, or a specification update from an OEM/CEM whose patience has run out. That is how change has happened in this industry for as long as I have been in it. Standards and test methods are almost always written in response to failures that have already happened. The forward-looking work is rare.",
+    "translation": ""
+  },
+  {
+    "id": "p60_b004_r00",
+    "page": 60,
+    "block_id": "p60_b004",
+    "bbox": [
+      35.96,
+      365.409,
+      398.851,
+      499.917
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "What I see now, more often than I used to, is fabricators who have decided not to wait for the customer to push. They are putting performance-based assessment equipment in their own facilities because they have done the math on field-return cost and concluded that catching a failure in qualification is dramatically cheaper than catching it after assembly, and orders of magnitude cheaper than catching it after delivery. Those fabricators are the ones who will set the pace for the next decade. The rest of the industry will follow them, eventually, because their customers will make them.",
+    "translation": ""
+  },
+  {
+    "id": "p60_b005_r00",
+    "page": 60,
+    "block_id": "p60_b005",
+    "bbox": [
+      35.96,
+      505.232,
+      398.832,
+      599.397
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "A Challenge to the Reader",
+    "translation": ""
+  },
+  {
+    "id": "p60_b005_r01",
+    "page": 60,
+    "block_id": "p60_b005",
+    "bbox": [
+      35.96,
+      505.232,
+      398.832,
+      599.397
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "If you are responsible for via structure reliability in your organization, you have more leverage than you may think. The tests you specify shape the data your supply chain produces, and the data your supply chain produces shapes the decisions your design team makes downstream. Specifying performance-based testing where it is appropriate,",
+    "translation": ""
+  },
+  {
+    "id": "p61_b001_r00",
+    "page": 61,
+    "block_id": "p61_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.825,
+      102.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "asking for single via data on the structures that need it, requiring electrical monitoring during reflow simulation rather than only before and after—these are not radical demands. They are catching the test methodology up to the structure being tested.",
+    "translation": ""
+  },
+  {
+    "id": "p61_b002_r00",
+    "page": 61,
+    "block_id": "p61_b002",
+    "bbox": [
+      35.96,
+      109.448,
+      398.85,
+      228.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "If you are involved in standards work, you have more leverage still. The methods that govern via structure reliability and robustness testing are written and maintained by people, and the people who show up to the meetings are the people who get to write the next revision. I have spent a long (and sometimes painful) career in those rooms, and I can tell you that the rooms benefit from every additional voice that arrives with field experience and a willingness to engage. The industry is short on those voices, not long on them.",
+    "translation": ""
+  },
+  {
+    "id": "p61_b003_r00",
+    "page": 61,
+    "block_id": "p61_b003",
+    "bbox": [
+      35.96,
+      235.929,
+      398.833,
+      370.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "If you are a fabricator looking at this information for the first time, I encourage you to start by running one comparison. Pick a board your customers have asked questions about. Test it with the legacy survivability-and-reliability workflow you currently use. Test it again with performance-based assessment that includes electrical monitoring during reflow simulation and at least some single via data. Compare what the two tests catch. The conversation that follows that comparison tends to be a productive one, and it tends to lead in the direction the rest of the industry is moving.",
+    "translation": ""
+  },
+  {
+    "id": "p61_b004_r00",
+    "page": 61,
+    "block_id": "p61_b004",
+    "bbox": [
+      35.96,
+      377.409,
+      398.852,
+      436.917
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The technology is here. The test methods are here. The standards are catching up. What is needed now is the part of the work that is always slowest in our industry—adoption—and that part of the work happens one engineer, one fabricator, one OEM/CEM at a time.",
+    "translation": ""
+  },
+  {
+    "id": "p61_b005_r00",
+    "page": 61,
+    "block_id": "p61_b005",
+    "bbox": [
+      35.96,
+      443.888,
+      174.373,
+      458.397
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "You can make a difference.",
+    "translation": ""
+  },
+  {
+    "id": "p63_b001_r00",
+    "page": 63,
+    "block_id": "p63_b001",
+    "bbox": [
+      51.575,
+      174.905,
+      386.75,
+      211.08
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "About Reliability Assessment",
+    "translation": ""
+  },
+  {
+    "id": "p63_b002_r00",
+    "page": 63,
+    "block_id": "p63_b002",
+    "bbox": [
+      139.824,
+      199.905,
+      292.099,
+      236.08
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Solutions Inc.",
+    "translation": ""
+  },
+  {
+    "id": "p63_b003_r00",
+    "page": 63,
+    "block_id": "p63_b003",
+    "bbox": [
+      40.34,
+      258.768,
+      394.54,
+      543.278
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Reliability Assessment Solutions (RAS) is a specialized electronics reliability company focused on helping manufacturers evaluate the robustness and long-term performance of electronic products and systems. Founded by industry expert Robert (Bob) Neves, the company combines consulting, test equipment manufacturing, and intellectual property development to support reliability engineering and failure prevention in the electronics industry. RAS is best known for its HATS2 test system, designed to identify circuit interconnection and isolation failures through advanced thermal and electrical bias testing methods. The company provides tools and methodologies used to assess product durability, reliability, and failure mechanisms in printed circuit boards and electronic assemblies. Drawing on decades of industry leadership and technical expertise, RAS supports engineers and manufacturers in improving product quality, reducing field failures, and enhancing overall system performance. Its work emphasizes practical reliability testing techniques that help companies develop more robust and dependable electronic products. For more information about Reliability Assessment Solutions Inc. visit",
+    "translation": ""
+  },
+  {
+    "id": "p63_b003_r01",
+    "page": 63,
+    "block_id": "p63_b003",
+    "bbox": [
+      40.34,
+      258.768,
+      394.54,
+      543.278
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 1990302,
+    "source": "Reliability-Assessment.com.",
+    "translation": ""
+  },
+  {
+    "id": "p63_b004_r00",
+    "page": 63,
+    "block_id": "p63_b004",
+    "bbox": [
+      40.34,
+      550.248,
+      394.527,
+      594.758
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "For more on the HATS2 test system itself—including coupon designs, test profiles, and licensing for the patented HATS2 single via coupon—",
+    "translation": ""
+  },
+  {
+    "id": "p63_b004_r01",
+    "page": 63,
+    "block_id": "p63_b004",
+    "bbox": [
+      40.34,
+      550.248,
+      394.527,
+      594.758
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 1990302,
+    "source": "visit HATS-Tester.com.",
+    "translation": ""
+  }
+]

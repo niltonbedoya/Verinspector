@@ -1,0 +1,189 @@
+{
+  "toc": [
+    [
+      1,
+      "Guía del ensamblador de circuitos impresos sobre estructuras de vía: supervivencia al proceso de refusión, fiabilidad y robustez",
+      1,
+      {
+        "kind": 1,
+        "xref": 1270,
+        "page": 0,
+        "to": [-283.0, 0.0],
+        "zoom": 0.0
+      }
+    ],
+    [
+      1,
+      "Revisores técnicos",
+      4,
+      {
+        "kind": 1,
+        "xref": 1291,
+        "page": 3,
+        "to": [-66.0, 0.0],
+        "zoom": 0.0
+      }
+    ],
+    [
+      1,
+      "Conozca al autor",
+      5,
+      {
+        "kind": 1,
+        "xref": 1289,
+        "page": 4,
+        "to": [-500.0, 0.0],
+        "zoom": 0.0
+      }
+    ],
+    [
+      1,
+      "Índice",
+      7,
+      {
+        "kind": 1,
+        "xref": 1287,
+        "page": 6,
+        "to": [-500.0, 0.0],
+        "zoom": 0.0
+      }
+    ],
+    [
+      1,
+      "1: Las tres R (en inglés): supervivencia al proceso de refusión, fiabilidad y robustez",
+      9,
+      {
+        "kind": 1,
+        "xref": 1285,
+        "page": 8,
+        "to": [-500.0, 0.0],
+        "zoom": 0.0
+      }
+    ],
+    [
+      1,
+      "2: Qué significa «alta fiabilidad» cuando se habla de estructuras de vía",
+      15,
+      {
+        "kind": 1,
+        "xref": 1283,
+        "page": 14,
+        "to": [-500.0, 0.0],
+        "zoom": 0.0
+      }
+    ],
+    [
+      1,
+      "3: Ensayos de robustez: más rápidos que la vida real y, a veces, engañosos",
+      21,
+      {
+        "kind": 1,
+        "xref": 1281,
+        "page": 20,
+        "to": [-500.0, 0.0],
+        "zoom": 0.0
+      }
+    ],
+    [
+      1,
+      "4: Supervivencia al proceso de refusión: el ensayo que debe realizarse primero",
+      27,
+      {
+        "kind": 1,
+        "xref": 1279,
+        "page": 26,
+        "to": [-500.0, 0.0],
+        "zoom": 0.0
+      }
+    ],
+    [
+      1,
+      "5: La microsección: sigue siendo útil, pero ya no es la herramienta de fiabilidad que fue",
+      33,
+      {
+        "kind": 1,
+        "xref": 1277,
+        "page": 32,
+        "to": [-500.0, 0.0],
+        "zoom": 0.0
+      }
+    ],
+    [
+      1,
+      "6: Evaluación basada en el rendimiento: el sistema de ensayo HATS²",
+      39,
+      {
+        "kind": 1,
+        "xref": 1275,
+        "page": 38,
+        "to": [-500.0, 0.0],
+        "zoom": 0.0
+      }
+    ],
+    [
+      1,
+      "7: Cadenas en margarita: qué detectan y qué pasan por alto",
+      45,
+      {
+        "kind": 1,
+        "xref": 1273,
+        "page": 44,
+        "to": [-500.0, 0.0],
+        "zoom": 0.0
+      }
+    ],
+    [
+      1,
+      "8: Ensayo de una estructura de vía individual: observar cómo comienza el fallo",
+      51,
+      {
+        "kind": 1,
+        "xref": 1271,
+        "page": 50,
+        "to": [-500.0, 0.0],
+        "zoom": 0.0
+      }
+    ],
+    [
+      1,
+      "Conclusión: soluciones. Un breve reto para el lector",
+      59,
+      {
+        "kind": 1,
+        "xref": 1300,
+        "page": 58,
+        "to": [-500.0, 0.0],
+        "zoom": 0.0
+      }
+    ],
+    [
+      1,
+      "Acerca de Reliability Assessment Solutions Inc.",
+      63,
+      {
+        "kind": 1,
+        "xref": 1298,
+        "page": 62,
+        "to": [-500.0, 0.0],
+        "zoom": 0.0
+      }
+    ],
+    [
+      1,
+      "Anuncio: tres ensayos de estructuras de vía, un solo sistema de ensayo",
+      64,
+      {
+        "kind": 1,
+        "xref": 1296,
+        "page": 63,
+        "to": [-66.0, 0.0],
+        "zoom": 0.0
+      }
+    ]
+  ],
+  "metadata_es": {
+    "title": "Guía del ensamblador de circuitos impresos sobre estructuras de vía: supervivencia al proceso de refusión, fiabilidad y robustez",
+    "subject": "Una hoja de ruta para evaluar las estructuras de vía actuales, cada vez más complejas, con mayor exactitud y confianza.",
+    "keywords": "Estructuras de vía; proceso de refusión; supervivencia; fiabilidad; robustez; retos; industria electrónica; PCB; Bob Neves; estrategia de ensayo; validación; límites de la microsección; ensayos con cadenas en margarita; evaluación basada en el rendimiento; metodologías de ensayo; monitorización eléctrica en tiempo real; sistema de ensayo HATS²"
+  }
+}

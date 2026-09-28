@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "coordinate_system": "pixel coordinates, origin at top-left, rectangles are [x0, y0, x1, y1]",
+  "images": [
+    {
+      "page": 12,
+      "path": "D:\\ABAIFolder\\Verinspector\\tmp\\pdfs\\tpcag2vs\\target_images\\p12_img01_xref58.png",
+      "width": 750,
+      "height": 435,
+      "zones": [
+        {"id": "p12_title", "source_text": "The Three R’s of Via Structure Testing", "rectangle": [160, 13, 613, 39], "text_es": "Las tres erres de los ensayos de estructuras de vía", "font_size_px": 21, "bold": true, "italic": false, "color": "#154B55", "align": "center"},
+        {"id": "p12_left_header", "source_text": "Reflow Process Survivability", "rectangle": [45, 67, 220, 109], "text_es": "Supervivencia al proceso de refusión", "font_size_px": 19, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_middle_header", "source_text": "Reliability", "rectangle": [322, 78, 428, 102], "text_es": "Fiabilidad", "font_size_px": 21, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_right_header", "source_text": "Robustness", "rectangle": [564, 78, 687, 102], "text_es": "Robustez", "font_size_px": 21, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_left_subheader", "source_text": "The Assembly Line Test", "rectangle": [53, 127, 213, 173], "text_es": "El ensayo de la línea de montaje", "font_size_px": 18, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_middle_subheader", "source_text": "The Field Life Test", "rectangle": [326, 127, 427, 173], "text_es": "El ensayo de vida en servicio", "font_size_px": 18, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_right_subheader", "source_text": "The Ranking Test", "rectangle": [568, 127, 683, 173], "text_es": "El ensayo de clasificación", "font_size_px": 17, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_left_asks", "source_text": "Asks:", "rectangle": [98, 190, 149, 211], "text_es": "Pregunta:", "font_size_px": 15, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_middle_asks", "source_text": "Asks:", "rectangle": [349, 190, 399, 211], "text_es": "Pregunta:", "font_size_px": 15, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_right_asks", "source_text": "Asks:", "rectangle": [603, 190, 655, 211], "text_es": "Pregunta:", "font_size_px": 15, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_left_question", "source_text": "Will the via structure survive being soldered?", "rectangle": [36, 222, 216, 259], "text_es": "¿Sobrevivirá la estructura de vía a la soldadura?", "font_size_px": 13, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_middle_question", "source_text": "How long will the via structure live in service?", "rectangle": [301, 221, 472, 259], "text_es": "¿Cuánto durará la estructura de vía en servicio?", "font_size_px": 13, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_right_question", "source_text": "Which option lives longest? Fastest?", "rectangle": [555, 221, 704, 259], "text_es": "¿Qué opción dura más? ¿Cómo saberlo antes?", "font_size_px": 13, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_left_test", "source_text": "Test:", "rectangle": [103, 274, 147, 294], "text_es": "Ensayo:", "font_size_px": 15, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_middle_test", "source_text": "Test:", "rectangle": [354, 274, 399, 294], "text_es": "Ensayo:", "font_size_px": 15, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_right_test", "source_text": "Test:", "rectangle": [610, 274, 655, 294], "text_es": "Ensayo:", "font_size_px": 15, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_left_method", "source_text": "6x reflow simulation per IPC-TM-650 2.6.27", "rectangle": [35, 301, 221, 338], "text_es": "6x simulación de refusión según IPC-TM-650 2.6.27", "font_size_px": 13, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_middle_method", "source_text": "Thermal shock cycling per IPC-TM-650 2.6.7.2", "rectangle": [288, 301, 484, 338], "text_es": "Ciclado de choque térmico según IPC-TM-650 2.6.7.2", "font_size_px": 13, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_right_method", "source_text": "Acceleration beyond field physics", "rectangle": [550, 301, 706, 338], "text_es": "Aceleración más allá de la física en servicio", "font_size_px": 13, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_middle_condition", "source_text": "Below Tg, restraint applied", "rectangle": [285, 349, 478, 372], "text_es": "Por debajo de Tg, con restricción", "font_size_px": 13, "bold": false, "italic": true, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_right_condition", "source_text": "Above Tg, repeated reflow", "rectangle": [539, 349, 717, 372], "text_es": "Por encima de Tg, refusión repetida", "font_size_px": 13, "bold": false, "italic": true, "color": "#FFFFFF", "align": "center"},
+        {"id": "p12_footer", "source_text": "Different questions. Different tests. Different vocabularies. Confusing them costs budget and field returns.", "rectangle": [5, 400, 746, 427], "text_es": "Preguntas distintas. Ensayos distintos. Vocabularios distintos. Confundirlos cuesta presupuesto y devoluciones de campo.", "font_size_px": 13, "bold": false, "italic": true, "color": "#161616", "align": "center"}
+      ]
+    },
+    {
+      "page": 16,
+      "path": "D:\\ABAIFolder\\Verinspector\\tmp\\pdfs\\tpcag2vs\\target_images\\p16_img01_xref70.jpeg",
+      "width": 750,
+      "height": 375,
+      "zones": [
+        {"id": "p16_title", "source_text": "Thermal Shock/Cycling Resistance Results showing 5% Failures Starting at ~260 Cycles", "rectangle": [144, 2, 607, 55], "text_es": "Resultados de resistencia del choque/ciclado térmico\ncon fallos del 5% a partir de ~260 ciclos", "font_size_px": 20, "bold": true, "italic": false, "color": "#111111", "align": "center"},
+        {"id": "p16_y_axis", "source_text": "Resistance Change (%)", "rectangle": [3, 134, 26, 294], "text_es": "Variación de resistencia (%)", "font_size_px": 14, "bold": true, "italic": false, "color": "#111111", "align": "center", "rotation": -90},
+        {"id": "p16_failure", "source_text": "Failure %", "rectangle": [62, 158, 121, 179], "text_es": "Fallo %", "font_size_px": 12, "bold": false, "italic": false, "color": "#FF0000", "align": "left"},
+        {"id": "p16_x_axis", "source_text": "Cycle Number", "rectangle": [324, 347, 427, 372], "text_es": "Número de ciclos", "font_size_px": 14, "bold": true, "italic": false, "color": "#111111", "align": "center"}
+      ]
+    },
+    {
+      "page": 28,
+      "path": "D:\\ABAIFolder\\Verinspector\\tmp\\pdfs\\tpcag2vs\\target_images\\p28_img01_xref104.png",
+      "width": 750,
+      "height": 359,
+      "zones": [
+        {"id": "p28_title", "source_text": "6x Cycle Reflow Simulation Resistance Results Showing 5% Self Repairing Failures Starting at Cycle 5 & 6", "rectangle": [148, 3, 651, 56], "text_es": "Resultados de resistencia de la simulación de refusión de 6x ciclos\nFallos con autorreconexión del 5% a partir de los ciclos 5 y 6", "font_size_px": 18, "bold": true, "italic": false, "color": "#111111", "align": "center"},
+        {"id": "p28_y_axis", "source_text": "Resistance Change (%)", "rectangle": [4, 142, 27, 296], "text_es": "Variación de resistencia (%)", "font_size_px": 14, "bold": true, "italic": false, "color": "#111111", "align": "center", "rotation": -90},
+        {"id": "p28_failure", "source_text": "Failure %", "rectangle": [63, 109, 126, 129], "text_es": "Fallo %", "font_size_px": 12, "bold": false, "italic": false, "color": "#FF0000", "align": "left"},
+        {"id": "p28_x_axis", "source_text": "Time (seconds)", "rectangle": [319, 318, 436, 347], "text_es": "Tiempo (segundos)", "font_size_px": 14, "bold": true, "italic": false, "color": "#111111", "align": "center"}
+      ]
+    },
+    {
+      "page": 31,
+      "path": "D:\\ABAIFolder\\Verinspector\\tmp\\pdfs\\tpcag2vs\\target_images\\p31_img01_xref112.jpeg",
+      "width": 763,
+      "height": 461,
+      "zones": [
+        {"id": "p31a_title", "source_text": "The 6+100 Protocol", "rectangle": [52, 7, 333, 41], "text_es": "El protocolo 6+100", "font_size_px": 26, "bold": true, "italic": false, "color": "#174B55", "align": "left"},
+        {"id": "p31a_subtitle", "source_text": "Component attachment process survivability, then accelerated reliability—up to 72 coupons, in less than 24 hours in a HATS²™ Test System.", "rectangle": [53, 43, 707, 81], "text_es": "Supervivencia al proceso de montaje de componentes, seguida de fiabilidad acelerada —hasta 72 cupones—,\nen menos de 24 horas en un sistema de ensayo HATS²™.", "font_size_px": 11, "bold": false, "italic": false, "color": "#525252", "align": "left"},
+        {"id": "p31a_phase1", "source_text": "Phase 1 · Survivability", "rectangle": [56, 101, 266, 125], "text_es": "Fase 1 · Supervivencia", "font_size_px": 16, "bold": true, "italic": false, "color": "#174B55", "align": "center"},
+        {"id": "p31a_phase1_method", "source_text": "6x convection reflow simulation cycles per IPC-TM-650 2.6.27", "rectangle": [64, 126, 259, 150], "text_es": "6x ciclos de simulación de refusión por convección\nsegún IPC-TM-650 2.6.27", "font_size_px": 9, "bold": false, "italic": false, "color": "#222222", "align": "center"},
+        {"id": "p31a_phase2", "source_text": "Phase 2 · Reliability", "rectangle": [477, 101, 668, 125], "text_es": "Fase 2 · Fiabilidad", "font_size_px": 16, "bold": true, "italic": false, "color": "#174B55", "align": "center"},
+        {"id": "p31a_phase2_method", "source_text": "100x thermal shock cycles per IPC-TM-650 2.6.7.2, ≥ 10°C below Tg", "rectangle": [396, 126, 760, 150], "text_es": "100x ciclos de choque térmico según IPC-TM-650 2.6.7.2, ≥ 10°C por debajo de Tg", "font_size_px": 8, "bold": false, "italic": false, "color": "#222222", "align": "center"},
+        {"id": "p31a_peak", "source_text": "245°C peak", "rectangle": [39, 150, 113, 169], "text_es": "pico de 245°C", "font_size_px": 10, "bold": true, "italic": false, "color": "#C2542D", "align": "left"},
+        {"id": "p31a_left_note", "source_text": "~1 hour · in-situ resistance monitored throughout", "rectangle": [38, 336, 278, 357], "text_es": "~1 hora · resistencia monitorizada in situ durante todo el proceso", "font_size_px": 8, "bold": false, "italic": false, "color": "#4F4F4F", "align": "center"},
+        {"id": "p31a_right_note", "source_text": "100 thermal cycles · ~20 hours · in-situ resistance measured at temperature extremes", "rectangle": [396, 336, 760, 357], "text_es": "100 ciclos térmicos · ~20 horas · resistencia in situ medida en los extremos de temperatura", "font_size_px": 7, "bold": false, "italic": false, "color": "#4F4F4F", "align": "center"},
+        {"id": "p31a_bar_left", "source_text": "Survivability (6 cycles)", "rectangle": [57, 389, 242, 413], "text_es": "Supervivencia (6 ciclos)", "font_size_px": 11, "bold": true, "italic": false, "color": "#174B55", "align": "center"},
+        {"id": "p31a_bar_right", "source_text": "Reliability (100 cycles)", "rectangle": [427, 389, 614, 413], "text_es": "Fiabilidad (100 ciclos)", "font_size_px": 11, "bold": true, "italic": false, "color": "#174B55", "align": "center"},
+        {"id": "p31a_total", "source_text": "Total elapsed time: < 24 hours", "rectangle": [278, 431, 506, 456], "text_es": "Tiempo total transcurrido: < 24 horas", "font_size_px": 14, "bold": true, "italic": false, "color": "#087A78", "align": "center"}
+      ]
+    },
+    {
+      "page": 31,
+      "path": "D:\\ABAIFolder\\Verinspector\\tmp\\pdfs\\tpcag2vs\\target_images\\p31_img02_xref114.jpeg",
+      "width": 753,
+      "height": 360,
+      "zones": [
+        {"id": "p31b_reflow", "source_text": "REFLOW SIMULATION", "rectangle": [225, 6, 544, 56], "text_es": "SIMULACIÓN DE REFUSIÓN", "font_size_px": 22, "bold": true, "italic": false, "color": "#111111", "align": "center"},
+        {"id": "p31b_left_fork", "source_text": "LEFT FORK", "rectangle": [142, 184, 205, 208], "text_es": "DESVÍO IZQ.", "font_size_px": 8, "bold": true, "italic": false, "color": "#111111", "align": "center"},
+        {"id": "p31b_reliability", "source_text": "RELIABILITY", "rectangle": [277, 178, 390, 221], "text_es": "FIABILIDAD", "font_size_px": 17, "bold": true, "italic": false, "color": "#111111", "align": "center"},
+        {"id": "p31b_robustness", "source_text": "ROBUSTNESS", "rectangle": [597, 172, 732, 217], "text_es": "ROBUSTEZ", "font_size_px": 18, "bold": true, "italic": false, "color": "#111111", "align": "center"}
+      ]
+    },
+    {
+      "page": 34,
+      "path": "D:\\ABAIFolder\\Verinspector\\tmp\\pdfs\\tpcag2vs\\target_images\\p34_img01_xref1372.png",
+      "width": 751,
+      "height": 423,
+      "zones": [
+        {"id": "p34_title", "source_text": "What the Microsection Sees—and What It Misses", "rectangle": [51, 4, 700, 37], "text_es": "Lo que ve la microsección y lo que pasa por alto", "font_size_px": 24, "bold": true, "italic": false, "color": "#1B505A", "align": "center"},
+        {"id": "p34_subtitle", "source_text": "A reliability sample of six points across three structures, in a population of 20,000+ via structures on a panel.", "rectangle": [17, 42, 734, 63], "text_es": "Muestra de fiabilidad de seis puntos en tres estructuras, dentro de una población de 20,000+ estructuras de vía en un panel.", "font_size_px": 11, "bold": false, "italic": false, "color": "#5A5A5A", "align": "center"},
+        {"id": "p34_left_heading", "source_text": "The via structure", "rectangle": [70, 77, 241, 100], "text_es": "La estructura de vía", "font_size_px": 15, "bold": true, "italic": false, "color": "#1B505A", "align": "center"},
+        {"id": "p34_middle_heading", "source_text": "The microsection sample", "rectangle": [277, 77, 497, 100], "text_es": "La muestra de microsección", "font_size_px": 14, "bold": true, "italic": false, "color": "#1B505A", "align": "center"},
+        {"id": "p34_right_heading", "source_text": "The actual population", "rectangle": [540, 77, 722, 100], "text_es": "La población real", "font_size_px": 15, "bold": true, "italic": false, "color": "#1B505A", "align": "center"},
+        {"id": "p34_left_sub", "source_text": "360° barrel—a full cylinder of plated copper", "rectangle": [75, 100, 237, 132], "text_es": "Pared metalizada de 360°: un cilindro completo de cobre metalizado", "font_size_px": 9, "bold": false, "italic": false, "color": "#5A5A5A", "align": "center"},
+        {"id": "p34_middle_sub", "source_text": "Three via structures examined per coupon", "rectangle": [299, 100, 474, 132], "text_es": "Tres estructuras de vía examinadas por cupón", "font_size_px": 10, "bold": false, "italic": false, "color": "#5A5A5A", "align": "center"},
+        {"id": "p34_right_sub", "source_text": "A modern PCB panel", "rectangle": [564, 100, 712, 124], "text_es": "Un panel de PCB moderno", "font_size_px": 10, "bold": false, "italic": false, "color": "#5A5A5A", "align": "center"},
+        {"id": "p34_slice1", "source_text": "slice 1", "rectangle": [84, 208, 124, 223], "text_es": "corte 1", "font_size_px": 8, "bold": true, "italic": false, "color": "#8D1933", "align": "center"},
+        {"id": "p34_slice2", "source_text": "slice 2", "rectangle": [200, 208, 240, 223], "text_es": "corte 2", "font_size_px": 8, "bold": true, "italic": false, "color": "#8D1933", "align": "center"},
+        {"id": "p34_total_points", "source_text": "total points evaluated across the entire population", "rectangle": [300, 291, 474, 329], "text_es": "puntos totales evaluados en toda la población", "font_size_px": 10, "bold": false, "italic": false, "color": "#5A5A5A", "align": "center"},
+        {"id": "p34_contact_points", "source_text": "2 points of contact around 360°", "rectangle": [58, 336, 251, 357], "text_es": "2 puntos de contacto alrededor de 360°", "font_size_px": 10, "bold": false, "italic": false, "color": "#5A5A5A", "align": "center"},
+        {"id": "p34_unobserved", "source_text": "99.4% of the barrel unobserved", "rectangle": [49, 357, 252, 378], "text_es": "99.4% de la pared metalizada sin observar", "font_size_px": 10, "bold": true, "italic": false, "color": "#C92D45", "align": "center"},
+        {"id": "p34_panel_count", "source_text": "via structures on a single panel", "rectangle": [526, 336, 732, 357], "text_es": "estructuras de vía en un solo panel", "font_size_px": 10, "bold": false, "italic": false, "color": "#5A5A5A", "align": "center"},
+        {"id": "p34_sample_rate", "source_text": "Sample rate ≈ 0.015%", "rectangle": [558, 357, 715, 378], "text_es": "Tasa de muestreo ≈ 0.015%", "font_size_px": 10, "bold": true, "italic": false, "color": "#C92D45", "align": "center"},
+        {"id": "p34_conclusion", "source_text": "That is not a sample size. It is a rounding error.", "rectangle": [152, 386, 612, 417], "text_es": "Esto no es un tamaño de muestra. Es un error de redondeo.", "font_size_px": 17, "bold": true, "italic": false, "color": "#1B505A", "align": "center"}
+      ]
+    },
+    {
+      "page": 36,
+      "path": "D:\\ABAIFolder\\Verinspector\\tmp\\pdfs\\tpcag2vs\\target_images\\p36_img01_xref130.jpeg",
+      "width": 743,
+      "height": 545,
+      "zones": [
+        {"id": "p36_title", "source_text": "Z-axis CTE — Copper vs. FR-4 Substrate", "rectangle": [72, 4, 676, 40], "text_es": "CTE del eje Z: cobre frente a sustrato FR-4", "font_size_px": 27, "bold": true, "italic": false, "color": "#1B505A", "align": "center"},
+        {"id": "p36_subtitle1", "source_text": "Copper expands ~17 ppm/°C in every direction.", "rectangle": [150, 44, 598, 71], "text_es": "El cobre se expande ~17 ppm/°C en todas las direcciones.", "font_size_px": 17, "bold": false, "italic": false, "color": "#555555", "align": "center"},
+        {"id": "p36_subtitle2", "source_text": "The substrate's Z-axis expansion outruns it—and runs away above Tg.", "rectangle": [43, 72, 706, 101], "text_es": "La expansión del sustrato en el eje Z lo supera y se dispara por encima de Tg.", "font_size_px": 16, "bold": false, "italic": false, "color": "#555555", "align": "center"},
+        {"id": "p36_baseline", "source_text": "copper baseline (17)", "rectangle": [160, 117, 304, 139], "text_es": "referencia del cobre (17)", "font_size_px": 12, "bold": true, "italic": false, "color": "#9B3B1F", "align": "left"},
+        {"id": "p36_copper", "source_text": "Copper", "rectangle": [62, 149, 132, 174], "text_es": "Cobre", "font_size_px": 15, "bold": true, "italic": false, "color": "#9B3B1F", "align": "right"},
+        {"id": "p36_isotropic", "source_text": "isotropic, all directions", "rectangle": [74, 175, 131, 204], "text_es": "isótropo, todas las direcciones", "font_size_px": 9, "bold": false, "italic": false, "color": "#6A6A6A", "align": "right"},
+        {"id": "p36_below", "source_text": "FR-4 below Tg", "rectangle": [4, 239, 132, 266], "text_es": "FR-4 por debajo de Tg", "font_size_px": 14, "bold": true, "italic": false, "color": "#4B7D35", "align": "right"},
+        {"id": "p36_below_ratio", "source_text": "3–4 times higher than copper", "rectangle": [44, 269, 135, 302], "text_es": "3–4 veces mayor que el cobre", "font_size_px": 9, "bold": false, "italic": false, "color": "#6A6A6A", "align": "right"},
+        {"id": "p36_above", "source_text": "FR-4 above Tg", "rectangle": [3, 336, 132, 364], "text_es": "FR-4 por encima de Tg", "font_size_px": 14, "bold": true, "italic": false, "color": "#71192A", "align": "right"},
+        {"id": "p36_above_ratio", "source_text": "12–24 times higher than copper", "rectangle": [42, 365, 139, 399], "text_es": "12–24 veces mayor que el cobre", "font_size_px": 9, "bold": false, "italic": false, "color": "#6A6A6A", "align": "right"},
+        {"id": "p36_copper_multiple", "source_text": "12–24× copper", "rectangle": [416, 312, 513, 337], "text_es": "12–24× cobre", "font_size_px": 11, "bold": true, "italic": false, "color": "#B32747", "align": "left"},
+        {"id": "p36_x_axis", "source_text": "Z-axis coefficient of thermal expansion (ppm/°C)", "rectangle": [280, 477, 562, 501], "text_es": "Coeficiente de expansión térmica del eje Z (ppm/°C)", "font_size_px": 11, "bold": false, "italic": true, "color": "#606060", "align": "center"},
+        {"id": "p36_conclusion", "source_text": "This is the mismatch the via structure is asked to withstand—every cycle, stress accumulating with thermal history.", "rectangle": [97, 503, 653, 543], "text_es": "Este es el desajuste que debe soportar la estructura de vía:\nen cada ciclo, el esfuerzo se acumula con el historial térmico.", "font_size_px": 15, "bold": true, "italic": false, "color": "#1B505A", "align": "center"}
+      ]
+    },
+    {
+      "page": 47,
+      "path": "D:\\ABAIFolder\\Verinspector\\tmp\\pdfs\\tpcag2vs\\target_images\\p47_img01_xref162.png",
+      "width": 755,
+      "height": 475,
+      "zones": [
+        {"id": "p47_title", "source_text": "Where the Resistance Actually Lives", "rectangle": [128, 3, 629, 39], "text_es": "Dónde reside realmente la resistencia", "font_size_px": 26, "bold": true, "italic": false, "color": "#174B55", "align": "center"},
+        {"id": "p47_subtitle", "source_text": "In a typical daisy chain, the via structures contribute only 20–40% of the measured resistance.", "rectangle": [147, 45, 608, 90], "text_es": "En una cadena en margarita típica, las estructuras de vía aportan\nsolo el 20–40% de la resistencia medida.", "font_size_px": 16, "bold": false, "italic": false, "color": "#5B5B5B", "align": "center"},
+        {"id": "p47_left_heading", "source_text": "Typical 0.200 Ω chain · 100 vias", "rectangle": [54, 112, 291, 133], "text_es": "Cadena típica de 0.200 Ω · 100 vías", "font_size_px": 13, "bold": true, "italic": false, "color": "#174B55", "align": "center"},
+        {"id": "p47_right_heading", "source_text": "What a 10% chain change actually requires", "rectangle": [388, 112, 724, 134], "text_es": "Qué exige realmente una variación del 10% en la cadena", "font_size_px": 12, "bold": true, "italic": false, "color": "#174B55", "align": "center"},
+        {"id": "p47_vias", "source_text": "VIAS ~30%", "rectangle": [26, 157, 84, 195], "text_es": "VÍAS\n~30%", "font_size_px": 15, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p47_traces", "source_text": "CONNECTING TRACES ~70%", "rectangle": [124, 157, 322, 195], "text_es": "PISTAS DE CONEXIÓN\n~70%", "font_size_px": 15, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p47_left_explanation", "source_text": "A typical plated via ≈ 0.0008 Ω The chain reads what the traces dominate.", "rectangle": [30, 260, 313, 298], "text_es": "Una vía metalizada típica ≈ 0.0008 Ω\nLa cadena refleja el dominio de las pistas de conexión.", "font_size_px": 12, "bold": false, "italic": false, "color": "#343434", "align": "center"},
+        {"id": "p47_threshold", "source_text": "10% chain change threshold", "rectangle": [369, 161, 622, 184], "text_es": "Umbral de variación del 10% en la cadena", "font_size_px": 13, "bold": true, "italic": false, "color": "#174B55", "align": "left"},
+        {"id": "p47_if40", "source_text": "If via contribution is 40% (optimistic):", "rectangle": [370, 198, 612, 218], "text_es": "Si la aportación de las vías es del 40% (optimista):", "font_size_px": 11, "bold": false, "italic": false, "color": "#333333", "align": "left"},
+        {"id": "p47_degrade25", "source_text": "→ 25% degradation in every via", "rectangle": [415, 218, 706, 242], "text_es": "→ degradación del 25% en cada vía", "font_size_px": 16, "bold": true, "italic": false, "color": "#D04D21", "align": "left"},
+        {"id": "p47_if20", "source_text": "If via contribution is 20% (pessimistic):", "rectangle": [370, 254, 613, 275], "text_es": "Si la aportación de las vías es del 20% (pesimista):", "font_size_px": 11, "bold": false, "italic": false, "color": "#333333", "align": "left"},
+        {"id": "p47_degrade50", "source_text": "→ 50% degradation in every via", "rectangle": [415, 276, 706, 300], "text_es": "→ degradación del 50% en cada vía", "font_size_px": 16, "bold": true, "italic": false, "color": "#C61F40", "align": "left"},
+        {"id": "p47_one_via", "source_text": "...or one via separating by 95%+ while the rest stay intact.", "rectangle": [383, 310, 726, 331], "text_es": "...o una vía se separa un 95%+ mientras las demás siguen intactas.", "font_size_px": 10, "bold": false, "italic": true, "color": "#666666", "align": "center"},
+        {"id": "p47_worked", "source_text": "Worked example: a 50% separation in one via", "rectangle": [199, 346, 556, 369], "text_es": "Ejemplo: separación del 50% en una vía", "font_size_px": 14, "bold": true, "italic": false, "color": "#174B55", "align": "center"},
+        {"id": "p47_single_change", "source_text": "Single via change:", "rectangle": [34, 377, 169, 396], "text_es": "Variación de una vía:", "font_size_px": 12, "bold": false, "italic": false, "color": "#333333", "align": "left"},
+        {"id": "p47_chain_change", "source_text": "Chain total change:", "rectangle": [34, 398, 169, 418], "text_es": "Variación total de la cadena:", "font_size_px": 11, "bold": false, "italic": false, "color": "#333333", "align": "left"},
+        {"id": "p47_fractional", "source_text": "Fractional change:", "rectangle": [34, 419, 169, 439], "text_es": "Variación fraccional:", "font_size_px": 12, "bold": false, "italic": false, "color": "#333333", "align": "left"},
+        {"id": "p47_value_in", "source_text": "in", "rectangle": [245, 398, 263, 418], "text_es": "en", "font_size_px": 11, "bold": true, "italic": false, "color": "#174B55", "align": "center"},
+        {"id": "p47_noise", "source_text": "—below the chamber's own ±0.6% temperature-induced noise.", "rectangle": [245, 419, 718, 440], "text_es": "—por debajo del propio ruido de ±0.6% inducido por la temperatura de la cámara.", "font_size_px": 10, "bold": false, "italic": true, "color": "#686868", "align": "left"},
+        {"id": "p47_conclusion", "source_text": "The chain literally cannot see it. The single via can.", "rectangle": [203, 441, 555, 462], "text_es": "La cadena literalmente no lo ve. La vía individual sí.", "font_size_px": 14, "bold": true, "italic": false, "color": "#71192A", "align": "center"}
+      ]
+    },
+    {
+      "page": 52,
+      "path": "D:\\ABAIFolder\\Verinspector\\tmp\\pdfs\\tpcag2vs\\target_images\\p52_img01_xref176.png",
+      "width": 772,
+      "height": 735,
+      "zones": [
+        {"id": "p52_title", "source_text": "Four-Wire Kelvin with Bidirectional Compensation", "rectangle": [62, 14, 713, 45], "text_es": "Kelvin a cuatro hilos con compensación bidireccional", "font_size_px": 22, "bold": true, "italic": false, "color": "#111111", "align": "center"},
+        {"id": "p52_part1", "source_text": "Part 1 — Standard Kelvin: isolate the via from the leads", "rectangle": [90, 63, 689, 91], "text_es": "Parte 1 — Kelvin estándar: aislar la vía de los cables", "font_size_px": 19, "bold": true, "italic": false, "color": "#2059C7", "align": "center"},
+        {"id": "p52_sense", "source_text": "Sense leads carry no current", "rectangle": [260, 103, 510, 126], "text_es": "Los cables de detección no conducen corriente", "font_size_px": 14, "bold": false, "italic": false, "color": "#E02025", "align": "center"},
+        {"id": "p52_source1", "source_text": "CURRENT SOURCE", "rectangle": [27, 217, 92, 260], "text_es": "FUENTE DE\nCORRIENTE", "font_size_px": 12, "bold": true, "italic": false, "color": "#2059C7", "align": "center"},
+        {"id": "p52_left_wire", "source_text": "left wire", "rectangle": [152, 243, 214, 261], "text_es": "cable izq.", "font_size_px": 11, "bold": false, "italic": false, "color": "#A34A17", "align": "center"},
+        {"id": "p52_via1", "source_text": "Via Structure", "rectangle": [312, 215, 475, 241], "text_es": "Estructura de vía", "font_size_px": 18, "bold": true, "italic": false, "color": "#2059C7", "align": "center"},
+        {"id": "p52_measure", "source_text": "what we measure", "rectangle": [350, 243, 497, 264], "text_es": "lo que medimos", "font_size_px": 14, "bold": false, "italic": false, "color": "#2059C7", "align": "left"},
+        {"id": "p52_right_wire", "source_text": "right wire", "rectangle": [555, 243, 618, 261], "text_es": "cable der.", "font_size_px": 11, "bold": false, "italic": false, "color": "#A34A17", "align": "center"},
+        {"id": "p52_return1", "source_text": "CURRENT RETURN", "rectangle": [679, 217, 744, 260], "text_es": "RETORNO DE\nCORRIENTE", "font_size_px": 12, "bold": true, "italic": false, "color": "#2059C7", "align": "center"},
+        {"id": "p52_part2", "source_text": "Part 2 — Reverse the current to cancel lead offset", "rectangle": [120, 358, 653, 387], "text_es": "Parte 2 — Invertir la corriente para cancelar el offset de los cables", "font_size_px": 17, "bold": true, "italic": false, "color": "#B84019", "align": "center"},
+        {"id": "p52_opposite", "source_text": "Take two readings with opposite current. The via signal flips; the offset stays.", "rectangle": [89, 403, 688, 427], "text_es": "Se toman dos lecturas con corriente opuesta. La señal de la vía se invierte; el offset permanece.", "font_size_px": 13, "bold": false, "italic": false, "color": "#3E3E3E", "align": "center"},
+        {"id": "p52_degraded_note", "source_text": "degraded lead → source of", "rectangle": [52, 431, 235, 453], "text_es": "cable degradado → origen de", "font_size_px": 12, "bold": false, "italic": false, "color": "#E83A3E", "align": "left"},
+        {"id": "p52_source2", "source_text": "CURRENT SOURCE", "rectangle": [27, 477, 92, 520], "text_es": "FUENTE DE\nCORRIENTE", "font_size_px": 12, "bold": true, "italic": false, "color": "#2059C7", "align": "center"},
+        {"id": "p52_degraded", "source_text": "degraded (+δ)", "rectangle": [134, 506, 226, 529], "text_es": "degradado (+δ)", "font_size_px": 11, "bold": false, "italic": false, "color": "#E83A3E", "align": "center"},
+        {"id": "p52_via2", "source_text": "Via Structure", "rectangle": [312, 476, 475, 503], "text_es": "Estructura de vía", "font_size_px": 18, "bold": true, "italic": false, "color": "#2059C7", "align": "center"},
+        {"id": "p52_return2", "source_text": "CURRENT RETURN", "rectangle": [679, 477, 744, 520], "text_es": "RETORNO DE\nCORRIENTE", "font_size_px": 12, "bold": true, "italic": false, "color": "#2059C7", "align": "center"},
+        {"id": "p52_pass1", "source_text": "Pass 1 (forward):", "rectangle": [164, 551, 336, 578], "text_es": "Paso 1 (directo):", "font_size_px": 18, "bold": true, "italic": false, "color": "#2059C7", "align": "right"},
+        {"id": "p52_pass2", "source_text": "Pass 2 (reversed):", "rectangle": [154, 589, 336, 617], "text_es": "Paso 2 (inverso):", "font_size_px": 18, "bold": true, "italic": false, "color": "#B84019", "align": "right"},
+        {"id": "p52_offset_cancel", "source_text": "cancels completely", "rectangle": [343, 672, 495, 696], "text_es": "se cancela por completo", "font_size_px": 13, "bold": false, "italic": false, "color": "#087C3C", "align": "left"},
+        {"id": "p52_bottom", "source_text": "HATS²™ uses this reversal to compensate lead-derived drift", "rectangle": [143, 710, 631, 734], "text_es": "HATS²™ usa esta inversión para compensar la deriva causada por los cables", "font_size_px": 14, "bold": true, "italic": false, "color": "#087C3C", "align": "center"}
+      ]
+    },
+    {
+      "page": 56,
+      "path": "D:\\ABAIFolder\\Verinspector\\tmp\\pdfs\\tpcag2vs\\target_images\\p56_img01_xref188.png",
+      "width": 750,
+      "height": 422,
+      "zones": [
+        {"id": "p56_title", "source_text": "Single Via vs. Daisy Chain—Same Failure, Different Visibility", "rectangle": [12, 4, 739, 38], "text_es": "Vía individual frente a cadena en margarita: mismo fallo, distinta visibilidad", "font_size_px": 20, "bold": true, "italic": false, "color": "#174B55", "align": "center"},
+        {"id": "p56_subtitle", "source_text": "A 50% separation in one via structure. Two test nets, both monitored. One sees the failure; the other doesn't.", "rectangle": [139, 41, 613, 78], "text_es": "Separación del 50% en una estructura de vía. Dos redes de ensayo monitorizadas.\nUna detecta el fallo; la otra no.", "font_size_px": 13, "bold": false, "italic": false, "color": "#5B5B5B", "align": "center"},
+        {"id": "p56_left_header", "source_text": "SINGLE VIA NET", "rectangle": [113, 91, 301, 114], "text_es": "RED DE VÍA INDIVIDUAL", "font_size_px": 14, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p56_right_header", "source_text": "DAISY CHAIN NET", "rectangle": [505, 91, 683, 114], "text_es": "RED DE CADENA EN MARGARITA", "font_size_px": 12, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p56_test_lead_left", "source_text": "test lead", "rectangle": [62, 126, 121, 139], "text_es": "cable de ensayo", "font_size_px": 8, "bold": false, "italic": false, "color": "#555555", "align": "center"},
+        {"id": "p56_test_lead_right", "source_text": "test lead", "rectangle": [263, 126, 323, 139], "text_es": "cable de ensayo", "font_size_px": 8, "bold": false, "italic": false, "color": "#555555", "align": "center"},
+        {"id": "p56_single_via", "source_text": "Single plated via", "rectangle": [124, 158, 248, 177], "text_es": "Vía metalizada individual", "font_size_px": 11, "bold": true, "italic": false, "color": "#A33A1A", "align": "center"},
+        {"id": "p56_resistance_left", "source_text": "Resistance during cycling", "rectangle": [123, 178, 250, 192], "text_es": "Resistencia durante el ciclado", "font_size_px": 8, "bold": true, "italic": false, "color": "#174B55", "align": "center"},
+        {"id": "p56_step", "source_text": "+50% step", "rectangle": [241, 208, 314, 228], "text_es": "escalón del +50%", "font_size_px": 9, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p56_failure_line", "source_text": "10% failure line", "rectangle": [277, 249, 351, 262], "text_es": "línea de fallo del 10%", "font_size_px": 8, "bold": false, "italic": false, "color": "#CE3552", "align": "right"},
+        {"id": "p56_y_axis_left", "source_text": "Resistance (Ω)", "rectangle": [3, 221, 18, 310], "text_es": "Resistencia (Ω)", "font_size_px": 8, "bold": false, "italic": false, "color": "#666666", "align": "center", "rotation": -90},
+        {"id": "p56_cycle_left", "source_text": "Cycle number →", "rectangle": [142, 324, 230, 339], "text_es": "Número de ciclo →", "font_size_px": 8, "bold": false, "italic": false, "color": "#666666", "align": "center"},
+        {"id": "p56_detected", "source_text": "DETECTED ✓", "rectangle": [116, 340, 253, 363], "text_es": "DETECTADO ✓", "font_size_px": 17, "bold": true, "italic": false, "color": "#087A78", "align": "center"},
+        {"id": "p56_small_left", "source_text": "+0.0005 Ω on 0.001 Ω baseline = 50% step, well above the measurement noise floor", "rectangle": [87, 364, 305, 385], "text_es": "+0.0005 Ω sobre una base de 0.001 Ω = escalón del 50%,\nmuy por encima del ruido de medida", "font_size_px": 7, "bold": false, "italic": false, "color": "#666666", "align": "center"},
+        {"id": "p56_series", "source_text": "... and 100 more vias in series", "rectangle": [474, 127, 654, 145], "text_es": "... y 100 vías más en serie", "font_size_px": 8, "bold": false, "italic": false, "color": "#666666", "align": "center"},
+        {"id": "p56_failed", "source_text": "↑ 50% failed", "rectangle": [506, 168, 594, 187], "text_es": "↑ fallo del 50%", "font_size_px": 10, "bold": true, "italic": false, "color": "#CE3552", "align": "center"},
+        {"id": "p56_resistance_right", "source_text": "Resistance during cycling", "rectangle": [504, 188, 630, 202], "text_es": "Resistencia durante el ciclado", "font_size_px": 8, "bold": true, "italic": false, "color": "#174B55", "align": "center"},
+        {"id": "p56_threshold", "source_text": "10% threshold is 0.020 Ω—way off this scale", "rectangle": [436, 205, 673, 223], "text_es": "El umbral del 10% es 0.020 Ω: fuera de esta escala", "font_size_px": 8, "bold": false, "italic": false, "color": "#CE3552", "align": "center"},
+        {"id": "p56_y_axis_right", "source_text": "Resistance (Ω)", "rectangle": [374, 221, 389, 310], "text_es": "Resistencia (Ω)", "font_size_px": 8, "bold": false, "italic": false, "color": "#666666", "align": "center", "rotation": -90},
+        {"id": "p56_noise", "source_text": "±0.6% chamber noise band", "rectangle": [580, 262, 713, 280], "text_es": "banda de ruido de cámara de ±0.6%", "font_size_px": 8, "bold": false, "italic": true, "color": "#D05A35", "align": "right"},
+        {"id": "p56_cycle_right", "source_text": "Cycle number →", "rectangle": [510, 324, 596, 339], "text_es": "Número de ciclo →", "font_size_px": 8, "bold": false, "italic": false, "color": "#666666", "align": "center"},
+        {"id": "p56_missed", "source_text": "MISSED ✕", "rectangle": [503, 340, 608, 363], "text_es": "NO DETECTADO ✕", "font_size_px": 15, "bold": true, "italic": false, "color": "#C82849", "align": "center"},
+        {"id": "p56_small_right", "source_text": "+0.0005 Ω on 0.200 Ω baseline = 0.25% wiggle, indistinguishable from temperature noise", "rectangle": [448, 364, 706, 385], "text_es": "+0.0005 Ω sobre una base de 0.200 Ω = oscilación del 0.25%,\nindistinguible del ruido térmico", "font_size_px": 7, "bold": false, "italic": false, "color": "#666666", "align": "center"},
+        {"id": "p56_conclusion", "source_text": "If you want to observe a via fail, you have to test one via.", "rectangle": [113, 395, 639, 421], "text_es": "Para observar el fallo de una vía, hay que ensayar una vía.", "font_size_px": 16, "bold": true, "italic": false, "color": "#174B55", "align": "center"}
+      ]
+    },
+    {
+      "page": 64,
+      "path": "D:\\ABAIFolder\\Verinspector\\tmp\\pdfs\\tpcag2vs\\target_images\\p64_img01_xref216.jpeg",
+      "width": 901,
+      "height": 1351,
+      "zones": [
+        {"id": "p64_title", "source_text": "Three Via Structure Tests One Test System", "rectangle": [89, 45, 835, 162], "text_es": "Tres ensayos de estructuras de vía\nUn solo sistema de ensayo", "font_size_px": 47, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p64_subtitle", "source_text": "The HATS²™ Test System Performs All 3 R's (Reflow, Reliability, Robustness) of Via Structure Testing", "rectangle": [158, 649, 747, 767], "text_es": "El sistema de ensayo HATS²™ realiza las 3 erres\n(refusión, fiabilidad y robustez)\nde los ensayos de estructuras de vía", "font_size_px": 27, "bold": true, "italic": false, "color": "#FFFFFF", "align": "center"},
+        {"id": "p64_bullet1", "source_text": "Reflow Process Survivability Compliant with IPC-TM-650 Method 2.6.27B", "rectangle": [72, 782, 421, 860], "text_es": "Supervivencia al proceso de refusión\nConforme al método IPC-TM-650\n2.6.27B", "font_size_px": 18, "bold": true, "italic": false, "color": "#FFFFFF", "align": "left"},
+        {"id": "p64_bullet2", "source_text": "Testing of IPC-2221B Type \"D\", HATS²™ Single Via & Custom Coupons of up to 7 Test Nets", "rectangle": [492, 782, 839, 861], "text_es": "Ensayo de cupones IPC-2221B tipo «D»,\nHATS²™ de vía individual y personalizados,\ncon hasta 7 redes de ensayo", "font_size_px": 17, "bold": true, "italic": false, "color": "#FFFFFF", "align": "left"},
+        {"id": "p64_bullet3", "source_text": "Reliability Thermal Shock/Cycling Compliant with IPC-TM-650 Method 2.6.7.2C", "rectangle": [72, 895, 424, 974], "text_es": "Choque/ciclado térmico de fiabilidad\nConforme al método IPC-TM-650\n2.6.7.2C", "font_size_px": 18, "bold": true, "italic": false, "color": "#FFFFFF", "align": "left"},
+        {"id": "p64_bullet4", "source_text": "72 IPC \"D\" or 36 HATS²™ Single Via / Custom Coupon Test Chamber Capacity", "rectangle": [492, 895, 838, 974], "text_es": "Capacidad de cámara: 72 cupones IPC «D»\no 36 cupones HATS²™ de vía individual\no personalizados", "font_size_px": 17, "bold": true, "italic": false, "color": "#FFFFFF", "align": "left"},
+        {"id": "p64_bullet5", "source_text": "Robustness Cycling of Any Temperature Range or Ramp Rate Between -65°C to +265°C", "rectangle": [72, 1008, 427, 1085], "text_es": "Ciclado de robustez con cualquier intervalo\nde temperatura o velocidad de rampa\nentre -65°C y +265°C", "font_size_px": 17, "bold": true, "italic": false, "color": "#FFFFFF", "align": "left"},
+        {"id": "p64_bullet6", "source_text": "Built-In Reflow Profiler Allows Any Reflow Cycle to Be Simulated Automatically", "rectangle": [492, 1008, 839, 1087], "text_es": "El perfilador de refusión integrado permite\nsimular automáticamente cualquier\nciclo de refusión", "font_size_px": 17, "bold": true, "italic": false, "color": "#FFFFFF", "align": "left"}
+      ]
+    }
+  ]
+}

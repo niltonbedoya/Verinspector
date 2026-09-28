@@ -1,0 +1,6005 @@
+{
+  "metadata": {
+    "/Author": "Robert (Bob) Neves",
+    "/CreationDate": "D:20260720162211-07'00'",
+    "/Creator": "Adobe InDesign 21.0 (Macintosh)",
+    "/Keywords": "Via Structures; Reflow Process; Survivability; Reliability; Robustness; challenges; electron-ics industry; PCB; Bob Neves; testing strategy; validation; limits of microsection; daisy chain testing; performance-based; test methodologies; real-time electrical monitoring; the HATS\u00b2 test system",
+    "/ModDate": "D:20260720181231-07'00'",
+    "/Producer": "Adobe PDF Library 18.0",
+    "/Subject": "A roadmap for evaluating today's increasingly complex via structures with greater accuracy and confidence.",
+    "/Title": "The Printed Circuit Assembler's Guide to Via Structures: Reflow Process Survivability, Reli-ability, and Robustness",
+    "/Trapped": "/Unknown"
+  },
+  "acroform": true,
+  "tagged": true,
+  "fonts": {
+    "1142:0": {
+      "resource_names": [
+        "/T1_0"
+      ],
+      "basefont": "/EQEWOK+GnuolaneRg-Bold",
+      "subtype": "/Type1",
+      "encoding": "{'/BaseEncoding': '/WinAnsiEncoding', '/Differences': [13, '/c', '/u', '/S', '/a', '/i', '/V', '/s', '/v', '/N', '/parenright', '/B', '/parenleft', '/space', '/t', '/r', '/e', '/b', '/o', '/R'], '/Type': '/Encoding'}",
+      "to_unicode": false,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile3",
+          "subtype": "/Type1C",
+          "length": 1738,
+          "stream_key": "1147:0"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    "1143:0": {
+      "resource_names": [
+        "/T1_1"
+      ],
+      "basefont": "/EQEWOK+ProximaNovaCond-Regular",
+      "subtype": "/Type1",
+      "encoding": "{'/BaseEncoding': '/WinAnsiEncoding', '/Differences': [6, '/d', '/comma', '/v', '/r', '/P', '/w', '/fl', '/period', '/c', '/I', '/u', '/o', '/S', '/n', '/m', '/s', '/A', '/space', '/y', '/t', '/b', '/a', '/i', '/l', '/e', '/R'], '/Type': '/Encoding'}",
+      "to_unicode": false,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile3",
+          "subtype": "/Type1C",
+          "length": 1955,
+          "stream_key": "1150:0"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    "225:0": {
+      "resource_names": [
+        "/T1_0",
+        "/T1_1",
+        "/T1_0",
+        "/T1_1"
+      ],
+      "basefont": "/EQEWOK+MyriadPro-BoldCond",
+      "subtype": "/Type1",
+      "encoding": "/WinAnsiEncoding",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile3",
+          "subtype": "/Type1C",
+          "length": 3308,
+          "stream_key": "220:0"
+        }
+      ],
+      "pages": [
+        2,
+        11,
+        22,
+        53
+      ]
+    },
+    "222:0": {
+      "resource_names": [
+        "/T1_1"
+      ],
+      "basefont": "/EQEWOK+MyriadPro-CondIt",
+      "subtype": "/Type1",
+      "encoding": "{'/BaseEncoding': '/WinAnsiEncoding', '/Differences': [31, '/f_l'], '/Type': '/Encoding'}",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile3",
+          "subtype": "/Type1C",
+          "length": 2200,
+          "stream_key": "4:0"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    "224:0": {
+      "resource_names": [
+        "/T1_2"
+      ],
+      "basefont": "/EQEWOK+MyriadPro-Regular",
+      "subtype": "/Type1",
+      "encoding": "/WinAnsiEncoding",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile3",
+          "subtype": "/Type1C",
+          "length": 4364,
+          "stream_key": "7:0"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    "229:0": {
+      "resource_names": [
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT2",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT2",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT2",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT2",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT2",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT2",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1",
+        "/TT1"
+      ],
+      "basefont": "/EQEWOK+OpenSans",
+      "subtype": "/TrueType",
+      "encoding": "/WinAnsiEncoding",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile2",
+          "subtype": "None",
+          "length": 19496,
+          "stream_key": "1376:0"
+        }
+      ],
+      "pages": [
+        3,
+        4,
+        5,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        21,
+        22,
+        23,
+        24,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        35,
+        36,
+        37,
+        39,
+        40,
+        41,
+        42,
+        43,
+        45,
+        46,
+        47,
+        48,
+        49,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        59,
+        60,
+        61,
+        63
+      ]
+    },
+    "246:0": {
+      "resource_names": [
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_1",
+        "/C2_0",
+        "/C2_0",
+        "/C2_1",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_1",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0",
+        "/C2_0"
+      ],
+      "basefont": "/EQEWOK+OpenSans",
+      "subtype": "/Type0",
+      "encoding": "/Identity-H",
+      "to_unicode": true,
+      "descendant_basefont": "/EQEWOK+OpenSans",
+      "descendant_subtype": "/CIDFontType2",
+      "embedded": [
+        {
+          "slot": "/FontFile2",
+          "subtype": "None",
+          "length": 19376,
+          "stream_key": "1384:0"
+        }
+      ],
+      "pages": [
+        4,
+        5,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        21,
+        22,
+        23,
+        24,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        35,
+        36,
+        37,
+        39,
+        40,
+        41,
+        42,
+        43,
+        45,
+        46,
+        47,
+        48,
+        49,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        59,
+        60,
+        61,
+        63
+      ]
+    },
+    "236:0": {
+      "resource_names": [
+        "/T1_0",
+        "/T1_0"
+      ],
+      "basefont": "/EQEWOK+ProximaNovaCond-Semibold",
+      "subtype": "/Type1",
+      "encoding": "/WinAnsiEncoding",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile3",
+          "subtype": "/Type1C",
+          "length": 2382,
+          "stream_key": "230:0"
+        }
+      ],
+      "pages": [
+        4,
+        5
+      ]
+    },
+    "232:0": {
+      "resource_names": [
+        "/T1_1",
+        "/T1_2"
+      ],
+      "basefont": "/EQEWOK+MyriadPro-Cond",
+      "subtype": "/Type1",
+      "encoding": "/WinAnsiEncoding",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile3",
+          "subtype": "/Type1C",
+          "length": 436,
+          "stream_key": "239:0"
+        }
+      ],
+      "pages": [
+        4,
+        5
+      ]
+    },
+    "255:0": {
+      "resource_names": [
+        "/T1_2",
+        "/T1_1",
+        "/T1_0"
+      ],
+      "basefont": "/EQEWOK+ProximaNovaCond-Medium",
+      "subtype": "/Type1",
+      "encoding": "{'/BaseEncoding': '/WinAnsiEncoding', '/Differences': [30, '/two.numr', '/fl'], '/Type': '/Encoding'}",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile3",
+          "subtype": "/Type1C",
+          "length": 3209,
+          "stream_key": "245:0"
+        }
+      ],
+      "pages": [
+        4,
+        5,
+        7
+      ]
+    },
+    "253:0": {
+      "resource_names": [
+        "/T1_3",
+        "/T1_3",
+        "/T1_1",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0",
+        "/T1_0"
+      ],
+      "basefont": "/EQEWOK+ProximaNova-Bold",
+      "subtype": "/Type1",
+      "encoding": "{'/BaseEncoding': '/WinAnsiEncoding', '/Differences': [30, '/uni00B2', '/fl'], '/Type': '/Encoding'}",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile3",
+          "subtype": "/Type1C",
+          "length": 4576,
+          "stream_key": "1380:0"
+        }
+      ],
+      "pages": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        12,
+        15,
+        16,
+        17,
+        18,
+        21,
+        23,
+        24,
+        27,
+        29,
+        30,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        46,
+        47,
+        48,
+        51,
+        53,
+        54,
+        55,
+        56,
+        59,
+        60,
+        63
+      ]
+    },
+    "256:0": {
+      "resource_names": [
+        "/TT1",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0",
+        "/TT0"
+      ],
+      "basefont": "/EQEWOK+OpenSans-Italic",
+      "subtype": "/TrueType",
+      "encoding": "/WinAnsiEncoding",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile2",
+          "subtype": "None",
+          "length": 17132,
+          "stream_key": "1378:0"
+        }
+      ],
+      "pages": [
+        4,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        45,
+        46,
+        47,
+        48,
+        49,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        59,
+        60,
+        61,
+        63
+      ]
+    },
+    "267:0": {
+      "resource_names": [
+        "/TT0",
+        "/TT1",
+        "/TT1",
+        "/TT2",
+        "/TT1",
+        "/TT1",
+        "/TT2",
+        "/TT2",
+        "/TT1",
+        "/TT2"
+      ],
+      "basefont": "/EQEWOK+OpenSans-Semibold",
+      "subtype": "/TrueType",
+      "encoding": "/WinAnsiEncoding",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile2",
+          "subtype": "None",
+          "length": 13416,
+          "stream_key": "262:0"
+        }
+      ],
+      "pages": [
+        7,
+        9,
+        15,
+        21,
+        27,
+        33,
+        39,
+        45,
+        51,
+        59
+      ]
+    },
+    "266:0": {
+      "resource_names": [
+        "/TT1"
+      ],
+      "basefont": "/EQEWOK+OpenSans-CondensedBold",
+      "subtype": "/TrueType",
+      "encoding": "/WinAnsiEncoding",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile2",
+          "subtype": "None",
+          "length": 10320,
+          "stream_key": "37:0"
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    "265:0": {
+      "resource_names": [
+        "/TT2"
+      ],
+      "basefont": "/EQEWOK+OpenSans-Bold",
+      "subtype": "/TrueType",
+      "encoding": "/WinAnsiEncoding",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile2",
+          "subtype": "None",
+          "length": 11493,
+          "stream_key": "40:0"
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    "270:0": {
+      "resource_names": [
+        "/C2_0",
+        "/C2_0",
+        "/C2_1",
+        "/C2_0",
+        "/C2_0",
+        "/C2_1"
+      ],
+      "basefont": "/EQEWOK+OpenSans-Italic",
+      "subtype": "/Type0",
+      "encoding": "/Identity-H",
+      "to_unicode": true,
+      "descendant_basefont": "/EQEWOK+OpenSans-Italic",
+      "descendant_subtype": "/CIDFontType2",
+      "embedded": [
+        {
+          "slot": "/FontFile2",
+          "subtype": "None",
+          "length": 15696,
+          "stream_key": "275:0"
+        }
+      ],
+      "pages": [
+        28,
+        31,
+        36,
+        38,
+        51,
+        52
+      ]
+    },
+    "1332:0": {
+      "resource_names": [
+        "/C2_1"
+      ],
+      "basefont": "/CPGKMO+OpenSans",
+      "subtype": "/Type0",
+      "encoding": "/Identity-H",
+      "to_unicode": true,
+      "descendant_basefont": "/CPGKMO+OpenSans",
+      "descendant_subtype": "/CIDFontType2",
+      "embedded": [
+        {
+          "slot": "/FontFile2",
+          "subtype": "None",
+          "length": 9229,
+          "stream_key": "1341:0"
+        }
+      ],
+      "pages": [
+        30
+      ]
+    },
+    "1348:0": {
+      "resource_names": [
+        "/C2_0"
+      ],
+      "basefont": "/BMWEYQ+OpenSans",
+      "subtype": "/Type0",
+      "encoding": "/Identity-H",
+      "to_unicode": true,
+      "descendant_basefont": "/EQEWOK+OpenSans",
+      "descendant_subtype": "/CIDFontType2",
+      "embedded": [
+        {
+          "slot": "/FontFile2",
+          "subtype": "None",
+          "length": 19376,
+          "stream_key": "1384:0"
+        }
+      ],
+      "pages": [
+        34
+      ]
+    },
+    "1347:0": {
+      "resource_names": [
+        "/T1_0"
+      ],
+      "basefont": "/EQEWOK+ProximaNova-Bold",
+      "subtype": "/Type1",
+      "encoding": "/WinAnsiEncoding",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile3",
+          "subtype": "/Type1C",
+          "length": 4576,
+          "stream_key": "1380:0"
+        }
+      ],
+      "pages": [
+        34
+      ]
+    },
+    "1345:0": {
+      "resource_names": [
+        "/TT0"
+      ],
+      "basefont": "/EQEWOK+OpenSans-Italic",
+      "subtype": "/TrueType",
+      "encoding": "/WinAnsiEncoding",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile2",
+          "subtype": "None",
+          "length": 17132,
+          "stream_key": "1378:0"
+        }
+      ],
+      "pages": [
+        34
+      ]
+    },
+    "1346:0": {
+      "resource_names": [
+        "/TT1"
+      ],
+      "basefont": "/EQEWOK+OpenSans",
+      "subtype": "/TrueType",
+      "encoding": "/WinAnsiEncoding",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile2",
+          "subtype": "None",
+          "length": 19496,
+          "stream_key": "1376:0"
+        }
+      ],
+      "pages": [
+        34
+      ]
+    },
+    "278:0": {
+      "resource_names": [
+        "/TT1",
+        "/TT2"
+      ],
+      "basefont": "/EQEWOK+OpenSans-BoldItalic",
+      "subtype": "/TrueType",
+      "encoding": "/WinAnsiEncoding",
+      "to_unicode": true,
+      "descendant_basefont": null,
+      "descendant_subtype": null,
+      "embedded": [
+        {
+          "slot": "/FontFile2",
+          "subtype": "None",
+          "length": 13340,
+          "stream_key": "281:0"
+        }
+      ],
+      "pages": [
+        42,
+        43
+      ]
+    }
+  },
+  "images": {
+    "1155:0": {
+      "width": 768,
+      "height": 768,
+      "color_space": "/DeviceCMYK",
+      "bits": 8,
+      "filter": "['/DCTDecode']",
+      "has_smask": true,
+      "length_decoded": null,
+      "pages": [
+        1
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "22:0": {
+      "width": 257,
+      "height": 248,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        4
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "24:0": {
+      "width": 247,
+      "height": 236,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        4
+      ],
+      "resource_names": [
+        "/Im1"
+      ]
+    },
+    "29:0": {
+      "width": 350,
+      "height": 398,
+      "color_space": "['/ICCBased', IndirectObject(27, 0, 2197754214688)]",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        5
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "46:0": {
+      "width": 905,
+      "height": 1305,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        8
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "50:0": {
+      "width": 5,
+      "height": 1305,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        9
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "58:0": {
+      "width": 750,
+      "height": 435,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/FlateDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        12
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "64:0": {
+      "width": 903,
+      "height": 1306,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        14
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "70:0": {
+      "width": 750,
+      "height": 375,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        16
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "82:0": {
+      "width": 1005,
+      "height": 805,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        20
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "1180:0": {
+      "width": 903,
+      "height": 1303,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        26
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "104:0": {
+      "width": 750,
+      "height": 359,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/FlateDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        28
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "112:0": {
+      "width": 763,
+      "height": 461,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        31
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "114:0": {
+      "width": 753,
+      "height": 360,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        31
+      ],
+      "resource_names": [
+        "/Im1"
+      ]
+    },
+    "118:0": {
+      "width": 905,
+      "height": 1306,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        32
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "1372:0": {
+      "width": 751,
+      "height": 423,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/FlateDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        34
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "130:0": {
+      "width": 743,
+      "height": 545,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        36
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "134:0": {
+      "width": 750,
+      "height": 189,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        37
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "138:0": {
+      "width": 903,
+      "height": 1303,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        38
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "146:0": {
+      "width": 755,
+      "height": 540,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        41
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "1175:0": {
+      "width": 903,
+      "height": 1303,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        44
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "162:0": {
+      "width": 755,
+      "height": 475,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/FlateDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        47
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "170:0": {
+      "width": 905,
+      "height": 1305,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        50
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "176:0": {
+      "width": 772,
+      "height": 735,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/FlateDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        52
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "182:0": {
+      "width": 740,
+      "height": 589,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        54
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "188:0": {
+      "width": 750,
+      "height": 422,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/FlateDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        56
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "196:0": {
+      "width": 903,
+      "height": 1306,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        58
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "206:0": {
+      "width": 967,
+      "height": 1396,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        62
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    },
+    "216:0": {
+      "width": 901,
+      "height": 1351,
+      "color_space": "/DeviceRGB",
+      "bits": 8,
+      "filter": "/DCTDecode",
+      "has_smask": false,
+      "length_decoded": null,
+      "pages": [
+        64
+      ],
+      "resource_names": [
+        "/Im0"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page": 1,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 8,
+      "operations": {
+        "BDC": 2,
+        "k": 14,
+        "gs": 1,
+        "re": 14,
+        "f": 55,
+        "q": 44,
+        "cm": 43,
+        "Do": 1,
+        "Q": 44,
+        "W": 1,
+        "n": 1,
+        "m": 59,
+        "c": 217,
+        "l": 279,
+        "h": 34,
+        "BT": 1,
+        "Tf": 4,
+        "Tm": 4,
+        "TJ": 4,
+        "ET": 1,
+        "EMC": 2
+      },
+      "fonts": [
+        {
+          "resource": "/T1_0",
+          "key": "1142:0"
+        },
+        {
+          "resource": "/T1_1",
+          "key": "1143:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "1155:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 31.486,
+          "top": 181.15,
+          "x1": 399.895,
+          "bottom": 549.559,
+          "srcsize": [
+            768,
+            768
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 126,
+      "text_bbox": [
+        82.769,
+        117.278,
+        400.651,
+        589.372
+      ],
+      "rect_count": 13,
+      "line_count": 0,
+      "curve_count": 59,
+      "annotations": {}
+    },
+    {
+      "page": 2,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 20,
+        "BT": 18,
+        "k": 3,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 3,
+        "Tm": 18,
+        "TJ": 13,
+        "ET": 18,
+        "EMC": 20,
+        "Tj": 5,
+        "re": 2,
+        "f": 2
+      },
+      "fonts": [
+        {
+          "resource": "/T1_0",
+          "key": "225:0"
+        },
+        {
+          "resource": "/T1_1",
+          "key": "222:0"
+        },
+        {
+          "resource": "/T1_2",
+          "key": "224:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 350,
+      "text_bbox": [
+        59.342,
+        121.619,
+        378.298,
+        421.119
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 3,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "K": 1,
+        "w": 1,
+        "ri": 3,
+        "gs": 6,
+        "q": 47,
+        "cm": 45,
+        "m": 77,
+        "l": 175,
+        "S": 2,
+        "Q": 47,
+        "BDC": 10,
+        "BT": 4,
+        "k": 11,
+        "Tf": 1,
+        "Tm": 4,
+        "Tj": 4,
+        "ET": 4,
+        "EMC": 10,
+        "re": 17,
+        "W": 2,
+        "n": 2,
+        "c": 558,
+        "h": 24,
+        "f": 53,
+        "rg": 3
+      },
+      "fonts": [
+        {
+          "resource": "/TT0",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 68,
+      "text_bbox": [
+        107.586,
+        256.594,
+        323.641,
+        420.914
+      ],
+      "rect_count": 15,
+      "line_count": 2,
+      "curve_count": 72,
+      "annotations": {
+        "/Link": 2
+      }
+    },
+    {
+      "page": 4,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 52,
+        "BT": 48,
+        "k": 4,
+        "ri": 1,
+        "gs": 5,
+        "Tf": 11,
+        "Tm": 48,
+        "Tj": 21,
+        "ET": 48,
+        "EMC": 52,
+        "Tw": 39,
+        "TJ": 27,
+        "re": 4,
+        "f": 2,
+        "Tc": 1,
+        "q": 4,
+        "W": 2,
+        "n": 2,
+        "cm": 2,
+        "Do": 2,
+        "Q": 4
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "236:0"
+        },
+        {
+          "resource": "/T1_1",
+          "key": "232:0"
+        },
+        {
+          "resource": "/T1_2",
+          "key": "255:0"
+        },
+        {
+          "resource": "/T1_3",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "229:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "256:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "22:0"
+        },
+        {
+          "resource": "/Im1",
+          "key": "24:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 32.829,
+          "top": 421.96,
+          "x1": 155.867,
+          "bottom": 540.752,
+          "srcsize": [
+            257,
+            248
+          ],
+          "bits": 8
+        },
+        {
+          "x0": 35.28,
+          "top": 92.52,
+          "x1": 153.421,
+          "bottom": 205.536,
+          "srcsize": [
+            247,
+            236
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 2017,
+      "text_bbox": [
+        35.28,
+        41.51,
+        389.625,
+        612.73
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 5,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 46,
+        "BT": 43,
+        "k": 3,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 7,
+        "Tm": 43,
+        "TJ": 27,
+        "ET": 43,
+        "EMC": 46,
+        "Tj": 16,
+        "Tw": 37,
+        "re": 3,
+        "f": 2,
+        "q": 2,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "Do": 1,
+        "Q": 2
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "236:0"
+        },
+        {
+          "resource": "/T1_1",
+          "key": "255:0"
+        },
+        {
+          "resource": "/T1_2",
+          "key": "232:0"
+        },
+        {
+          "resource": "/T1_3",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "229:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "29:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 230.04,
+          "top": 89.135,
+          "x1": 397.953,
+          "bottom": 280.133,
+          "srcsize": [
+            350,
+            398
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 1942,
+      "text_bbox": [
+        45.0,
+        41.51,
+        399.336,
+        609.08
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 6,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 2,
+        "k": 3,
+        "ri": 1,
+        "gs": 2,
+        "re": 13,
+        "f": 9,
+        "EMC": 3,
+        "BMC": 1,
+        "q": 8,
+        "W": 1,
+        "n": 1,
+        "rg": 1,
+        "cm": 6,
+        "m": 65,
+        "c": 570,
+        "l": 205,
+        "h": 38,
+        "Q": 8,
+        "g": 1,
+        "TL": 1,
+        "Do": 1
+      },
+      "fonts": [],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 0,
+      "text_bbox": null,
+      "rect_count": 12,
+      "line_count": 0,
+      "curve_count": 61,
+      "annotations": {}
+    },
+    {
+      "page": 7,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 48,
+        "k": 14,
+        "ri": 1,
+        "gs": 21,
+        "re": 4,
+        "f": 4,
+        "EMC": 48,
+        "BT": 46,
+        "rg": 10,
+        "Tf": 24,
+        "Tm": 46,
+        "Tj": 30,
+        "ET": 46,
+        "TJ": 16,
+        "Tc": 1,
+        "Tw": 1,
+        "q": 2,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "m": 1,
+        "c": 4,
+        "l": 1,
+        "h": 1,
+        "Q": 2
+      },
+      "fonts": [
+        {
+          "resource": "/T1_0",
+          "key": "255:0"
+        },
+        {
+          "resource": "/T1_1",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "267:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "266:0"
+        },
+        {
+          "resource": "/TT2",
+          "key": "265:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 684,
+      "text_bbox": [
+        59.783,
+        49.37,
+        383.087,
+        591.286
+      ],
+      "rect_count": 3,
+      "line_count": 0,
+      "curve_count": 1,
+      "annotations": {
+        "/Link": 10
+      }
+    },
+    {
+      "page": 8,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "q": 3,
+        "ri": 2,
+        "gs": 2,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "BDC": 1,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "EMC": 1
+      },
+      "fonts": [],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "46:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": -1.043,
+          "top": 22.687,
+          "x1": 433.07,
+          "bottom": 649.055,
+          "srcsize": [
+            905,
+            1305
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 0,
+      "text_bbox": null,
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 9,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 37,
+        "BT": 35,
+        "k": 2,
+        "ri": 1,
+        "gs": 4,
+        "Tf": 16,
+        "Tm": 35,
+        "Tj": 8,
+        "ET": 35,
+        "EMC": 37,
+        "q": 5,
+        "g": 1,
+        "TL": 1,
+        "Do": 2,
+        "Q": 5,
+        "TJ": 27,
+        "Tw": 26,
+        "re": 1,
+        "W": 2,
+        "n": 2,
+        "cm": 2,
+        "m": 2,
+        "c": 4,
+        "l": 2,
+        "h": 2,
+        "f": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "267:0"
+        },
+        {
+          "resource": "/TT2",
+          "key": "229:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "50:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": -1.103,
+          "top": 22.687,
+          "x1": 1.07,
+          "bottom": 649.055,
+          "srcsize": [
+            5,
+            1305
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 1980,
+      "text_bbox": [
+        35.96,
+        45.551,
+        398.841,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 1,
+      "annotations": {}
+    },
+    {
+      "page": 10,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 42,
+        "BT": 42,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 25,
+        "Tm": 42,
+        "Tj": 12,
+        "ET": 42,
+        "EMC": 42,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "Tw": 28,
+        "TJ": 30,
+        "Tc": 4
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2293,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.848,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 11,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 40,
+        "BT": 40,
+        "k": 2,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 17,
+        "Tm": 40,
+        "Tj": 10,
+        "ET": 40,
+        "EMC": 40,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "Tw": 27,
+        "TJ": 30,
+        "Tc": 2
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/T1_1",
+          "key": "225:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2140,
+      "text_bbox": [
+        38.88,
+        46.477,
+        403.009,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 12,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 24,
+        "BT": 23,
+        "k": 1,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 10,
+        "Tm": 23,
+        "Tj": 8,
+        "ET": 23,
+        "EMC": 24,
+        "q": 2,
+        "g": 1,
+        "TL": 1,
+        "Do": 2,
+        "Q": 2,
+        "Tw": 13,
+        "TJ": 15,
+        "cm": 1,
+        "Tc": 2
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "58:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 36.0,
+          "top": 242.16,
+          "x1": 396.0,
+          "bottom": 450.72,
+          "srcsize": [
+            750,
+            435
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 1177,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.879,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 13,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 15,
+        "BT": 15,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 8,
+        "Tm": 15,
+        "Tj": 6,
+        "ET": 15,
+        "EMC": 15,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "Tw": 12,
+        "TJ": 9
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 796,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.851,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 14,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "q": 3,
+        "ri": 2,
+        "gs": 2,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "BDC": 1,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "EMC": 1
+      },
+      "fonts": [],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "64:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": -1.227,
+          "top": 22.725,
+          "x1": 432.0,
+          "bottom": 649.128,
+          "srcsize": [
+            903,
+            1306
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 0,
+      "text_bbox": null,
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 15,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 33,
+        "BT": 32,
+        "k": 2,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 15,
+        "Tm": 32,
+        "Tj": 9,
+        "ET": 32,
+        "EMC": 33,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 3,
+        "TJ": 23,
+        "Tw": 22,
+        "Tc": 2,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "m": 1,
+        "c": 4,
+        "l": 1,
+        "h": 1,
+        "f": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "267:0"
+        },
+        {
+          "resource": "/TT2",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 1665,
+      "text_bbox": [
+        35.96,
+        60.93,
+        398.847,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 1,
+      "annotations": {}
+    },
+    {
+      "page": 16,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BT": 2,
+        "BDC": 27,
+        "k": 1,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 19,
+        "Tm": 4,
+        "Tj": 5,
+        "EMC": 27,
+        "ET": 2,
+        "q": 2,
+        "g": 1,
+        "Do": 2,
+        "Q": 2,
+        "Tc": 2,
+        "TJ": 21,
+        "Tw": 16,
+        "TD": 3,
+        "T*": 17,
+        "Td": 2,
+        "cm": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "70:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 35.96,
+          "top": 402.6,
+          "x1": 395.96,
+          "bottom": 582.6,
+          "srcsize": [
+            750,
+            375
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 1562,
+      "text_bbox": [
+        35.96,
+        48.45,
+        398.837,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 17,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 38,
+        "BT": 38,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 14,
+        "Tm": 38,
+        "Tj": 10,
+        "ET": 38,
+        "EMC": 38,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "TJ": 28,
+        "Tw": 26,
+        "Tc": 2
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2279,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.84,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 18,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 39,
+        "BT": 39,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 19,
+        "Tm": 39,
+        "Tj": 13,
+        "ET": 39,
+        "EMC": 39,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "TJ": 26,
+        "Tw": 28,
+        "Tc": 2
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2216,
+      "text_bbox": [
+        35.64,
+        46.477,
+        398.53,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 19,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "q": 7,
+        "ri": 1,
+        "gs": 2,
+        "TL": 1,
+        "Do": 1,
+        "Q": 7,
+        "BDC": 2,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "rg": 1,
+        "cm": 5,
+        "m": 5,
+        "c": 41,
+        "l": 9,
+        "h": 1,
+        "f": 5,
+        "EMC": 2
+      },
+      "fonts": [],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 0,
+      "text_bbox": null,
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 5,
+      "annotations": {}
+    },
+    {
+      "page": 20,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 4,
+        "BT": 2,
+        "k": 3,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 1,
+        "Tm": 2,
+        "Tj": 2,
+        "ET": 2,
+        "EMC": 4,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "re": 1,
+        "f": 1,
+        "m": 1,
+        "c": 4,
+        "l": 7,
+        "h": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1
+      },
+      "fonts": [
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "82:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 30.441,
+          "top": 175.646,
+          "x1": 397.11,
+          "bottom": 480.633,
+          "srcsize": [
+            1005,
+            805
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 53,
+      "text_bbox": [
+        118.523,
+        491.338,
+        313.463,
+        632.298
+      ],
+      "rect_count": 3,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 21,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 39,
+        "BT": 38,
+        "k": 2,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 19,
+        "Tm": 38,
+        "Tj": 13,
+        "ET": 38,
+        "EMC": 39,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 3,
+        "TJ": 25,
+        "Tw": 23,
+        "Tc": 2,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "m": 1,
+        "c": 4,
+        "l": 1,
+        "h": 1,
+        "f": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        },
+        {
+          "resource": "/TT2",
+          "key": "267:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 1760,
+      "text_bbox": [
+        35.96,
+        65.271,
+        398.847,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 1,
+      "annotations": {}
+    },
+    {
+      "page": 22,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 47,
+        "BT": 47,
+        "k": 3,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 21,
+        "Tm": 47,
+        "Tj": 13,
+        "ET": 47,
+        "EMC": 47,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "TJ": 34,
+        "Tw": 29
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "225:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2047,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.84,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 23,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 39,
+        "BT": 39,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 19,
+        "Tm": 39,
+        "Tj": 15,
+        "ET": 39,
+        "EMC": 39,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "TJ": 24,
+        "Tw": 26,
+        "Tc": 2
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2324,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.839,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 24,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 36,
+        "BT": 36,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 14,
+        "Tm": 36,
+        "Tj": 16,
+        "ET": 36,
+        "EMC": 36,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "Tw": 28,
+        "TJ": 20,
+        "Tc": 2
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 1819,
+      "text_bbox": [
+        36.0,
+        46.398,
+        398.89,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 25,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "q": 6,
+        "ri": 3,
+        "gs": 2,
+        "TL": 1,
+        "Do": 1,
+        "Q": 6,
+        "k": 1,
+        "re": 2,
+        "f": 5,
+        "BDC": 2,
+        "W": 1,
+        "n": 1,
+        "rg": 1,
+        "cm": 4,
+        "m": 4,
+        "c": 16,
+        "l": 6,
+        "EMC": 2
+      },
+      "fonts": [],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 0,
+      "text_bbox": null,
+      "rect_count": 3,
+      "line_count": 0,
+      "curve_count": 4,
+      "annotations": {}
+    },
+    {
+      "page": 26,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "q": 3,
+        "ri": 2,
+        "gs": 2,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "BDC": 1,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "EMC": 1
+      },
+      "fonts": [],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "1180:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": -1.096,
+          "top": 23.76,
+          "x1": 432.0,
+          "bottom": 649.098,
+          "srcsize": [
+            903,
+            1303
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 0,
+      "text_bbox": null,
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 27,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 38,
+        "BT": 37,
+        "k": 2,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 20,
+        "Tm": 37,
+        "Tj": 14,
+        "ET": 37,
+        "EMC": 38,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 3,
+        "TJ": 23,
+        "Tc": 5,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "m": 1,
+        "c": 4,
+        "l": 1,
+        "h": 1,
+        "f": 1,
+        "Tw": 27
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "267:0"
+        },
+        {
+          "resource": "/TT2",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 1793,
+      "text_bbox": [
+        35.493,
+        65.271,
+        398.902,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 1,
+      "annotations": {}
+    },
+    {
+      "page": 28,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 30,
+        "BT": 29,
+        "k": 1,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 18,
+        "Tm": 29,
+        "Tj": 14,
+        "ET": 29,
+        "EMC": 30,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "TJ": 15,
+        "Tw": 12,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "270:0"
+        },
+        {
+          "resource": "/C2_1",
+          "key": "246:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "104:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 36.0,
+          "top": 190.08,
+          "x1": 396.0,
+          "bottom": 362.16,
+          "srcsize": [
+            750,
+            359
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 1734,
+      "text_bbox": [
+        36.0,
+        46.477,
+        398.877,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 29,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 40,
+        "BT": 40,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 18,
+        "Tm": 40,
+        "Tj": 9,
+        "ET": 40,
+        "EMC": 40,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "Tw": 32,
+        "TJ": 31,
+        "Tc": 4
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2320,
+      "text_bbox": [
+        34.56,
+        46.477,
+        397.461,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 30,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BT": 2,
+        "BDC": 40,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 28,
+        "Tm": 2,
+        "Tj": 13,
+        "EMC": 40,
+        "ET": 2,
+        "q": 1,
+        "g": 1,
+        "Do": 1,
+        "Q": 1,
+        "Tw": 25,
+        "Td": 8,
+        "TD": 8,
+        "TJ": 31,
+        "T*": 22,
+        "Tc": 2
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/C2_1",
+          "key": "1332:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2265,
+      "text_bbox": [
+        36.0,
+        46.418,
+        400.849,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 31,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 12,
+        "BT": 10,
+        "k": 1,
+        "ri": 1,
+        "gs": 4,
+        "Tf": 7,
+        "Tm": 10,
+        "Tj": 6,
+        "ET": 10,
+        "EMC": 12,
+        "q": 5,
+        "g": 1,
+        "TL": 1,
+        "Do": 3,
+        "Q": 5,
+        "re": 2,
+        "W": 2,
+        "n": 2,
+        "cm": 2,
+        "TJ": 4,
+        "Tw": 4
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "270:0"
+        },
+        {
+          "resource": "/C2_1",
+          "key": "246:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "112:0"
+        },
+        {
+          "resource": "/Im1",
+          "key": "114:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 32.389,
+          "top": 40.08,
+          "x1": 398.42,
+          "bottom": 261.282,
+          "srcsize": [
+            763,
+            461
+          ],
+          "bits": 8
+        },
+        {
+          "x0": 37.589,
+          "top": 357.88,
+          "x1": 398.968,
+          "bottom": 530.378,
+          "srcsize": [
+            753,
+            360
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 570,
+      "text_bbox": [
+        36.43,
+        268.798,
+        400.686,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 32,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "q": 3,
+        "ri": 2,
+        "gs": 2,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "BDC": 1,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "EMC": 1
+      },
+      "fonts": [],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "118:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": -1.105,
+          "top": 22.578,
+          "x1": 433.228,
+          "bottom": 649.088,
+          "srcsize": [
+            905,
+            1306
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 0,
+      "text_bbox": null,
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 33,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 38,
+        "BT": 37,
+        "k": 2,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 17,
+        "Tm": 37,
+        "Tj": 13,
+        "ET": 37,
+        "EMC": 38,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 3,
+        "TJ": 24,
+        "Tw": 22,
+        "Tc": 2,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "m": 1,
+        "c": 4,
+        "l": 1,
+        "h": 1,
+        "f": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "267:0"
+        },
+        {
+          "resource": "/TT2",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 1830,
+      "text_bbox": [
+        36.0,
+        65.271,
+        398.89,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 1,
+      "annotations": {}
+    },
+    {
+      "page": 34,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 33,
+        "BT": 32,
+        "k": 1,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 13,
+        "Tm": 32,
+        "Tj": 12,
+        "ET": 32,
+        "EMC": 33,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "Tw": 26,
+        "TJ": 20,
+        "Tc": 2,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "1348:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "1347:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "1345:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "1346:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "1372:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 36.0,
+          "top": 260.04,
+          "x1": 396.0,
+          "bottom": 462.881,
+          "srcsize": [
+            751,
+            423
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 1448,
+      "text_bbox": [
+        36.0,
+        46.518,
+        398.882,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 35,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 42,
+        "BT": 42,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 24,
+        "Tm": 42,
+        "Tj": 15,
+        "ET": 42,
+        "EMC": 42,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "Tw": 34,
+        "TJ": 27,
+        "Tc": 2
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2335,
+      "text_bbox": [
+        35.8,
+        46.517,
+        398.689,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 36,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 22,
+        "BT": 21,
+        "k": 1,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 9,
+        "Tm": 21,
+        "Tj": 11,
+        "ET": 21,
+        "EMC": 22,
+        "q": 2,
+        "g": 1,
+        "TL": 1,
+        "Do": 2,
+        "Q": 2,
+        "Tw": 10,
+        "TJ": 10,
+        "cm": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/C2_1",
+          "key": "270:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "130:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 36.84,
+          "top": 154.8,
+          "x1": 393.026,
+          "bottom": 416.104,
+          "srcsize": [
+            743,
+            545
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 1038,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.829,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 37,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 36,
+        "BT": 35,
+        "k": 1,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 14,
+        "Tm": 35,
+        "Tj": 13,
+        "ET": 35,
+        "EMC": 36,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "Tc": 2,
+        "TJ": 22,
+        "Tw": 22,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "134:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 35.96,
+          "top": 358.2,
+          "x1": 395.96,
+          "bottom": 448.92,
+          "srcsize": [
+            750,
+            189
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 1822,
+      "text_bbox": [
+        35.96,
+        48.45,
+        398.843,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 38,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "q": 3,
+        "ri": 3,
+        "gs": 3,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "BDC": 6,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "EMC": 6,
+        "BT": 5,
+        "k": 1,
+        "Tf": 4,
+        "Tm": 5,
+        "Tj": 5,
+        "ET": 5
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "270:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "138:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 0.0,
+          "top": 23.76,
+          "x1": 433.131,
+          "bottom": 649.16,
+          "srcsize": [
+            903,
+            1303
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 169,
+      "text_bbox": [
+        38.343,
+        569.818,
+        397.255,
+        589.818
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 39,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 36,
+        "BT": 35,
+        "k": 2,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 22,
+        "Tm": 35,
+        "Tj": 12,
+        "ET": 35,
+        "EMC": 36,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 3,
+        "Tw": 21,
+        "TJ": 23,
+        "Tc": 2,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "m": 1,
+        "c": 4,
+        "l": 1,
+        "h": 1,
+        "f": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        },
+        {
+          "resource": "/TT2",
+          "key": "267:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 1685,
+      "text_bbox": [
+        36.0,
+        65.271,
+        398.89,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 1,
+      "annotations": {}
+    },
+    {
+      "page": 40,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 38,
+        "BT": 38,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 12,
+        "Tm": 38,
+        "Tj": 7,
+        "ET": 38,
+        "EMC": 38,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "Tw": 20,
+        "TJ": 31
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2331,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.836,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 41,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 20,
+        "BT": 19,
+        "k": 1,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 10,
+        "Tm": 19,
+        "Tj": 8,
+        "ET": 19,
+        "EMC": 20,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "TJ": 11,
+        "Tw": 8,
+        "Tc": 2,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "146:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 34.823,
+          "top": 46.08,
+          "x1": 396.988,
+          "bottom": 305.004,
+          "srcsize": [
+            755,
+            540
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 1054,
+      "text_bbox": [
+        35.96,
+        315.658,
+        398.842,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 42,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 47,
+        "BT": 47,
+        "k": 7,
+        "ri": 1,
+        "gs": 8,
+        "Tf": 20,
+        "Tm": 47,
+        "Tj": 13,
+        "ET": 47,
+        "EMC": 47,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "Tw": 36,
+        "TJ": 34
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "278:0"
+        },
+        {
+          "resource": "/TT2",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2463,
+      "text_bbox": [
+        35.96,
+        48.925,
+        398.837,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 43,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 41,
+        "BT": 41,
+        "k": 3,
+        "ri": 1,
+        "gs": 4,
+        "Tf": 23,
+        "Tm": 41,
+        "Tj": 14,
+        "ET": 41,
+        "EMC": 41,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "TJ": 27,
+        "Tw": 26,
+        "Tc": 2
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        },
+        {
+          "resource": "/TT2",
+          "key": "278:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2214,
+      "text_bbox": [
+        35.96,
+        48.925,
+        398.856,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 44,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "q": 3,
+        "ri": 2,
+        "gs": 2,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "BDC": 1,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "EMC": 1
+      },
+      "fonts": [],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "1175:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": -1.077,
+          "top": 23.76,
+          "x1": 432.0,
+          "bottom": 649.158,
+          "srcsize": [
+            903,
+            1303
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 0,
+      "text_bbox": null,
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 45,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 36,
+        "BT": 35,
+        "k": 2,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 14,
+        "Tm": 35,
+        "Tj": 16,
+        "ET": 35,
+        "EMC": 36,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 3,
+        "Tw": 27,
+        "TJ": 19,
+        "Tc": 2,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "m": 1,
+        "c": 4,
+        "l": 1,
+        "h": 1,
+        "f": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        },
+        {
+          "resource": "/TT2",
+          "key": "267:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 1805,
+      "text_bbox": [
+        36.0,
+        65.271,
+        398.901,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 1,
+      "annotations": {}
+    },
+    {
+      "page": 46,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 53,
+        "BT": 53,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 29,
+        "Tm": 53,
+        "Tj": 23,
+        "ET": 53,
+        "EMC": 53,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "Tw": 36,
+        "TJ": 30,
+        "Tc": 2
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2343,
+      "text_bbox": [
+        35.96,
+        46.444,
+        398.84,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 47,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 27,
+        "BT": 26,
+        "k": 1,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 19,
+        "Tm": 26,
+        "Tj": 12,
+        "ET": 26,
+        "EMC": 27,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "TJ": 14,
+        "Tc": 4,
+        "Tw": 16,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "162:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 34.977,
+          "top": 45.4,
+          "x1": 397.041,
+          "bottom": 273.24,
+          "srcsize": [
+            755,
+            475
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 1326,
+      "text_bbox": [
+        36.0,
+        282.363,
+        398.894,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 48,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 41,
+        "BT": 41,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 22,
+        "Tm": 41,
+        "Tj": 11,
+        "ET": 41,
+        "EMC": 41,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "Tw": 35,
+        "TJ": 30
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2275,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.84,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 49,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 27,
+        "BT": 27,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 14,
+        "Tm": 27,
+        "Tj": 10,
+        "ET": 27,
+        "EMC": 27,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "Tw": 18,
+        "TJ": 17
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 1667,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.864,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 50,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "q": 3,
+        "ri": 2,
+        "gs": 2,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "BDC": 1,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "EMC": 1
+      },
+      "fonts": [],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "170:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": -1.08,
+          "top": 23.039,
+          "x1": 433.08,
+          "bottom": 649.199,
+          "srcsize": [
+            905,
+            1305
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 0,
+      "text_bbox": null,
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 51,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 35,
+        "BT": 34,
+        "k": 2,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 20,
+        "Tm": 34,
+        "Tj": 9,
+        "ET": 34,
+        "EMC": 35,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 3,
+        "TJ": 25,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "m": 1,
+        "c": 4,
+        "l": 1,
+        "h": 1,
+        "f": 1,
+        "Tw": 22,
+        "Tc": 2
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "270:0"
+        },
+        {
+          "resource": "/C2_1",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "267:0"
+        },
+        {
+          "resource": "/TT2",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 1775,
+      "text_bbox": [
+        36.0,
+        76.791,
+        398.883,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 1,
+      "annotations": {}
+    },
+    {
+      "page": 52,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 15,
+        "BT": 14,
+        "k": 1,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 8,
+        "Tm": 14,
+        "Tj": 6,
+        "ET": 14,
+        "EMC": 15,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "Tw": 11,
+        "TJ": 8,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/C2_1",
+          "key": "270:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "176:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 30.841,
+          "top": 210.685,
+          "x1": 401.014,
+          "bottom": 563.466,
+          "srcsize": [
+            772,
+            735
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 769,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.836,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 53,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 49,
+        "BT": 49,
+        "k": 2,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 20,
+        "Tm": 49,
+        "Tj": 12,
+        "ET": 49,
+        "EMC": 49,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "Tw": 33,
+        "TJ": 37,
+        "Tc": 2
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/T1_1",
+          "key": "225:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 1898,
+      "text_bbox": [
+        35.96,
+        45.4,
+        401.851,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 54,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 21,
+        "BT": 20,
+        "k": 1,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 12,
+        "Tm": 20,
+        "Tj": 7,
+        "ET": 20,
+        "EMC": 21,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "TJ": 13,
+        "Tw": 11,
+        "Tc": 2,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "182:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 38.04,
+          "top": 300.448,
+          "x1": 393.0,
+          "bottom": 583.08,
+          "srcsize": [
+            740,
+            589
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 1077,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.84,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 55,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 40,
+        "BT": 40,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 26,
+        "Tm": 40,
+        "Tj": 9,
+        "ET": 40,
+        "EMC": 40,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "TJ": 31,
+        "Tw": 24,
+        "Tc": 4
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2284,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.85,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 56,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 24,
+        "BT": 23,
+        "k": 1,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 9,
+        "Tm": 23,
+        "Tj": 8,
+        "ET": 23,
+        "EMC": 24,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "Tw": 19,
+        "TJ": 15,
+        "Tc": 2,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "188:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 36.0,
+          "top": 95.12,
+          "x1": 396.0,
+          "bottom": 297.61,
+          "srcsize": [
+            750,
+            422
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 1298,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.847,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 57,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 4,
+        "BT": 1,
+        "k": 2,
+        "ri": 2,
+        "gs": 3,
+        "Tf": 1,
+        "Tm": 1,
+        "Tj": 1,
+        "ET": 1,
+        "EMC": 4,
+        "q": 7,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 7,
+        "re": 2,
+        "f": 6,
+        "W": 1,
+        "n": 1,
+        "rg": 1,
+        "cm": 5,
+        "m": 5,
+        "c": 41,
+        "l": 9,
+        "h": 1
+      },
+      "fonts": [
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2,
+      "text_bbox": [
+        211.043,
+        623.298,
+        220.961,
+        632.298
+      ],
+      "rect_count": 3,
+      "line_count": 0,
+      "curve_count": 5,
+      "annotations": {}
+    },
+    {
+      "page": 58,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "q": 3,
+        "ri": 2,
+        "gs": 2,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "BDC": 1,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "EMC": 1
+      },
+      "fonts": [],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "196:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": -1.003,
+          "top": 22.582,
+          "x1": 432.0,
+          "bottom": 649.155,
+          "srcsize": [
+            903,
+            1306
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 0,
+      "text_bbox": null,
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 59,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 36,
+        "BT": 35,
+        "k": 2,
+        "ri": 1,
+        "gs": 3,
+        "Tf": 16,
+        "Tm": 35,
+        "Tj": 10,
+        "ET": 35,
+        "EMC": 36,
+        "q": 3,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 3,
+        "Tw": 23,
+        "TJ": 25,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "m": 1,
+        "c": 4,
+        "l": 1,
+        "h": 1,
+        "f": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        },
+        {
+          "resource": "/TT2",
+          "key": "267:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 1960,
+      "text_bbox": [
+        36.0,
+        76.791,
+        398.885,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 1,
+      "annotations": {}
+    },
+    {
+      "page": 60,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 40,
+        "BT": 40,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 20,
+        "Tm": 40,
+        "Tj": 13,
+        "ET": 40,
+        "EMC": 40,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "Tw": 27,
+        "TJ": 27,
+        "Tc": 4
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 2244,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.851,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 61,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 31,
+        "BT": 31,
+        "k": 1,
+        "ri": 1,
+        "gs": 2,
+        "Tf": 16,
+        "Tm": 31,
+        "Tj": 11,
+        "ET": 31,
+        "EMC": 31,
+        "q": 1,
+        "g": 1,
+        "TL": 1,
+        "Do": 1,
+        "Q": 1,
+        "TJ": 20,
+        "Tw": 20
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 1657,
+      "text_bbox": [
+        35.96,
+        46.477,
+        398.852,
+        632.298
+      ],
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 62,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "q": 3,
+        "ri": 2,
+        "gs": 2,
+        "TL": 1,
+        "Do": 2,
+        "Q": 3,
+        "BDC": 1,
+        "re": 1,
+        "W": 1,
+        "n": 1,
+        "cm": 1,
+        "EMC": 1
+      },
+      "fonts": [],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "206:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": -1.381,
+          "top": 23.76,
+          "x1": 432.0,
+          "bottom": 649.406,
+          "srcsize": [
+            967,
+            1396
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 0,
+      "text_bbox": null,
+      "rect_count": 2,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {}
+    },
+    {
+      "page": 63,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 34,
+        "BT": 32,
+        "k": 6,
+        "ri": 1,
+        "gs": 9,
+        "Tf": 9,
+        "Tm": 32,
+        "Tj": 12,
+        "ET": 32,
+        "EMC": 35,
+        "q": 11,
+        "g": 2,
+        "TL": 2,
+        "Do": 2,
+        "Q": 11,
+        "TJ": 20,
+        "Tw": 22,
+        "re": 11,
+        "W": 2,
+        "n": 2,
+        "cm": 7,
+        "m": 66,
+        "c": 574,
+        "l": 206,
+        "h": 39,
+        "f": 7,
+        "BMC": 1,
+        "rg": 1
+      },
+      "fonts": [
+        {
+          "resource": "/C2_0",
+          "key": "246:0"
+        },
+        {
+          "resource": "/T1_0",
+          "key": "253:0"
+        },
+        {
+          "resource": "/TT0",
+          "key": "256:0"
+        },
+        {
+          "resource": "/TT1",
+          "key": "229:0"
+        }
+      ],
+      "images": [],
+      "plumber_images": [],
+      "char_count": 1433,
+      "text_bbox": [
+        40.34,
+        186.08,
+        394.54,
+        632.298
+      ],
+      "rect_count": 11,
+      "line_count": 0,
+      "curve_count": 62,
+      "annotations": {
+        "/Link": 2
+      }
+    },
+    {
+      "page": 64,
+      "mediabox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "cropbox": [
+        0.0,
+        0.0,
+        432.0,
+        648.0
+      ],
+      "rotate": 0,
+      "content_streams": 1,
+      "operations": {
+        "BDC": 1,
+        "q": 1,
+        "gs": 1,
+        "ri": 1,
+        "cm": 1,
+        "Do": 1,
+        "Q": 1,
+        "EMC": 1
+      },
+      "fonts": [],
+      "images": [
+        {
+          "resource": "/Im0",
+          "key": "216:0"
+        }
+      ],
+      "plumber_images": [
+        {
+          "x0": 0.0,
+          "top": 0.0,
+          "x1": 432.0,
+          "bottom": 648.0,
+          "srcsize": [
+            901,
+            1351
+          ],
+          "bits": 8
+        }
+      ],
+      "char_count": 0,
+      "text_bbox": null,
+      "rect_count": 0,
+      "line_count": 0,
+      "curve_count": 0,
+      "annotations": {
+        "/Link": 1
+      }
+    }
+  ]
+}

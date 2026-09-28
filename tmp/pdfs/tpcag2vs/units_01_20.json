@@ -1,0 +1,1890 @@
+﻿[
+  {
+    "id": "p01_b001_r00",
+    "page": 1,
+    "block_id": "p01_b001",
+    "bbox": [
+      226.434,
+      550.045,
+      400.651,
+      589.372
+    ],
+    "style": "bold_roman",
+    "size": 21.0,
+    "color": 2301728,
+    "source": "Robert (Bob) Neves",
+    "translation": ""
+  },
+  {
+    "id": "p01_b001_r01",
+    "page": 1,
+    "block_id": "p01_b001",
+    "bbox": [
+      226.434,
+      550.045,
+      400.651,
+      589.372
+    ],
+    "style": "normal_roman",
+    "size": 13.0,
+    "color": 2301728,
+    "source": "Reliability Assessment Solutions Inc.",
+    "translation": ""
+  },
+  {
+    "id": "p01_b002_r00",
+    "page": 1,
+    "block_id": "p01_b002",
+    "bbox": [
+      82.769,
+      108.478,
+      352.61,
+      170.595
+    ],
+    "style": "bold_roman",
+    "size": 44.0,
+    "color": 2301728,
+    "source": "Via Structures",
+    "translation": ""
+  },
+  {
+    "id": "p01_b002_r01",
+    "page": 1,
+    "block_id": "p01_b002",
+    "bbox": [
+      82.769,
+      108.478,
+      352.61,
+      170.595
+    ],
+    "style": "normal_roman",
+    "size": 13.0,
+    "color": 2301728,
+    "source": "Reflow Process Survivability, Reliability, and Robustness",
+    "translation": ""
+  },
+  {
+    "id": "p02_b000_r00",
+    "page": 2,
+    "block_id": "p02_b000",
+    "bbox": [
+      59.342,
+      116.003,
+      378.298,
+      148.619
+    ],
+    "style": "bold_roman",
+    "size": 21.0,
+    "color": 2301728,
+    "source": "The Printed Circuit Assembler’s Guide to...TM",
+    "translation": ""
+  },
+  {
+    "id": "p02_b001_r00",
+    "page": 2,
+    "block_id": "p02_b001",
+    "bbox": [
+      165.823,
+      145.751,
+      267.524,
+      171.119
+    ],
+    "style": "bold_roman",
+    "size": 21.0,
+    "color": 2301728,
+    "source": "Via Structures",
+    "translation": ""
+  },
+  {
+    "id": "p02_b002_r00",
+    "page": 2,
+    "block_id": "p02_b002",
+    "bbox": [
+      101.086,
+      180.793,
+      332.262,
+      197.369
+    ],
+    "style": "normal_italic",
+    "size": 12.5,
+    "color": 2301728,
+    "source": "Reflow Process Survivability, Reliability, and Robustness",
+    "translation": ""
+  },
+  {
+    "id": "p02_b003_r00",
+    "page": 2,
+    "block_id": "p02_b003",
+    "bbox": [
+      170.335,
+      218.349,
+      263.014,
+      230.369
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "by Robert (Bob) Neves",
+    "translation": ""
+  },
+  {
+    "id": "p02_b004_r00",
+    "page": 2,
+    "block_id": "p02_b004",
+    "bbox": [
+      149.301,
+      242.301,
+      284.047,
+      253.119
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Reliability Assessment Solutions Inc.",
+    "translation": ""
+  },
+  {
+    "id": "p02_b005_r00",
+    "page": 2,
+    "block_id": "p02_b005",
+    "bbox": [
+      155.354,
+      266.301,
+      277.995,
+      277.119
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "© 2026 IPC Publishing Group Inc.",
+    "translation": ""
+  },
+  {
+    "id": "p02_b006_r00",
+    "page": 2,
+    "block_id": "p02_b006",
+    "bbox": [
+      181.993,
+      278.301,
+      251.355,
+      289.119
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "All rights reserved.",
+    "translation": ""
+  },
+  {
+    "id": "p02_b007_r00",
+    "page": 2,
+    "block_id": "p02_b007",
+    "bbox": [
+      168.718,
+      314.301,
+      264.63,
+      325.119
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "IPC Publishing Group, Inc.",
+    "translation": ""
+  },
+  {
+    "id": "p02_b008_r00",
+    "page": 2,
+    "block_id": "p02_b008",
+    "bbox": [
+      157.194,
+      326.301,
+      276.154,
+      361.119
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "dba: I-Connect007 3000 Lakeside Drive, Suite 105N Bannockburn, IL 60015",
+    "translation": ""
+  },
+  {
+    "id": "p02_b009_r00",
+    "page": 2,
+    "block_id": "p02_b009",
+    "bbox": [
+      206.117,
+      362.301,
+      227.231,
+      373.119
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "U.S.A.",
+    "translation": ""
+  },
+  {
+    "id": "p02_b010_r00",
+    "page": 2,
+    "block_id": "p02_b010",
+    "bbox": [
+      170.559,
+      398.301,
+      262.791,
+      421.119
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "ISBN: 978-1-959894-29-2",
+    "translation": ""
+  },
+  {
+    "id": "p03_b000_r00",
+    "page": 3,
+    "block_id": "p03_b000",
+    "bbox": [
+      107.586,
+      253.723,
+      323.641,
+      265.594
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Visit I-007eBooks.com for more books in this series.",
+    "translation": ""
+  },
+  {
+    "id": "p03_b001_r00",
+    "page": 3,
+    "block_id": "p03_b001",
+    "bbox": [
+      177.621,
+      409.043,
+      253.635,
+      420.914
+    ],
+    "style": "normal_roman",
+    "size": 9.0,
+    "color": 1990302,
+    "source": "I-Connect007.com",
+    "translation": ""
+  },
+  {
+    "id": "p04_b000_r00",
+    "page": 4,
+    "block_id": "p04_b000",
+    "bbox": [
+      162.421,
+      83.485,
+      301.348,
+      117.54
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Dennis Fritz, Consultant",
+    "translation": ""
+  },
+  {
+    "id": "p04_b000_r01",
+    "page": 4,
+    "block_id": "p04_b000",
+    "bbox": [
+      162.421,
+      83.485,
+      301.348,
+      117.54
+    ],
+    "style": "normal_roman",
+    "size": 12.0,
+    "color": 2301728,
+    "source": "Fritz Consulting",
+    "translation": ""
+  },
+  {
+    "id": "p04_b001_r00",
+    "page": 4,
+    "block_id": "p04_b001",
+    "bbox": [
+      35.28,
+      122.04,
+      389.609,
+      222.73
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Dennis Fritz is a veteran electronics industry professional with more than 50 years of experience in printed circuit boards, semiconductor materials, and defense electronics manufacturing. He’s currently engaged in part-time consulting work that focuses on enabling the reliable manufacture of defense electronics using modern lead-free solder technologies.",
+    "translation": ""
+  },
+  {
+    "id": "p04_b002_r00",
+    "page": 4,
+    "block_id": "p04_b002",
+    "bbox": [
+      35.28,
+      226.54,
+      389.625,
+      314.73
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Fritz retired from MacDermid and Science Applications International Corporation (SAIC), where he worked extensively on assessing the impact of leadfree initiatives on defense electronics. He also served as an independent technology consultant, specializing in market research, technology forecasting, and industry roadmapping, including editing the Organic Board Fabrication sections of multiple Global Electronics Association (formerly IPC) Technology Roadmaps.",
+    "translation": ""
+  },
+  {
+    "id": "p04_b003_r00",
+    "page": 4,
+    "block_id": "p04_b003",
+    "bbox": [
+      35.28,
+      318.54,
+      389.618,
+      369.23
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Still an active contributor to the Global Electronics Association, Fritz serves on the Association’s Hall of Fame Council. He began his career in 1972 with DuPont’s RistonTM Division and later held leadership roles in sales and marketing at MacDermid.",
+    "translation": ""
+  },
+  {
+    "id": "p04_b004_r00",
+    "page": 4,
+    "block_id": "p04_b004",
+    "bbox": [
+      35.28,
+      373.04,
+      387.002,
+      398.73
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "He earned a BS in chemical engineering from Rose-Hulman Institute of Technology and an MBA in marketing from the University of Delaware.",
+    "translation": ""
+  },
+  {
+    "id": "p04_b005_r00",
+    "page": 4,
+    "block_id": "p04_b005",
+    "bbox": [
+      163.8,
+      415.985,
+      325.167,
+      464.04
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Todd MacFadden, Principal Development Engineer",
+    "translation": ""
+  },
+  {
+    "id": "p04_b005_r01",
+    "page": 4,
+    "block_id": "p04_b005",
+    "bbox": [
+      163.8,
+      415.985,
+      325.167,
+      464.04
+    ],
+    "style": "normal_roman",
+    "size": 12.0,
+    "color": 2301728,
+    "source": "BOSE",
+    "translation": ""
+  },
+  {
+    "id": "p04_b006_r00",
+    "page": 4,
+    "block_id": "p04_b006",
+    "bbox": [
+      35.28,
+      469.54,
+      389.625,
+      612.73
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Todd MacFadden is a principal development engineer at Bose, where he has worked for 21 years. He supports the evaluation and adoption of new microelectronic technologies for wearable products, and he leads technical evaluations of competitors’ products. Prior to Bose, MacFadden worked for 10 years with nonprofit environmental organizations to promote sustainability. He has a master’s in chemical engineering from UMass Lowell and bachelor’s degrees in political science and music from the University of Colorado Boulder. Away from his laptop, he loves photography, classical music, bicycling, and running.",
+    "translation": ""
+  },
+  {
+    "id": "p04_b007_r00",
+    "page": 4,
+    "block_id": "p04_b007",
+    "bbox": [
+      35.28,
+      30.335,
+      209.605,
+      66.51
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Peer Reviewers",
+    "translation": ""
+  },
+  {
+    "id": "p04_b008_r00",
+    "page": 4,
+    "block_id": "p04_b008",
+    "bbox": [
+      35.28,
+      68.554,
+      386.991,
+      80.398
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "This book has been reviewed for technical accuracy by the following subject matter experts.",
+    "translation": ""
+  },
+  {
+    "id": "p05_b000_r00",
+    "page": 5,
+    "block_id": "p05_b000",
+    "bbox": [
+      45.0,
+      83.335,
+      223.65,
+      283.08
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Robert (Bob) Neves, Founder",
+    "translation": ""
+  },
+  {
+    "id": "p05_b000_r01",
+    "page": 5,
+    "block_id": "p05_b000",
+    "bbox": [
+      45.0,
+      83.335,
+      223.65,
+      283.08
+    ],
+    "style": "normal_roman",
+    "size": 12.0,
+    "color": 2301728,
+    "source": "Reliability Assessment Solutions Inc.",
+    "translation": ""
+  },
+  {
+    "id": "p05_b000_r02",
+    "page": 5,
+    "block_id": "p05_b000",
+    "bbox": [
+      45.0,
+      83.335,
+      223.65,
+      283.08
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Bob Neves is chair and CTO of Reliability Assessment Solutions Inc., manufacturer of the HATS2, a via structure and solder joint reliability and robustness tester. He is also the founder of Microtek Laboratories, an independent test facility with operations in Jiangsu, China, and California, USA. Previously, he served as president of IRTS, manufacturer of the original HATS tester.",
+    "translation": ""
+  },
+  {
+    "id": "p05_b001_r00",
+    "page": 5,
+    "block_id": "p05_b001",
+    "bbox": [
+      45.0,
+      288.39,
+      399.334,
+      371.58
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "A recognized leader in the electronics industry, Neves has served as chair of the Global Electronics Association (formerly IPC) Board of Directors. He was inducted into the Association’s Hall of Fame, its highest lifetime honor, and has received both the Global Electronics Association’s President's Award and the Dieter Bergman Fellowship Award in recognition of his long-term contributions to the industry.",
+    "translation": ""
+  },
+  {
+    "id": "p05_b002_r00",
+    "page": 5,
+    "block_id": "p05_b002",
+    "bbox": [
+      45.0,
+      376.89,
+      399.336,
+      460.08
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Throughout his career, Neves has held numerous leadership positions within the Global Electronics Association, including chairing the Technology Advancement Executive Committee (TAEC), the Rigid Board General Committee, the HDI General Committee, the Rigid Board Test Methods Task Group, and the Laboratory Qualifications (IPC-QL-653) Committee. He has participated in more than 50 Association technical committees.",
+    "translation": ""
+  },
+  {
+    "id": "p05_b003_r00",
+    "page": 5,
+    "block_id": "p05_b003",
+    "bbox": [
+      45.0,
+      465.39,
+      399.331,
+      520.58
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Internationally, he served as chair of IEC TC91 Working Group 10, Printed Wiring Test Methods, and was a member of IEC TC91 working groups for printed circuit boards and copper-clad laminates. He also served as chair of the California Circuits Association.",
+    "translation": ""
+  },
+  {
+    "id": "p05_b004_r00",
+    "page": 5,
+    "block_id": "p05_b004",
+    "bbox": [
+      45.0,
+      525.89,
+      399.33,
+      609.08
+    ],
+    "style": "normal_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Neves has authored dozens of technical papers and articles on reliability, testing, test methods, and failure analysis. He is the author of the PCB Acceptability section in the sixth edition of Coombs' Printed Circuits Handbook. In addition, he has taught numerous industry courses and provided consulting services focused on the testing, reliability, and failure analysis of electronic systems.",
+    "translation": ""
+  },
+  {
+    "id": "p05_b005_r00",
+    "page": 5,
+    "block_id": "p05_b005",
+    "bbox": [
+      45.0,
+      30.335,
+      229.573,
+      66.51
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Meet the Author",
+    "translation": ""
+  },
+  {
+    "id": "p07_b000_r00",
+    "page": 7,
+    "block_id": "p07_b000",
+    "bbox": [
+      86.375,
+      92.057,
+      376.87,
+      145.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 1",
+    "translation": ""
+  },
+  {
+    "id": "p07_b000_r01",
+    "page": 7,
+    "block_id": "p07_b000",
+    "bbox": [
+      86.375,
+      92.057,
+      376.87,
+      145.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "The Three R’s: Reflow Process Survivability, Reliability, and Robustness",
+    "translation": ""
+  },
+  {
+    "id": "p07_b001_r00",
+    "page": 7,
+    "block_id": "p07_b001",
+    "bbox": [
+      86.375,
+      150.803,
+      351.855,
+      205.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 2",
+    "translation": ""
+  },
+  {
+    "id": "p07_b001_r01",
+    "page": 7,
+    "block_id": "p07_b001",
+    "bbox": [
+      86.375,
+      150.803,
+      351.855,
+      205.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "What High Reliability Means When It Comes to Via Structures",
+    "translation": ""
+  },
+  {
+    "id": "p07_b002_r00",
+    "page": 7,
+    "block_id": "p07_b002",
+    "bbox": [
+      86.375,
+      213.057,
+      313.367,
+      265.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 3",
+    "translation": ""
+  },
+  {
+    "id": "p07_b002_r01",
+    "page": 7,
+    "block_id": "p07_b002",
+    "bbox": [
+      86.375,
+      213.057,
+      313.367,
+      265.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "Robustness Testing: Faster Than Real Life, and Sometimes Misleading",
+    "translation": ""
+  },
+  {
+    "id": "p07_b003_r00",
+    "page": 7,
+    "block_id": "p07_b003",
+    "bbox": [
+      86.375,
+      270.803,
+      252.709,
+      325.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 4",
+    "translation": ""
+  },
+  {
+    "id": "p07_b003_r01",
+    "page": 7,
+    "block_id": "p07_b003",
+    "bbox": [
+      86.375,
+      270.803,
+      252.709,
+      325.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "Reflow Process Survivability: The Test That Has to Come First",
+    "translation": ""
+  },
+  {
+    "id": "p07_b004_r00",
+    "page": 7,
+    "block_id": "p07_b004",
+    "bbox": [
+      86.375,
+      337.057,
+      376.493,
+      389.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 5",
+    "translation": ""
+  },
+  {
+    "id": "p07_b004_r01",
+    "page": 7,
+    "block_id": "p07_b004",
+    "bbox": [
+      86.375,
+      337.057,
+      376.493,
+      389.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "The Microsection: Still Useful, No Longer the Reliability Tool It Once Was",
+    "translation": ""
+  },
+  {
+    "id": "p07_b005_r00",
+    "page": 7,
+    "block_id": "p07_b005",
+    "bbox": [
+      86.375,
+      399.057,
+      383.086,
+      431.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 6",
+    "translation": ""
+  },
+  {
+    "id": "p07_b005_r01",
+    "page": 7,
+    "block_id": "p07_b005",
+    "bbox": [
+      86.375,
+      399.057,
+      383.086,
+      431.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "Performance-Based Assessment: The HATS2 Test System",
+    "translation": ""
+  },
+  {
+    "id": "p07_b006_r00",
+    "page": 7,
+    "block_id": "p07_b006",
+    "bbox": [
+      86.375,
+      440.057,
+      327.186,
+      472.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 7",
+    "translation": ""
+  },
+  {
+    "id": "p07_b006_r01",
+    "page": 7,
+    "block_id": "p07_b006",
+    "bbox": [
+      86.375,
+      440.057,
+      327.186,
+      472.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "Daisy Chains: What They See, What They Miss",
+    "translation": ""
+  },
+  {
+    "id": "p07_b007_r00",
+    "page": 7,
+    "block_id": "p07_b007",
+    "bbox": [
+      86.375,
+      481.057,
+      378.146,
+      513.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Chapter 8",
+    "translation": ""
+  },
+  {
+    "id": "p07_b007_r01",
+    "page": 7,
+    "block_id": "p07_b007",
+    "bbox": [
+      86.375,
+      481.057,
+      378.146,
+      513.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "Single Via Structure Testing: Watching the Failure Begin",
+    "translation": ""
+  },
+  {
+    "id": "p07_b008_r00",
+    "page": 7,
+    "block_id": "p07_b008",
+    "bbox": [
+      86.375,
+      523.057,
+      310.119,
+      557.286
+    ],
+    "style": "bold_roman",
+    "size": 11.0,
+    "color": 809812,
+    "source": "Conclusion",
+    "translation": ""
+  },
+  {
+    "id": "p07_b008_r01",
+    "page": 7,
+    "block_id": "p07_b008",
+    "bbox": [
+      86.375,
+      523.057,
+      310.119,
+      557.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "Solutions: A Short Challenge to the Reader",
+    "translation": ""
+  },
+  {
+    "id": "p07_b009_r00",
+    "page": 7,
+    "block_id": "p07_b009",
+    "bbox": [
+      86.375,
+      571.63,
+      311.439,
+      591.286
+    ],
+    "style": "normal_roman",
+    "size": 14.0,
+    "color": 2301728,
+    "source": "About Reliability Assessment Solutions Inc.",
+    "translation": ""
+  },
+  {
+    "id": "p07_b010_r00",
+    "page": 7,
+    "block_id": "p07_b010",
+    "bbox": [
+      82.8,
+      38.195,
+      214.048,
+      74.37
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "CONTENTS",
+    "translation": ""
+  },
+  {
+    "id": "p07_b011_r00",
+    "page": 7,
+    "block_id": "p07_b011",
+    "bbox": [
+      64.139,
+      106.682,
+      72.704,
+      127.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "1",
+    "translation": ""
+  },
+  {
+    "id": "p07_b012_r00",
+    "page": 7,
+    "block_id": "p07_b012",
+    "bbox": [
+      64.139,
+      166.682,
+      72.704,
+      187.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "7",
+    "translation": ""
+  },
+  {
+    "id": "p07_b013_r00",
+    "page": 7,
+    "block_id": "p07_b013",
+    "bbox": [
+      59.783,
+      226.682,
+      77.063,
+      247.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "13",
+    "translation": ""
+  },
+  {
+    "id": "p07_b014_r00",
+    "page": 7,
+    "block_id": "p07_b014",
+    "bbox": [
+      59.783,
+      286.682,
+      77.063,
+      307.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "19",
+    "translation": ""
+  },
+  {
+    "id": "p07_b015_r00",
+    "page": 7,
+    "block_id": "p07_b015",
+    "bbox": [
+      59.783,
+      350.682,
+      77.063,
+      371.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "25",
+    "translation": ""
+  },
+  {
+    "id": "p07_b016_r00",
+    "page": 7,
+    "block_id": "p07_b016",
+    "bbox": [
+      59.783,
+      410.682,
+      77.063,
+      431.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "31",
+    "translation": ""
+  },
+  {
+    "id": "p07_b017_r00",
+    "page": 7,
+    "block_id": "p07_b017",
+    "bbox": [
+      59.783,
+      451.682,
+      77.063,
+      472.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "37",
+    "translation": ""
+  },
+  {
+    "id": "p07_b018_r00",
+    "page": 7,
+    "block_id": "p07_b018",
+    "bbox": [
+      59.783,
+      492.682,
+      77.063,
+      513.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "43",
+    "translation": ""
+  },
+  {
+    "id": "p07_b019_r00",
+    "page": 7,
+    "block_id": "p07_b019",
+    "bbox": [
+      59.783,
+      536.682,
+      77.063,
+      557.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "51",
+    "translation": ""
+  },
+  {
+    "id": "p07_b020_r00",
+    "page": 7,
+    "block_id": "p07_b020",
+    "bbox": [
+      59.783,
+      570.682,
+      77.063,
+      591.112
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "55",
+    "translation": ""
+  },
+  {
+    "id": "p09_b001_r00",
+    "page": 9,
+    "block_id": "p09_b001",
+    "bbox": [
+      54.453,
+      42.241,
+      390.347,
+      118.411
+    ],
+    "style": "bold_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Chapter 1",
+    "translation": ""
+  },
+  {
+    "id": "p09_b001_r01",
+    "page": 9,
+    "block_id": "p09_b001",
+    "bbox": [
+      54.453,
+      42.241,
+      390.347,
+      118.411
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "The Three R's: Reflow Process Survivability,",
+    "translation": ""
+  },
+  {
+    "id": "p09_b002_r00",
+    "page": 9,
+    "block_id": "p09_b002",
+    "bbox": [
+      64.927,
+      107.236,
+      367.074,
+      143.411
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Reliability, and Robustness",
+    "translation": ""
+  },
+  {
+    "id": "p09_b003_r00",
+    "page": 9,
+    "block_id": "p09_b003",
+    "bbox": [
+      35.96,
+      175.449,
+      398.841,
+      324.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "You can't throw a rock these days in the electronics industry without hitting a discussion about reliability of vias. It's at the top of every conference agenda, on the cover of every trade magazine, and tattooed on the supplier scorecards of every OEM I work with. The word is so popular that I named my company after it (Reliability Assessment Solutions, in case the rest of this book doesn't give it away). When that wasn't enough, the industry started bolting modifiers onto the front: High Reliability. Extremely High Reliability. Mission-Critical Reliability. I'm waiting for some sort of Super High Ultimate Galactic Reliability to make a showing—probably at the next conference.",
+    "translation": ""
+  },
+  {
+    "id": "p09_b004_r00",
+    "page": 9,
+    "block_id": "p09_b004",
+    "bbox": [
+      35.96,
+      331.929,
+      398.834,
+      436.437
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Here's the trouble. The word \"reliability\" is doing the work of three different jobs in our industry, and the three jobs require three different tests, three different test protocols, and three different ways of reading the data. When someone calls me and asks for a \"reliability test,\" there's a fifty-fifty chance that what they actually want is one of the other two. They don't know it yet, and if I don't catch it during the conversation, they're going to spend a budget on the wrong piece of test work.",
+    "translation": ""
+  },
+  {
+    "id": "p09_b005_r00",
+    "page": 9,
+    "block_id": "p09_b005",
+    "bbox": [
+      35.96,
+      443.409,
+      398.837,
+      592.918
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "This entire book hinges on those three jobs being different from each other. If you keep them straight, the rest of the chapters will read like a logical progression. If you don't, you will end up like a fellow I once met in an IPC committee meeting, who was very proud of how many cycles his vias had survived in a robustness test and very surprised when the same vias started returning from the field at 18 months. So let me set things straight before we go any further. One more piece of vocabulary before the three R's: when this book refers to \"via structure,\" it means any conductive structure that interconnects layers in a multilayer board. Through-hole, microvia, blind, buried, stacked, staggered and",
+    "translation": ""
+  },
+  {
+    "id": "p10_b001_r00",
+    "page": 10,
+    "block_id": "p10_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.802,
+      87.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "the circuitry putting these together—all of it is in scope of the via structure. Because a via structure is a combination of features, the weakest point isn't fixed—it shifts with design and materials.",
+    "translation": ""
+  },
+  {
+    "id": "p10_b002_r00",
+    "page": 10,
+    "block_id": "p10_b002",
+    "bbox": [
+      35.96,
+      92.791,
+      398.839,
+      276.957
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Reflow Process Survivability",
+    "translation": ""
+  },
+  {
+    "id": "p10_b002_r01",
+    "page": 10,
+    "block_id": "p10_b002",
+    "bbox": [
+      35.96,
+      92.791,
+      398.839,
+      276.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The first job is the simplest one to describe and the easiest one to skip, which is why I lead with it. Reflow process survivability asks one question: Can the via structures survive the thermal excursions associated with soldering? Not the operating life of the product. Not the 20-year mission. Just the soldering process in all of its potential incarnations: Components attached to side one. Components attached to side two. Through-hole soldering. Removal of a bad component. Replace with a good component. Removal and replacement of a second bad component. Each one of those operations is a thermal excursion that runs the substrate above its glass transition temperature (Tg), and each one of them adds cumulative stress to the via structure.",
+    "translation": ""
+  },
+  {
+    "id": "p10_b003_r00",
+    "page": 10,
+    "block_id": "p10_b003",
+    "bbox": [
+      35.96,
+      283.929,
+      398.848,
+      448.437
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The industry standard simulation is six cycles of convection reflow per IPC-TM-650 Method 2.6.27—three profiles to choose from depending on your solder system: 230°C for tin-lead, 245°C for the in-between alloys, and 260°C for lead-free. This reflects a realistic scenario. Six thermal excursion cycles is what assemblers actually do to a printed circuit board on a bad day. If the via structure can't survive six cycles, you don't have a reliability problem; you have a \"your boards are dead before the customer plugs them in\" problem. Survivability comes first because nothing downstream is meaningful until you've cleared this hurdle. Bare PCBs cannot be tested for reliability. That's a bold claim that I'll defend in Chapter 4.",
+    "translation": ""
+  },
+  {
+    "id": "p10_b004_r00",
+    "page": 10,
+    "block_id": "p10_b004",
+    "bbox": [
+      35.96,
+      453.751,
+      398.835,
+      594.918
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Reliability Testing",
+    "translation": ""
+  },
+  {
+    "id": "p10_b004_r01",
+    "page": 10,
+    "block_id": "p10_b004",
+    "bbox": [
+      35.96,
+      453.751,
+      398.835,
+      594.918
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The second job is what most people think they're asking for when they request reliability testing. Reliability testing creates an environment that accelerates the actual aging factors a board will experience in service—and only those factors. The acceleration must be defensible: Every factor in the test must map back to a factor in the field. If the field doesn't see -55°C, the test has no business going to -55°C, unless you can show that the cold side is just a ΔT accelerator, not a new failure mechanism. If the field doesn't see temperatures above the substrate's",
+    "translation": ""
+  },
+  {
+    "id": "p11_b001_r00",
+    "page": 11,
+    "block_id": "p11_b001",
+    "bbox": [
+      38.88,
+      42.969,
+      401.755,
+      102.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "glass transition temperature, the test has no business going above Tg-X (X being the 10–15°C of headroom you give yourself because high Tg resin systems are blends, and you're already above the Tg of one of the constituents before the composite Tg shows up on the data sheet).",
+    "translation": ""
+  },
+  {
+    "id": "p11_b002_r00",
+    "page": 11,
+    "block_id": "p11_b002",
+    "bbox": [
+      38.88,
+      109.448,
+      401.765,
+      318.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Reliability testing produces failures, on purpose. That sounds backward to anyone who hasn't lived in this world, but the math demands it. Weibull and the other life-prediction models that turn cycle data into a field-life prediction need failure data to fit a curve to. A test that produces zero failures in 1,000 cycles is a test that tells you nothing about actual life expectancy. The current standard reference is IPC-TM-650 Method 2.6.7.2, originally published in the early '90s and revised 3 times since then. It superseded MIL-STD- 202, Method 107, which had been the industry standard since dualchamber air-shock systems began shuttling cages of test coupons back and forth in the 1950s.",
+    "translation": ""
+  },
+  {
+    "id": "p11_b003_r00",
+    "page": 11,
+    "block_id": "p11_b003",
+    "bbox": [
+      38.88,
+      325.929,
+      401.74,
+      370.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The defining feature of reliability testing is restraint. You can always turn the heat up further, the cycle faster, the ΔT higher. Restraint is what separates reliability data from the third job.",
+    "translation": ""
+  },
+  {
+    "id": "p11_b004_r00",
+    "page": 11,
+    "block_id": "p11_b004",
+    "bbox": [
+      38.88,
+      375.751,
+      401.77,
+      559.918
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Robustness Testing",
+    "translation": ""
+  },
+  {
+    "id": "p11_b004_r01",
+    "page": 11,
+    "block_id": "p11_b004",
+    "bbox": [
+      38.88,
+      375.751,
+      401.77,
+      559.918
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Robustness testing is reliability testing's impatient cousin. Same equipment, in many cases, same coupons, often the same operators—but the rules go out the window. You cycle above Tg. Rinse and repeat until the via structure dies (I have called this \"Reflow Solder Them to Death\" in print before, and I stand by it). You run a ΔT that no real product will ever see in any environment short of a re-entry vehicle. You do all of this because the test runs faster, and \"faster\" is sometimes the most valuable thing a test can give you. The extreme temperature exposures used in robustness testing do not necessarily represent the potential extremes and failure acceleration factors a PCB will see in normal use, but unlike with reliability testing, they do not need to.",
+    "translation": ""
+  },
+  {
+    "id": "p11_b005_r00",
+    "page": 11,
+    "block_id": "p11_b005",
+    "bbox": [
+      38.88,
+      566.888,
+      401.74,
+      596.397
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Robustness has its place. It is the right tool when the question is comparative rather than predictive. For example: Which of these three",
+    "translation": ""
+  },
+  {
+    "id": "p11_b006_r00",
+    "page": 11,
+    "block_id": "p11_b006",
+    "bbox": [
+      237.6,
+      107.214,
+      403.01,
+      206.16
+    ],
+    "style": "bold_roman",
+    "size": 29.0,
+    "color": 1202257,
+    "source": "Reliability testing produces failures, on purpose.",
+    "translation": ""
+  },
+  {
+    "id": "p12_b001_r00",
+    "page": 12,
+    "block_id": "p12_b001",
+    "bbox": [
+      167.214,
+      453.854,
+      264.711,
+      465.698
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Figure 1.1. The Three R's.",
+    "translation": ""
+  },
+  {
+    "id": "p12_b002_r00",
+    "page": 12,
+    "block_id": "p12_b002",
+    "bbox": [
+      36.0,
+      42.969,
+      398.872,
+      102.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "drill recipes produces the best via structure? Which laminate vendor's material survives more reflow exposures? Which supplier's process is more forgiving? Robustness will rank them faster than reliability ever could, and the ranking is usually right.",
+    "translation": ""
+  },
+  {
+    "id": "p12_b003_r00",
+    "page": 12,
+    "block_id": "p12_b003",
+    "bbox": [
+      36.0,
+      110.448,
+      398.879,
+      236.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "What robustness will not tell you is how long the winning option will last in the field. The acceleration factors that produced the ranking— temperatures above Tg, repeated peak excursions, current-induced stresses—don't exist in the customer's product. The \"more robust\" board is not necessarily the more reliable board. It is also, almost always, the more expensive board. Treating robustness data as reliability data is the single most common mistake I see, and it is a recurring source of expensive surprises.",
+    "translation": ""
+  },
+  {
+    "id": "p12_b005_r00",
+    "page": 12,
+    "block_id": "p12_b005",
+    "bbox": [
+      35.96,
+      478.145,
+      398.784,
+      577.311
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "Three Jobs, Three Tests, Three Vocabularies",
+    "translation": ""
+  },
+  {
+    "id": "p12_b005_r01",
+    "page": 12,
+    "block_id": "p12_b005",
+    "bbox": [
+      35.96,
+      478.145,
+      398.784,
+      577.311
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The three R's—Reflow Process Survivability, Reliability, and Robustness—each ask a different question. Reflow Process Survivability asks: Will the via structure live through assembly? Reliability asks: How long will the via structure live in the field? Robustness asks: Which option lives longer than the others, and how do I find out before lunch?",
+    "translation": ""
+  },
+  {
+    "id": "p13_b001_r00",
+    "page": 13,
+    "block_id": "p13_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.835,
+      137.478
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The rest of this book, in one way or another, is about how to ask the right one of those three questions, pick the right test to answer it, and read the result without lying to yourself. While proper reliability testing is grounded in well-established physics-of-failure science, much of the industry’s practice is still driven by belief, convention, anecdote, and what the other guy did rather than scientific evidence.",
+    "translation": ""
+  },
+  {
+    "id": "p13_b002_r00",
+    "page": 13,
+    "block_id": "p13_b002",
+    "bbox": [
+      35.96,
+      145.449,
+      398.851,
+      207.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Reliability and robustness testing are a bit like religion in this industry— you have faith and believe in something. I’d like to help you believe in the right things, and, more importantly, understand the science behind the faith.",
+    "translation": ""
+  },
+  {
+    "id": "p13_b003_r00",
+    "page": 13,
+    "block_id": "p13_b003",
+    "bbox": [
+      35.96,
+      215.929,
+      398.827,
+      262.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Let's start with what \"high reliability\" actually means today, because that phrase has done some traveling since I first started in this business.",
+    "translation": ""
+  },
+  {
+    "id": "p15_b001_r00",
+    "page": 15,
+    "block_id": "p15_b001",
+    "bbox": [
+      50.702,
+      57.62,
+      387.7,
+      108.79
+    ],
+    "style": "bold_roman",
+    "size": 10.0,
+    "color": 2301728,
+    "source": "Chapter 2",
+    "translation": ""
+  },
+  {
+    "id": "p15_b001_r01",
+    "page": 15,
+    "block_id": "p15_b001",
+    "bbox": [
+      50.702,
+      57.62,
+      387.7,
+      108.79
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "What ‘High Reliability’ Means",
+    "translation": ""
+  },
+  {
+    "id": "p15_b002_r00",
+    "page": 15,
+    "block_id": "p15_b002",
+    "bbox": [
+      115.189,
+      97.615,
+      329.611,
+      133.79
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "When It Comes to",
+    "translation": ""
+  },
+  {
+    "id": "p15_b003_r00",
+    "page": 15,
+    "block_id": "p15_b003",
+    "bbox": [
+      135.901,
+      122.615,
+      296.101,
+      158.79
+    ],
+    "style": "bold_roman",
+    "size": 25.0,
+    "color": 2301728,
+    "source": "Via Structures",
+    "translation": ""
+  },
+  {
+    "id": "p15_b004_r00",
+    "page": 15,
+    "block_id": "p15_b004",
+    "bbox": [
+      35.96,
+      203.889,
+      398.847,
+      323.397
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "When I started in this industry in the 1980s, \"high reliability\" was a club with a bouncer at the door. The bouncer had a clipboard, and on the clipboard there were exactly four names: military, aerospace, deep space, and life support. If you were not on the list, you did not get in. Your application got the standard commercial qualification, the standard commercial test regimen, and the standard commercial expectation that the product would last about as long as the warranty card said it would.",
+    "translation": ""
+  },
+  {
+    "id": "p15_b005_r00",
+    "page": 15,
+    "block_id": "p15_b005",
+    "bbox": [
+      35.96,
+      330.369,
+      398.839,
+      554.878
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Sometime during the last fifteen years, the bouncer fell asleep. When he woke up, the rope line was gone, the door was off its hinges, and everyone was wearing the T-shirt. Automotive electronics walked in first, with reasonable credentials—a car needs to start in an Alaskan winter and survive a Saharan summer for ten years, which is a fairly serious set of demands. Then medical devices came in, and you can't really argue with the case for an implanted cardiac monitor needing to be reliable. Then data center infrastructure showed up, because a hyperscale operator running tens of thousands of servers cannot tolerate the failure rates that were perfectly acceptable for a desktop PC. Then satellites—once a club of a few dozen national assets, now a constellation business with thousands of birds in low Earth orbit, all of which were built fast, cheap, and disposable, but which still cannot afford to fail in formation. Industrial control. Autonomous vehicles. Networking gear in places nobody is going to send a service technician.",
+    "translation": ""
+  },
+  {
+    "id": "p15_b006_r00",
+    "page": 15,
+    "block_id": "p15_b006",
+    "bbox": [
+      35.96,
+      561.849,
+      343.201,
+      576.358
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The membership grew, and the bouncer is not coming back.",
+    "translation": ""
+  },
+  {
+    "id": "p16_b001_r00",
+    "page": 16,
+    "block_id": "p16_b001",
+    "bbox": [
+      35.96,
+      41.745,
+      398.837,
+      210.947
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "A New Club, an Old Test Regimen",
+    "translation": ""
+  },
+  {
+    "id": "p16_b001_r01",
+    "page": 16,
+    "block_id": "p16_b001",
+    "bbox": [
+      35.96,
+      41.745,
+      398.837,
+      210.947
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Here is the trouble with that. Most of the test methods we use to qualify a \"high reliability\" PCB were written for the original four members of the club, and the via structure requirements reflected the via structures those members used. In 1990, the critical interconnect in a high reliability PCB was typically a 0.5 mm or 0.6 mm diameter plated throughhole in a relatively forgiving 8-layer FR-4 stackup. The barrel was thick. The aspect ratio was modest. The substrate had room to expand. The thermal shock specification asked the through-via to survive 100+ cycles between -55°C and +125°C, and if it did, you shipped it (see Figure 2.1).",
+    "translation": ""
+  },
+  {
+    "id": "p16_b002_r00",
+    "page": 16,
+    "block_id": "p16_b002",
+    "bbox": [
+      35.96,
+      217.921,
+      398.837,
+      397.474
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "In 2026, the via structures on PCBs I see every week that are deemed “high reliability” are 75 μm to 100 μm diameter stacked or staggered microvias, three+ layers deep, in a substrate that may include one or more high Tg blends, low-loss resins, and embedded passive or active components that change the local thermal environment in ways the test method's authors never imagined. The aspect ratio is aggressive. The plating is thinner in absolute terms even though the percentage is similar. The substrate's Z-axis Coefficient of Thermal Expansion (CTE) above Tg is 200 to 400 ppm per °C; copper is about 17. Every reflow excursion, every thermal cycle, every minute spent above Tg drives a cumulative stress concentration into the plating-to-pad interface that the 1990 specification never had to worry about.",
+    "translation": ""
+  },
+  {
+    "id": "p16_b003_r00",
+    "page": 16,
+    "block_id": "p16_b003",
+    "bbox": [
+      65.918,
+      585.614,
+      365.995,
+      597.458
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 2301728,
+    "source": "Figure 2.1. Example of Resistance Change vs. Cycles during reliability testing.",
+    "translation": ""
+  },
+  {
+    "id": "p17_b001_r00",
+    "page": 17,
+    "block_id": "p17_b001",
+    "bbox": [
+      35.96,
+      42.969,
+      398.83,
+      162.477
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The product attributes used to define \"high reliability\" in the standards documents have certainly evolved with advances in materials, fabrication processes, and interconnect technology. Standards now contain requirements for via structures that would have been uncommon or nonexistent when many of the original qualification methods were developed. The problem is not that the fabrication requirements have stood still; it is that the qualification methods have changed much more slowly than the technologies they are asked to evaluate.",
+    "translation": ""
+  },
+  {
+    "id": "p17_b002_r00",
+    "page": 17,
+    "block_id": "p17_b002",
+    "bbox": [
+      35.96,
+      169.448,
+      398.84,
+      303.957
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Over the last two decades, we have rapidly scaled via density, reduced feature sizes, adopted new materials, and introduced increasingly complex via structures. We have also expanded the language used to describe the attributes we believe contribute to higher reliability. What has changed far less are the test methods used to validate those assumptions. As a result, qualification methods originally developed around relatively large plated through-holes are now routinely being applied to structures that are fundamentally different in both geometry and failure mechanisms.",
+    "translation": ""
+  },
+  {
+    "id": "p17_b003_r00",
+    "page": 17,
+    "block_id": "p17_b003",
+    "bbox": [
+      35.96,
+      309.272,
+      398.838,
+      514.438
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "What Changed, and Why the Via Is the Bottleneck",
+    "translation": ""
+  },
+  {
+    "id": "p17_b003_r01",
+    "page": 17,
+    "block_id": "p17_b003",
+    "bbox": [
+      35.96,
+      309.272,
+      398.838,
+      514.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Three things changed at the same time, which is usually the recipe for an industry surprise. First, the via shrank. A modern HDI stackup may have via structures an order of magnitude smaller than what was considered aggressive in 1990. Second, the operating environment got hotter. Today's components run at junction temperatures that would have been considered failure modes a generation ago, and that heat has to go somewhere. The PCB sees more of it than the data sheets sometimes admit. Third, the assembly process got harsher. Lead-free reflow puts the via through a 240°C to 260°C peak instead of 215°C to 225°C, and modern double-sided assembly with rework/repair adds excursions that did not exist when most of the relevant requirements and test methods were written.",
+    "translation": ""
+  },
+  {
+    "id": "p17_b004_r00",
+    "page": 17,
+    "block_id": "p17_b004",
+    "bbox": [
+      35.96,
+      521.909,
+      398.829,
+      598.418
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Each of those three changes alone would have been manageable. Together, they put the via structure in a place it was not designed to be. The plating-to-pad interface, the innerlayer connection, the corner where a microvia lands on its target pad—these are now the routine first failure points in field returns, and they are first failure points that",
+    "translation": ""
+  },
+  {
+    "id": "p18_b001_r00",
+    "page": 18,
+    "block_id": "p18_b001",
+    "bbox": [
+      35.64,
+      42.969,
+      398.507,
+      71.978
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "the legacy \"high reliability\" qualification and testing regime is poorly equipped to find.",
+    "translation": ""
+  },
+  {
+    "id": "p18_b002_r00",
+    "page": 18,
+    "block_id": "p18_b002",
+    "bbox": [
+      35.64,
+      78.449,
+      398.524,
+      180.458
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "This is not a complaint about the standards bodies. I have spent an almost unbearable amount of time in those rooms, and I can tell you that the standards bodies are not the slow ones. They write what they are asked to write. The slow ones are the OEMs, CEMs and the qualification bodies that are still applying a baby boomer qualification regime to Gen Alpha or Beta via structures and writing the term \"high reliability\" on the resulting datasheet without irony.",
+    "translation": ""
+  },
+  {
+    "id": "p18_b003_r00",
+    "page": 18,
+    "block_id": "p18_b003",
+    "bbox": [
+      35.64,
+      185.772,
+      398.519,
+      277.438
+    ],
+    "style": "bold_roman",
+    "size": 15.0,
+    "color": 2301728,
+    "source": "A Reframe Worth Keeping",
+    "translation": ""
+  },
+  {
+    "id": "p18_b003_r01",
+    "page": 18,
+    "block_id": "p18_b003",
+    "bbox": [
+      35.64,
+      185.772,
+      398.519,
+      277.438
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The phrase \"high reliability\" was used to describe a market segment. It described who was buying the board, and the implicit assumption was that the buyer's environment was harsher than the commercial average. That definition served us well as long as the harshness was concentrated in a few segments.",
+    "translation": ""
+  },
+  {
+    "id": "p18_b004_r00",
+    "page": 18,
+    "block_id": "p18_b004",
+    "bbox": [
+      35.64,
+      283.909,
+      398.511,
+      385.417
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Today the harshness is everywhere. A consumer-grade automotive ECU sees more thermal cycles in its first year than a 1990s avionics box saw in its lifetime. A 5G base station sits on a pole and bakes. An autonomous-vehicle power conversion module rides a hostile thermal environment for a decade. The market segment the buyer occupies is no longer a useful proxy for what the via structure is going to have to endure.",
+    "translation": ""
+  },
+  {
+    "id": "p18_b005_r00",
+    "page": 18,
+    "block_id": "p18_b005",
+    "bbox": [
+      35.64,
+      391.888,
+      398.518,
+      522.398
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "I have come to think about \"high reliability\" as a description of a failure mode rather than a market segment. The failure mode is this: a via structure that survives qualification, production, ships, and dies in the field within the warranty period because the qualification and product monitoring regime did not see the failure beginning. That failure mode is independent of the buyer. It happens to mil/aero. It happens to automotive. It happens to medical. It happens, increasingly, to consumer electronics whose buyers have decided that \"consumer\" no longer means \"disposable.\"",
+    "translation": ""
+  },
+  {
+    "id": "p18_b006_r00",
+    "page": 18,
+    "block_id": "p18_b006",
+    "bbox": [
+      35.64,
+      528.868,
+      398.53,
+      586.878
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "The rest of this book is about that failure mode and what the industry is starting to do about it. The good news is that we have the tools. The harder news is that using them requires letting go of some habits we have had since 1990, and that letting go is the slow part.",
+    "translation": ""
+  },
+  {
+    "id": "p18_b007_r00",
+    "page": 18,
+    "block_id": "p18_b007",
+    "bbox": [
+      35.64,
+      593.849,
+      395.634,
+      608.358
+    ],
+    "style": "normal_roman",
+    "size": 11.0,
+    "color": 2301728,
+    "source": "Let's start with the test we reach for when we want results before lunch.",
+    "translation": ""
+  },
+  {
+    "id": "p20_b001_r00",
+    "page": 20,
+    "block_id": "p20_b001",
+    "bbox": [
+      118.523,
+      488.494,
+      313.463,
+      500.338
+    ],
+    "style": "normal_italic",
+    "size": 9.0,
+    "color": 16777215,
+    "source": "Figure 3.1. My favorite robustness test technician.",
+    "translation": ""
+  }
+]

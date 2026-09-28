@@ -1,0 +1,2105 @@
+[
+  {
+    "action": "replace_image",
+    "page": 14,
+    "xref": 36,
+    "path": "D:\\ABAIFolder\\Verinspector\\tmp\\pdfs\\tpcag2vs\\edited_images\\p14_es.png",
+    "bbox": [
+      -1.227,
+      22.725,
+      432.0,
+      649.128
+    ]
+  },
+  {
+    "action": "replace_image",
+    "page": 20,
+    "xref": 48,
+    "path": "D:\\ABAIFolder\\Verinspector\\tmp\\pdfs\\tpcag2vs\\edited_images\\p20_es.png",
+    "bbox": [
+      30.441,
+      175.646,
+      397.11,
+      480.633
+    ]
+  },
+  {
+    "action": "replace_image",
+    "page": 58,
+    "xref": 116,
+    "path": "D:\\ABAIFolder\\Verinspector\\tmp\\pdfs\\tpcag2vs\\edited_images\\p58_es.png",
+    "bbox": [
+      -1.003,
+      22.582,
+      432.0,
+      649.155
+    ]
+  },
+  {
+    "action": "cover_banner",
+    "page": 1,
+    "scale": 1.0
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 1,
+    "text": "Las tres erres de los ensayos de estructuras de vía",
+    "scale": 0.8808,
+    "rect": [
+      112.8,
+      248.393,
+      330.24,
+      260.858
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 2,
+    "text": "Supervivencia al proceso de refusión",
+    "scale": 0.9419,
+    "rect": [
+      57.6,
+      274.283,
+      141.6,
+      294.42
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 3,
+    "text": "Fiabilidad",
+    "scale": 0.9676,
+    "rect": [
+      190.56,
+      279.557,
+      241.44,
+      291.064
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 4,
+    "text": "Robustez",
+    "scale": 0.9676,
+    "rect": [
+      306.72,
+      279.557,
+      365.76,
+      291.064
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 5,
+    "text": "El ensayo de la línea de montaje",
+    "scale": 1.0,
+    "rect": [
+      61.44,
+      303.05,
+      138.24,
+      325.105
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 6,
+    "text": "El ensayo de vida en servicio",
+    "scale": 0.7606,
+    "rect": [
+      192.48,
+      303.05,
+      240.96,
+      325.105
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 7,
+    "text": "El ensayo de clasificación",
+    "scale": 1.0,
+    "rect": [
+      308.64,
+      303.05,
+      363.84,
+      325.105
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 8,
+    "text": "Pregunta:",
+    "scale": 0.6873,
+    "rect": [
+      83.04,
+      333.255,
+      107.52,
+      343.324
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 9,
+    "text": "Pregunta:",
+    "scale": 0.674,
+    "rect": [
+      203.52,
+      333.255,
+      227.52,
+      343.324
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 10,
+    "text": "Pregunta:",
+    "scale": 0.7009,
+    "rect": [
+      325.44,
+      333.255,
+      350.4,
+      343.324
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 11,
+    "text": "¿Sobrevivirá la estructura de vía a la soldadura?",
+    "scale": 1.0,
+    "rect": [
+      53.28,
+      348.598,
+      139.68,
+      366.337
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 12,
+    "text": "¿Cuánto durará la estructura de vía en servicio?",
+    "scale": 0.9361,
+    "rect": [
+      180.48,
+      348.118,
+      262.56,
+      366.337
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 13,
+    "text": "¿Qué opción dura más? ¿Cómo saberlo antes?",
+    "scale": 0.9738,
+    "rect": [
+      302.4,
+      348.118,
+      373.92,
+      366.337
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 14,
+    "text": "Ensayo:",
+    "scale": 0.7035,
+    "rect": [
+      85.44,
+      373.529,
+      106.56,
+      383.118
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 15,
+    "text": "Ensayo:",
+    "scale": 0.7196,
+    "rect": [
+      205.92,
+      373.529,
+      227.52,
+      383.118
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 16,
+    "text": "Ensayo:",
+    "scale": 0.7196,
+    "rect": [
+      328.8,
+      373.529,
+      350.4,
+      383.118
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 17,
+    "text": "6x simulación de refusión según IPC-TM-650 2.6.27",
+    "scale": 1.0,
+    "rect": [
+      52.8,
+      386.474,
+      142.08,
+      404.214
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 18,
+    "text": "Ciclado de choque térmico según IPC-TM-650 2.6.7.2",
+    "scale": 1.0,
+    "rect": [
+      174.24,
+      386.474,
+      268.32,
+      404.214
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 19,
+    "text": "Aceleración más allá de la física en servicio",
+    "scale": 1.0,
+    "rect": [
+      300.0,
+      386.474,
+      374.88,
+      404.214
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 20,
+    "text": "Por debajo de Tg, con restricción",
+    "scale": 0.9899,
+    "rect": [
+      172.8,
+      409.487,
+      265.44,
+      420.515
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 21,
+    "text": "Por encima de Tg, refusión repetida",
+    "scale": 0.8439,
+    "rect": [
+      294.72,
+      409.487,
+      380.16,
+      420.515
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 12,
+    "image_index": 1,
+    "zone": 22,
+    "text": "Preguntas distintas. Ensayos distintos. Vocabularios distintos. Confundirlos cuesta presupuesto y devoluciones de campo.",
+    "scale": 1.0,
+    "rect": [
+      38.4,
+      433.939,
+      394.08,
+      446.884
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 16,
+    "image_index": 1,
+    "zone": 1,
+    "text": "Resultados de resistencia del choque/ciclado térmico\ncon fallos del 5% a partir de ~260 ciclos",
+    "scale": 0.8998,
+    "rect": [
+      105.08,
+      403.56,
+      327.32,
+      429.0
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 16,
+    "image_index": 1,
+    "zone": 2,
+    "text": "Variación de resistencia (%)",
+    "scale": 0.8448,
+    "rect": [
+      37.4,
+      466.92,
+      48.44,
+      543.72
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 16,
+    "image_index": 1,
+    "zone": 3,
+    "text": "Fallo %",
+    "scale": 1.0,
+    "rect": [
+      65.72,
+      478.44,
+      94.04,
+      488.52
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 16,
+    "image_index": 1,
+    "zone": 4,
+    "text": "Número de ciclos",
+    "scale": 0.8521,
+    "rect": [
+      191.48,
+      569.16,
+      240.92,
+      581.16
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 28,
+    "image_index": 1,
+    "zone": 1,
+    "text": "Resultados de resistencia de la simulación de refusión de 6x ciclos\nFallos con autorreconexión del 5% a partir de los ciclos 5 y 6",
+    "scale": 0.8758,
+    "rect": [
+      107.04,
+      191.518,
+      348.48,
+      216.923
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 28,
+    "image_index": 1,
+    "zone": 2,
+    "text": "Variación de resistencia (%)",
+    "scale": 0.8119,
+    "rect": [
+      37.92,
+      258.145,
+      48.96,
+      331.962
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 28,
+    "image_index": 1,
+    "zone": 3,
+    "text": "Fallo %",
+    "scale": 1.0,
+    "rect": [
+      66.24,
+      242.327,
+      96.48,
+      251.914
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 28,
+    "image_index": 1,
+    "zone": 4,
+    "text": "Tiempo (segundos)",
+    "scale": 0.8795,
+    "rect": [
+      189.12,
+      347.78,
+      245.28,
+      360.722
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 1,
+    "zone": 1,
+    "text": "El protocolo 6+100",
+    "scale": 1.0,
+    "rect": [
+      57.335,
+      43.439,
+      192.138,
+      59.753
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 1,
+    "zone": 2,
+    "text": "Supervivencia al proceso de montaje de componentes, seguida de fiabilidad acelerada —hasta 72 cupones—,\nen menos de 24 horas en un sistema de ensayo HATS²™.",
+    "scale": 1.0,
+    "rect": [
+      57.815,
+      60.713,
+      371.555,
+      78.946
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 1,
+    "zone": 3,
+    "text": "Fase 1 · Supervivencia",
+    "scale": 1.0,
+    "rect": [
+      59.254,
+      88.543,
+      159.996,
+      100.059
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 1,
+    "zone": 4,
+    "text": "6x ciclos de simulación de refusión por convección\nsegún IPC-TM-650 2.6.27",
+    "scale": 0.9451,
+    "rect": [
+      63.092,
+      100.539,
+      156.638,
+      112.055
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 1,
+    "zone": 5,
+    "text": "Fase 2 · Fiabilidad",
+    "scale": 1.0,
+    "rect": [
+      261.218,
+      88.543,
+      352.846,
+      100.059
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 1,
+    "zone": 6,
+    "text": "100x ciclos de choque térmico según IPC-TM-650 2.6.7.2, ≥ 10°C por debajo de Tg",
+    "scale": 1.0,
+    "rect": [
+      222.361,
+      100.539,
+      396.981,
+      112.055
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 1,
+    "zone": 7,
+    "text": "pico de 245°C",
+    "scale": 1.0,
+    "rect": [
+      51.098,
+      112.055,
+      86.598,
+      121.171
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 1,
+    "zone": 8,
+    "text": "~1 hora · resistencia monitorizada in situ durante todo el proceso",
+    "scale": 1.0,
+    "rect": [
+      50.619,
+      201.303,
+      165.753,
+      211.379
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 1,
+    "zone": 9,
+    "text": "100 ciclos térmicos · ~20 horas · resistencia in situ medida en los extremos de temperatura",
+    "scale": 1.0,
+    "rect": [
+      222.361,
+      201.303,
+      396.981,
+      211.379
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 1,
+    "zone": 10,
+    "text": "Supervivencia (6 ciclos)",
+    "scale": 1.0,
+    "rect": [
+      59.733,
+      226.734,
+      148.483,
+      238.25
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 1,
+    "zone": 11,
+    "text": "Fiabilidad (100 ciclos)",
+    "scale": 1.0,
+    "rect": [
+      237.232,
+      226.734,
+      326.941,
+      238.25
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 1,
+    "zone": 12,
+    "text": "Tiempo total transcurrido: < 24 horas",
+    "scale": 0.9057,
+    "rect": [
+      165.753,
+      246.887,
+      275.13,
+      258.883
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 2,
+    "zone": 1,
+    "text": "SIMULACIÓN DE REFUSIÓN",
+    "scale": 1.0,
+    "rect": [
+      145.571,
+      360.755,
+      298.665,
+      384.713
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 2,
+    "zone": 2,
+    "text": "DESVÍO IZQ.",
+    "scale": 1.0,
+    "rect": [
+      105.738,
+      446.046,
+      135.973,
+      457.546
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 2,
+    "zone": 3,
+    "text": "FIABILIDAD",
+    "scale": 1.0,
+    "rect": [
+      170.527,
+      443.171,
+      224.758,
+      463.775
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 31,
+    "image_index": 2,
+    "zone": 4,
+    "text": "ROBUSTEZ",
+    "scale": 1.0,
+    "rect": [
+      324.101,
+      440.296,
+      388.89,
+      461.858
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 1,
+    "text": "Lo que ve la microsección y lo que pasa por alto",
+    "scale": 1.0,
+    "rect": [
+      60.447,
+      261.958,
+      371.553,
+      277.783
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 2,
+    "text": "Muestra de fiabilidad de seis puntos en tres estructuras, dentro de una población de 20,000+ estructuras de vía en un panel.",
+    "scale": 1.0,
+    "rect": [
+      44.149,
+      280.18,
+      387.851,
+      290.25
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 3,
+    "text": "La estructura de vía",
+    "scale": 1.0,
+    "rect": [
+      69.555,
+      296.964,
+      151.526,
+      307.993
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 4,
+    "text": "La muestra de microsección",
+    "scale": 1.0,
+    "rect": [
+      168.783,
+      296.964,
+      274.242,
+      307.993
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 5,
+    "text": "La población real",
+    "scale": 1.0,
+    "rect": [
+      294.855,
+      296.964,
+      382.099,
+      307.993
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 6,
+    "text": "Pared metalizada de 360°: un cilindro completo de cobre metalizado",
+    "scale": 1.0,
+    "rect": [
+      71.952,
+      307.993,
+      149.609,
+      323.338
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 7,
+    "text": "Tres estructuras de vía examinadas por cupón",
+    "scale": 1.0,
+    "rect": [
+      179.329,
+      307.993,
+      263.217,
+      323.338
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 8,
+    "text": "Un panel de PCB moderno",
+    "scale": 1.0,
+    "rect": [
+      306.36,
+      307.993,
+      377.305,
+      319.502
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 9,
+    "text": "corte 1",
+    "scale": 1.0,
+    "rect": [
+      76.266,
+      359.782,
+      95.441,
+      366.975
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 10,
+    "text": "corte 2",
+    "scale": 1.0,
+    "rect": [
+      131.872,
+      359.782,
+      151.047,
+      366.975
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 11,
+    "text": "puntos totales evaluados en toda la población",
+    "scale": 1.0,
+    "rect": [
+      179.808,
+      399.583,
+      263.217,
+      417.805
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 12,
+    "text": "2 puntos de contacto alrededor de 360°",
+    "scale": 1.0,
+    "rect": [
+      63.803,
+      421.162,
+      156.32,
+      431.232
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 13,
+    "text": "99.4% de la pared metalizada sin observar",
+    "scale": 0.9935,
+    "rect": [
+      59.489,
+      431.232,
+      156.799,
+      441.302
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 14,
+    "text": "estructuras de vía en un solo panel",
+    "scale": 1.0,
+    "rect": [
+      288.144,
+      421.162,
+      386.892,
+      431.232
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 15,
+    "text": "Tasa de muestreo ≈ 0.015%",
+    "scale": 1.0,
+    "rect": [
+      303.483,
+      431.232,
+      378.743,
+      441.302
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 34,
+    "image_index": 1,
+    "zone": 16,
+    "text": "Esto no es un tamaño de muestra. Es un error de redondeo.",
+    "scale": 0.9425,
+    "rect": [
+      108.863,
+      445.139,
+      329.369,
+      460.004
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 36,
+    "image_index": 1,
+    "zone": 1,
+    "text": "CTE del eje Z: cobre frente a sustrato FR-4",
+    "scale": 1.0,
+    "rect": [
+      71.356,
+      156.718,
+      360.907,
+      173.978
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 36,
+    "image_index": 1,
+    "zone": 2,
+    "text": "El cobre se expande ~17 ppm/°C en todas las direcciones.",
+    "scale": 1.0,
+    "rect": [
+      108.748,
+      175.896,
+      323.515,
+      188.841
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 36,
+    "image_index": 1,
+    "zone": 3,
+    "text": "La expansión del sustrato en el eje Z lo supera y se dispara por encima de Tg.",
+    "scale": 1.0,
+    "rect": [
+      57.454,
+      189.321,
+      375.289,
+      203.225
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 36,
+    "image_index": 1,
+    "zone": 4,
+    "text": "referencia del cobre (17)",
+    "scale": 1.0,
+    "rect": [
+      113.542,
+      210.896,
+      182.574,
+      221.445
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 36,
+    "image_index": 1,
+    "zone": 5,
+    "text": "Cobre",
+    "scale": 1.0,
+    "rect": [
+      66.562,
+      226.239,
+      100.119,
+      238.226
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 36,
+    "image_index": 1,
+    "zone": 6,
+    "text": "isótropo, todas las direcciones",
+    "scale": 0.9278,
+    "rect": [
+      72.315,
+      238.705,
+      99.64,
+      252.609
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 36,
+    "image_index": 1,
+    "zone": 7,
+    "text": "FR-4 por debajo de Tg",
+    "scale": 0.8422,
+    "rect": [
+      38.758,
+      269.39,
+      100.119,
+      282.336
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 36,
+    "image_index": 1,
+    "zone": 8,
+    "text": "3–4 veces mayor que el cobre",
+    "scale": 1.0,
+    "rect": [
+      57.933,
+      283.774,
+      101.558,
+      299.596
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 36,
+    "image_index": 1,
+    "zone": 9,
+    "text": "FR-4 por encima de Tg",
+    "scale": 0.8662,
+    "rect": [
+      38.278,
+      315.898,
+      100.119,
+      329.322
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 36,
+    "image_index": 1,
+    "zone": 10,
+    "text": "12–24 veces mayor que el cobre",
+    "scale": 1.0,
+    "rect": [
+      56.974,
+      329.802,
+      103.475,
+      346.103
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 36,
+    "image_index": 1,
+    "zone": 11,
+    "text": "12–24× cobre",
+    "scale": 1.0,
+    "rect": [
+      236.266,
+      304.391,
+      282.767,
+      316.377
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 36,
+    "image_index": 1,
+    "zone": 12,
+    "text": "Coeficiente de expansión térmica del eje Z (ppm/°C)",
+    "scale": 1.0,
+    "rect": [
+      171.069,
+      383.501,
+      306.257,
+      395.008
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 36,
+    "image_index": 1,
+    "zone": 13,
+    "text": "Este es el desajuste que debe soportar la estructura de vía:\nen cada ciclo, el esfuerzo se acumula con el historial térmico.",
+    "scale": 1.0,
+    "rect": [
+      83.341,
+      395.967,
+      349.881,
+      415.145
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 1,
+    "text": "Dónde reside realmente la resistencia",
+    "scale": 1.0,
+    "rect": [
+      96.36,
+      46.839,
+      336.617,
+      64.107
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 2,
+    "text": "En una cadena en margarita típica, las estructuras de vía aportan\nsolo el 20–40% de la resistencia medida.",
+    "scale": 0.9835,
+    "rect": [
+      105.471,
+      66.985,
+      326.547,
+      88.57
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 3,
+    "text": "Cadena típica de 0.200 Ω · 100 vías",
+    "scale": 1.0,
+    "rect": [
+      60.873,
+      99.122,
+      174.527,
+      109.195
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 4,
+    "text": "Qué exige realmente una variación del 10% en la cadena",
+    "scale": 1.0,
+    "rect": [
+      221.044,
+      99.122,
+      382.175,
+      109.675
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 5,
+    "text": "VÍAS\n~30%",
+    "scale": 1.0,
+    "rect": [
+      47.445,
+      120.707,
+      75.259,
+      138.934
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 6,
+    "text": "PISTAS DE CONEXIÓN\n~70%",
+    "scale": 1.0,
+    "rect": [
+      94.442,
+      120.707,
+      189.394,
+      138.934
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 7,
+    "text": "Una vía metalizada típica ≈ 0.0008 Ω\nLa cadena refleja el dominio de las pistas de conexión.",
+    "scale": 0.9565,
+    "rect": [
+      49.363,
+      170.112,
+      185.078,
+      188.34
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 8,
+    "text": "Umbral de variación del 10% en la cadena",
+    "scale": 0.9648,
+    "rect": [
+      211.933,
+      122.626,
+      333.26,
+      133.658
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 9,
+    "text": "Si la aportación de las vías es del 40% (optimista):",
+    "scale": 0.9653,
+    "rect": [
+      212.412,
+      140.373,
+      328.465,
+      149.967
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 10,
+    "text": "→ degradación del 25% en cada vía",
+    "scale": 1.0,
+    "rect": [
+      233.992,
+      149.967,
+      373.543,
+      161.479
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 11,
+    "text": "Si la aportación de las vías es del 20% (pesimista):",
+    "scale": 0.9603,
+    "rect": [
+      212.412,
+      167.234,
+      328.944,
+      177.307
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 12,
+    "text": "→ degradación del 50% en cada vía",
+    "scale": 1.0,
+    "rect": [
+      233.992,
+      177.787,
+      373.543,
+      189.299
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 13,
+    "text": "...o una vía se separa un 95%+ mientras las demás siguen intactas.",
+    "scale": 1.0,
+    "rect": [
+      218.647,
+      194.096,
+      383.134,
+      204.169
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 14,
+    "text": "Ejemplo: separación del 50% en una vía",
+    "scale": 1.0,
+    "rect": [
+      130.408,
+      211.364,
+      301.61,
+      222.396
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 15,
+    "text": "Variación de una vía:",
+    "scale": 1.0,
+    "rect": [
+      51.282,
+      226.233,
+      116.022,
+      235.347
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 16,
+    "text": "Variación total de la cadena:",
+    "scale": 0.9494,
+    "rect": [
+      51.282,
+      236.306,
+      116.022,
+      245.899
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 17,
+    "text": "Variación fraccional:",
+    "scale": 1.0,
+    "rect": [
+      51.282,
+      246.379,
+      116.022,
+      255.972
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 18,
+    "text": "en",
+    "scale": 1.0,
+    "rect": [
+      152.468,
+      236.306,
+      161.1,
+      245.899
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 19,
+    "text": "—por debajo del propio ruido de ±0.6% inducido por la temperatura de la cámara.",
+    "scale": 1.0,
+    "rect": [
+      152.468,
+      246.379,
+      379.298,
+      256.452
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 47,
+    "image_index": 1,
+    "zone": 20,
+    "text": "La cadena literalmente no lo ve. La vía individual sí.",
+    "scale": 1.0,
+    "rect": [
+      132.327,
+      256.932,
+      301.13,
+      267.004
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 1,
+    "text": "Kelvin a cuatro hilos con compensación bidireccional",
+    "scale": 1.0,
+    "rect": [
+      60.57,
+      217.405,
+      372.724,
+      232.284
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 2,
+    "text": "Parte 1 — Kelvin estándar: aislar la vía de los cables",
+    "scale": 1.0,
+    "rect": [
+      73.996,
+      240.923,
+      361.216,
+      254.363
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 3,
+    "text": "Los cables de detección no conducen corriente",
+    "scale": 0.8422,
+    "rect": [
+      155.511,
+      260.122,
+      275.386,
+      271.162
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 4,
+    "text": "FUENTE DE\nCORRIENTE",
+    "scale": 0.8685,
+    "rect": [
+      43.788,
+      314.839,
+      74.955,
+      335.478
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 5,
+    "text": "cable izq.",
+    "scale": 1.0,
+    "rect": [
+      103.725,
+      327.319,
+      133.454,
+      335.958
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 6,
+    "text": "Estructura de vía",
+    "scale": 1.0,
+    "rect": [
+      180.445,
+      313.879,
+      258.603,
+      326.359
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 7,
+    "text": "lo que medimos",
+    "scale": 1.0,
+    "rect": [
+      198.666,
+      327.319,
+      269.152,
+      337.398
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 8,
+    "text": "cable der.",
+    "scale": 1.0,
+    "rect": [
+      296.963,
+      327.319,
+      327.171,
+      335.958
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 9,
+    "text": "RETORNO DE\nCORRIENTE",
+    "scale": 0.8685,
+    "rect": [
+      356.421,
+      314.839,
+      387.588,
+      335.478
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 10,
+    "text": "Parte 2 — Invertir la corriente para cancelar el offset de los cables",
+    "scale": 0.9923,
+    "rect": [
+      88.381,
+      382.516,
+      343.954,
+      396.435
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 11,
+    "text": "Se toman dos lecturas con corriente opuesta. La señal de la vía se invierte; el offset permanece.",
+    "scale": 1.0,
+    "rect": [
+      73.517,
+      404.114,
+      360.736,
+      415.634
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 12,
+    "text": "cable degradado → origen de",
+    "scale": 1.0,
+    "rect": [
+      55.775,
+      417.554,
+      143.523,
+      428.113
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 13,
+    "text": "FUENTE DE\nCORRIENTE",
+    "scale": 0.8685,
+    "rect": [
+      43.788,
+      439.632,
+      74.955,
+      460.271
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 14,
+    "text": "degradado (+δ)",
+    "scale": 1.0,
+    "rect": [
+      95.094,
+      453.552,
+      139.208,
+      464.591
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 15,
+    "text": "Estructura de vía",
+    "scale": 1.0,
+    "rect": [
+      180.445,
+      439.152,
+      258.603,
+      452.112
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 16,
+    "text": "RETORNO DE\nCORRIENTE",
+    "scale": 0.8685,
+    "rect": [
+      356.421,
+      439.632,
+      387.588,
+      460.271
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 17,
+    "text": "Paso 1 (directo):",
+    "scale": 1.0,
+    "rect": [
+      109.479,
+      475.15,
+      191.953,
+      488.11
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 18,
+    "text": "Paso 2 (inverso):",
+    "scale": 1.0,
+    "rect": [
+      104.684,
+      493.389,
+      191.953,
+      506.829
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 19,
+    "text": "se cancela por completo",
+    "scale": 1.0,
+    "rect": [
+      195.309,
+      533.227,
+      268.193,
+      544.747
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 52,
+    "image_index": 1,
+    "zone": 20,
+    "text": "HATS²™ usa esta inversión para compensar la deriva causada por los cables",
+    "scale": 0.9441,
+    "rect": [
+      99.41,
+      551.466,
+      333.405,
+      562.986
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 1,
+    "text": "Vía individual frente a cadena en margarita: mismo fallo, distinta visibilidad",
+    "scale": 1.0,
+    "rect": [
+      41.76,
+      97.039,
+      390.72,
+      113.354
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 2,
+    "text": "Separación del 50% en una estructura de vía. Dos redes de ensayo monitorizadas.\nUna detecta el fallo; la otra no.",
+    "scale": 0.9818,
+    "rect": [
+      102.72,
+      114.793,
+      330.24,
+      132.547
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 3,
+    "text": "RED DE VÍA INDIVIDUAL",
+    "scale": 1.0,
+    "rect": [
+      90.24,
+      138.785,
+      180.48,
+      149.821
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 4,
+    "text": "RED DE CADENA EN MARGARITA",
+    "scale": 0.8902,
+    "rect": [
+      278.4,
+      138.785,
+      363.84,
+      149.821
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 5,
+    "text": "cable de ensayo",
+    "scale": 0.9446,
+    "rect": [
+      65.76,
+      155.579,
+      94.08,
+      161.817
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 6,
+    "text": "cable de ensayo",
+    "scale": 0.9609,
+    "rect": [
+      162.24,
+      155.579,
+      191.04,
+      161.817
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 7,
+    "text": "Vía metalizada individual",
+    "scale": 0.9227,
+    "rect": [
+      95.52,
+      170.934,
+      155.04,
+      180.051
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 8,
+    "text": "Resistencia durante el ciclado",
+    "scale": 1.0,
+    "rect": [
+      95.04,
+      180.53,
+      156.0,
+      187.248
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 9,
+    "text": "escalón del +50%",
+    "scale": 0.9288,
+    "rect": [
+      151.68,
+      194.925,
+      186.72,
+      204.522
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 10,
+    "text": "línea de fallo del 10%",
+    "scale": 0.9171,
+    "rect": [
+      168.96,
+      214.599,
+      204.48,
+      220.836
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 11,
+    "text": "Resistencia (Ω)",
+    "scale": 1.0,
+    "rect": [
+      37.44,
+      201.163,
+      44.64,
+      243.868
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 12,
+    "text": "Número de ciclo →",
+    "scale": 1.0,
+    "rect": [
+      104.16,
+      250.586,
+      146.4,
+      257.784
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 13,
+    "text": "DETECTADO ✓",
+    "scale": 1.0,
+    "rect": [
+      91.68,
+      258.263,
+      157.44,
+      269.3
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 14,
+    "text": "+0.0005 Ω sobre una base de 0.001 Ω = escalón del 50%,\nmuy por encima del ruido de medida",
+    "scale": 1.0,
+    "rect": [
+      77.76,
+      269.78,
+      182.4,
+      279.856
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 15,
+    "text": "... y 100 vías más en serie",
+    "scale": 1.0,
+    "rect": [
+      263.52,
+      156.059,
+      349.92,
+      164.696
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 16,
+    "text": "↑ fallo del 50%",
+    "scale": 1.0,
+    "rect": [
+      278.88,
+      175.732,
+      321.12,
+      184.849
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 17,
+    "text": "Resistencia durante el ciclado",
+    "scale": 1.0,
+    "rect": [
+      277.92,
+      185.329,
+      338.4,
+      192.046
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 18,
+    "text": "El umbral del 10% es 0.020 Ω: fuera de esta escala",
+    "scale": 1.0,
+    "rect": [
+      245.28,
+      193.486,
+      359.04,
+      202.123
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 19,
+    "text": "Resistencia (Ω)",
+    "scale": 1.0,
+    "rect": [
+      215.52,
+      201.163,
+      222.72,
+      243.868
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 20,
+    "text": "banda de ruido de cámara de ±0.6%",
+    "scale": 0.9958,
+    "rect": [
+      314.4,
+      220.836,
+      378.24,
+      229.473
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 21,
+    "text": "Número de ciclo →",
+    "scale": 1.0,
+    "rect": [
+      280.8,
+      250.586,
+      322.08,
+      257.784
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 22,
+    "text": "NO DETECTADO ✕",
+    "scale": 0.749,
+    "rect": [
+      277.44,
+      258.263,
+      327.84,
+      269.3
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 23,
+    "text": "+0.0005 Ω sobre una base de 0.200 Ω = oscilación del 0.25%,\nindistinguible del ruido térmico",
+    "scale": 1.0,
+    "rect": [
+      251.04,
+      269.78,
+      374.88,
+      279.856
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 56,
+    "image_index": 1,
+    "zone": 24,
+    "text": "Para observar el fallo de una vía, hay que ensayar una vía.",
+    "scale": 1.0,
+    "rect": [
+      90.24,
+      284.654,
+      342.72,
+      297.13
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 64,
+    "image_index": 1,
+    "zone": 1,
+    "text": "Tres ensayos de estructuras de vía\nUn solo sistema de ensayo",
+    "scale": 0.9494,
+    "rect": [
+      42.673,
+      21.584,
+      400.355,
+      77.702
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 64,
+    "image_index": 1,
+    "zone": 2,
+    "text": "El sistema de ensayo HATS²™ realiza las 3 erres\n(refusión, fiabilidad y robustez)\nde los ensayos de estructuras de vía",
+    "scale": 0.9941,
+    "rect": [
+      75.756,
+      311.289,
+      358.162,
+      367.888
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 64,
+    "image_index": 1,
+    "zone": 3,
+    "text": "Supervivencia al proceso de refusión\nConforme al método IPC-TM-650\n2.6.27B",
+    "scale": 1.0,
+    "rect": [
+      34.522,
+      375.082,
+      201.856,
+      412.495
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 64,
+    "image_index": 1,
+    "zone": 4,
+    "text": "Ensayo de cupones IPC-2221B tipo «D»,\nHATS²™ de vía individual y personalizados,\ncon hasta 7 redes de ensayo",
+    "scale": 1.0,
+    "rect": [
+      235.898,
+      375.082,
+      402.273,
+      412.974
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 64,
+    "image_index": 1,
+    "zone": 5,
+    "text": "Choque/ciclado térmico de fiabilidad\nConforme al método IPC-TM-650\n2.6.7.2C",
+    "scale": 1.0,
+    "rect": [
+      34.522,
+      429.282,
+      203.294,
+      467.174
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 64,
+    "image_index": 1,
+    "zone": 6,
+    "text": "Capacidad de cámara: 72 cupones IPC «D»\no 36 cupones HATS²™ de vía individual\no personalizados",
+    "scale": 1.0,
+    "rect": [
+      235.898,
+      429.282,
+      401.794,
+      467.174
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 64,
+    "image_index": 1,
+    "zone": 7,
+    "text": "Ciclado de robustez con cualquier intervalo\nde temperatura o velocidad de rampa\nentre -65°C y +265°C",
+    "scale": 1.0,
+    "rect": [
+      34.522,
+      483.482,
+      204.733,
+      520.415
+    ]
+  },
+  {
+    "action": "figure_label",
+    "page": 64,
+    "image_index": 1,
+    "zone": 8,
+    "text": "El perfilador de refusión integrado permite\nsimular automáticamente cualquier\nciclo de refusión",
+    "scale": 1.0,
+    "rect": [
+      235.898,
+      483.482,
+      402.273,
+      521.374
+    ]
+  },
+  {
+    "action": "restore_links",
+    "count": 15
+  }
+]
