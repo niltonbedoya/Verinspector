@@ -67,6 +67,8 @@ El buzzer existente está asociado a **Y4 del PLC**. La conexión de R2 en paral
 | [`VeriSpector_22X_Buzzer_Luces`](<ARDUINO BOX/VeriSpector_22X_Buzzer_Luces/>) | Variante con la tira conectada directamente al Ardbox. Durante las pruebas se reprodujo un fallo de comunicación; **no usar como versión validada**. |
 | `Diagnostico_LED_*` y [`Prototipo_Luces_LED_SK9822`](<ARDUINO BOX/Prototipo_Luces_LED_SK9822/>) | Pruebas de aislamiento y documentación del montaje. No son versiones de producción. |
 | [`Mek_PLC_111023_baliza Original`](<ARDUINO BOX/Mek_PLC_111023_baliza Original/>) | Copia del programa Arduino original, conservada como referencia. |
+| [`Mek_PLC_28022024_Delta`](<ARDUINO BOX/Mek_PLC_28022024_Delta/>) | Programa original del **Proyecto Delta**, conservado como referencia; el nombre del cliente se ha sustituido en la identificación. |
+| [`Proyecto_Delta_QR_Borrador_Inhibido`](<ARDUINO BOX/Proyecto_Delta_QR_Borrador_Inhibido/>) | Borrador QR del Proyecto Delta: **no operativo y no cargar**. CAP y salidas de clasificación están inhibidos hasta verificar las señales y el cableado. |
 
 Los proyectos originales y de trabajo del PLC están en [`CONVEYOR/`](CONVEYOR/). Su presencia en el repositorio **no confirma** qué versión está actualmente cargada en la máquina.
 
